@@ -513,7 +513,6 @@ private fun ChannelTimelineRow(
     onProgramLongClick: (ProgramDto) -> Unit
 ) {
     val initialFocusRequester = remember { FocusRequester() }
-    val density = androidx.compose.ui.platform.LocalDensity.current
     val initialProgram = channel.programs.firstOrNull {
         EpgTimeHelper.getStatus(it, nowMins) != ProgramStatus.PAST
     } ?: channel.programs.lastOrNull()
@@ -572,7 +571,7 @@ private fun ChannelTimelineRow(
                     if (gapMins > 0) {
                         Spacer(modifier = Modifier.width((gapMins * TimelineDpPerMinute).dp))
                     }
-                var focused by remember { mutableStateOf(false) }
+                    var focused by remember { mutableStateOf(false) }
                 val status = EpgTimeHelper.getStatus(program, nowMins)
                 val isLive = status == ProgramStatus.LIVE
                 val isFavoriteProgram = favoritePrograms.contains(programFavoriteKey(program.title))
