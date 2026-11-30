@@ -13,6 +13,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.onFocusChanged
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -31,11 +33,8 @@ import be.bekijk.tv.launcher.TvAppLauncher
 import kotlinx.coroutines.delay
 
 enum class TvFilter(val label: String) {
-    ALL("Alle"),
-    VLAAMS("Vlaams"),
-    WAALS("Waals"),
-    FAVORITE_CHANNELS("★ Zenders"),
-    FAVORITE_PROGRAMS("★ Programma's")
+    ALL("TV"),
+    FAVORITE_PROGRAMS("Favorieten")
 }
 
 // Vaste afmetingen: een vaste hero-hoogte voorkomt dat het hele scherm verspringt
@@ -67,8 +66,6 @@ private fun parseAccent(hex: String): Color {
 @Composable
 fun TvGuideScreen(
     guide: GuidePayload,
-    favorites: Set<String>,
-    onToggleFavorite: (String) -> Unit,
     favoritePrograms: Set<String>,
     onToggleFavoriteProgram: (String) -> Unit,
     onRefresh: () -> Unit
@@ -86,20 +83,8 @@ fun TvGuideScreen(
         }
     }
 
-    // Sortering en filter gebruiken een momentopname van de favorieten. Zo springt de
-    // lijst niet door en blijft je focus staan wanneer je iets (de)selecteert.
-    val favoritesForLayout = remember(guide, activeFilter) { favorites }
     val favoriteProgramsForLayout = remember(guide, activeFilter) { favoritePrograms }
-
-    val filteredChannels = remember(guide, activeFilter, favoritesForLayout) {
-        val base = when (activeFilter) {
-            TvFilter.ALL, TvFilter.FAVORITE_PROGRAMS -> guide.channels
-            TvFilter.VLAAMS -> guide.channels.filter { it.category == "vlaams" }
-            TvFilter.WAALS -> guide.channels.filter { it.category == "waals" }
-            TvFilter.FAVORITE_CHANNELS -> guide.channels.filter { favoritesForLayout.contains(it.id) }
-        }
-        base.sortedBy { if (favoritesForLayout.contains(it.id)) 0 else 1 }
-    }
+    val filteredChannels = remember(guide) { guide.channels }
 
     val favoriteAirings = remember(guide, favoriteProgramsForLayout, nowMins) {
         guide.channels
@@ -189,9 +174,7 @@ fun TvGuideScreen(
                     program = heroProg,
                     nextProgram = nextProg,
                     nowMins = nowMins,
-                    isFavoriteChannel = favorites.contains(heroCh.id),
                     isFavoriteProgram = favoritePrograms.contains(heroKey),
-                    onToggleFavoriteChannel = { onToggleFavorite(heroCh.id) },
                     onToggleFavoriteProgram = { onToggleFavoriteProgram(heroKey) },
                     onWatchClick = { TvAppLauncher.openChannel(context, heroCh) }
                 )
@@ -204,11 +187,7 @@ fun TvGuideScreen(
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
-                        text = if (activeFilter == TvFilter.FAVORITE_CHANNELS) {
-                            "Nog geen favoriete zenders. Kies bij een programma 'Zender favoriet'."
-                        } else {
-                            "Geen zenders in deze selectie."
-                        },
+                        text = "Geen zenders beschikbaar.",
                         color = ColorMuted,
                         fontSize = 16.sp
                     )
@@ -224,7 +203,6 @@ fun TvGuideScreen(
                         ChannelTimelineRow(
                             channel = channel,
                             nowMins = nowMins,
-                            isFavorite = favorites.contains(channel.id),
                             favoritePrograms = favoritePrograms,
                             onProgramFocused = { prog ->
                                 selectedChannel = channel
@@ -322,9 +300,7 @@ private fun ProgramHeroBanner(
     program: ProgramDto,
     nextProgram: ProgramDto?,
     nowMins: Int,
-    isFavoriteChannel: Boolean,
     isFavoriteProgram: Boolean,
-    onToggleFavoriteChannel: () -> Unit,
     onToggleFavoriteProgram: () -> Unit,
     onWatchClick: () -> Unit
 ) {
@@ -465,10 +441,6 @@ private fun ProgramHeroBanner(
                     onClick = onToggleFavoriteProgram
                 )
 
-                SecondaryButton(
-                    label = if (isFavoriteChannel) "Zender ★" else "Zender favoriet",
-                    onClick = onToggleFavoriteChannel
-                )
             }
         }
     }
@@ -479,7 +451,6 @@ private fun ProgramHeroBanner(
 private fun ChannelTimelineRow(
     channel: ChannelDto,
     nowMins: Int,
-    isFavorite: Boolean,
     favoritePrograms: Set<String>,
     onProgramFocused: (ProgramDto) -> Unit,
     onProgramSelected: (ProgramDto) -> Unit,
@@ -508,15 +479,7 @@ private fun ChannelTimelineRow(
             modifier = Modifier.width(150.dp),
             verticalArrangement = Arrangement.spacedBy(3.dp)
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(6.dp)
-            ) {
-                ChannelBadge(channel)
-                if (isFavorite) {
-                    Text(text = "★", color = ColorAccent, fontSize = 14.sp)
-                }
-            }
+            ChannelBadge(channel)
             Text(
                 text = channel.name,
                 color = Color.White,
@@ -538,7 +501,28 @@ private fun ChannelTimelineRow(
             state = rowState,
             horizontalArrangement = Arrangement.spacedBy(10.dp),
             // Ruimte rond de tegels voor de focus-rand en -vergroting
-            contentPadding = PaddingValues(horizontal = 6.dp, vertical = 6.dp)
+            contentPadding = PaddingValues(horizontal = 6.dp, vertical = 6.dp),
+            modifier = Modifier.drawWithContent {
+                drawContent()
+                val currentIndex = channel.programs.indexOfFirst { program ->
+                    nowMins >= program.startMins &&
+                        nowMins < program.startMins + program.durationMins
+                }
+                val currentItem = rowState.layoutInfo.visibleItemsInfo
+                    .firstOrNull { it.index == currentIndex }
+                if (currentItem != null && currentIndex >= 0) {
+                    val program = channel.programs[currentIndex]
+                    val progress = ((nowMins - program.startMins).toFloat() /
+                        program.durationMins.coerceAtLeast(1)).coerceIn(0f, 1f)
+                    val x = currentItem.offset + currentItem.size * progress
+                    drawLine(
+                        color = ColorAccent,
+                        start = Offset(x, 0f),
+                        end = Offset(x, size.height),
+                        strokeWidth = 2.5.dp.toPx()
+                    )
+                }
+            }
         ) {
             items(channel.programs) { program ->
                 var focused by remember { mutableStateOf(false) }
