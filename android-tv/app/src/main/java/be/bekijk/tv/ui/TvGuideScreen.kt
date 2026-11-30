@@ -4,9 +4,10 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.runtime.*
@@ -43,6 +44,10 @@ enum class TvFilter(val label: String) {
 // wanneer je naar een programma met een kortere of langere beschrijving gaat.
 private val HeroHeight = 176.dp
 private val TileHeight = 72.dp
+private const val TimelineDpPerMinute = 3.2f
+private val ChannelLabelWidth = 150.dp
+private val ChannelTimelineGap = 16.dp
+private val NowMarkerOffset = 180.dp
 
 private val ColorAccent = Color(0xFFFFD21F)
 private val ColorMuted = Color(0xFF94A3B8)
@@ -102,6 +107,24 @@ fun TvGuideScreen(
     }
 
     var initialGuideFocusHandled by remember(guide) { mutableStateOf(false) }
+    val timelineScrollState = rememberScrollState()
+    val timelineEndMins = remember(guide) {
+        guide.channels.maxOfOrNull { channel ->
+            channel.programs.maxOfOrNull { it.startMins + it.durationMins } ?: 0
+        } ?: 0
+    }
+    val timelineContentWidth = (timelineEndMins * TimelineDpPerMinute).dp + 240.dp
+    val density = androidx.compose.ui.platform.LocalDensity.current
+
+    // Dezelfde horizontale scrollpositie voor elke zender: één gedeelde tijdas.
+    LaunchedEffect(guide) {
+        androidx.compose.runtime.withFrameNanos { }
+        val targetPx = with(density) {
+            (nowMins * TimelineDpPerMinute).dp.toPx() - NowMarkerOffset.toPx()
+        }
+        timelineScrollState.scrollTo(targetPx.toInt().coerceAtLeast(0))
+    }
+
     var selectedChannel by remember(filteredChannels) { mutableStateOf(filteredChannels.firstOrNull()) }
     var selectedProgram by remember(filteredChannels) {
         mutableStateOf(pickCurrentProgram(filteredChannels.firstOrNull(), nowMins))
@@ -196,20 +219,25 @@ fun TvGuideScreen(
                     )
                 }
             } else {
-                val markerX = 352.dp
-                val density = androidx.compose.ui.platform.LocalDensity.current
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
                         .drawWithContent {
                             drawContent()
-                            val x = with(density) { markerX.toPx() }
-                            drawLine(
-                                color = ColorAccent,
-                                start = Offset(x, 0f),
-                                end = Offset(x, size.height),
-                                strokeWidth = 2.5.dp.toPx()
-                            )
+                            val labelAndGapPx = with(density) {
+                                (ChannelLabelWidth + ChannelTimelineGap).toPx()
+                            }
+                            val x = labelAndGapPx +
+                                with(density) { (nowMins * TimelineDpPerMinute).dp.toPx() } -
+                                timelineScrollState.value
+                            if (x in 0f..size.width) {
+                                drawLine(
+                                    color = ColorAccent,
+                                    start = Offset(x, 0f),
+                                    end = Offset(x, size.height),
+                                    strokeWidth = 2.5.dp.toPx()
+                                )
+                            }
                         }
                 ) {
                     LazyColumn(
@@ -225,6 +253,8 @@ fun TvGuideScreen(
                                 favoritePrograms = favoritePrograms,
                                 requestInitialFocus = isFirstChannel && !initialGuideFocusHandled,
                                 onInitialFocusHandled = { initialGuideFocusHandled = true },
+                                horizontalScrollState = timelineScrollState,
+                                timelineContentWidth = timelineContentWidth,
                                 onProgramFocused = { prog ->
                                     selectedChannel = channel
                                     selectedProgram = prog
@@ -476,38 +506,25 @@ private fun ChannelTimelineRow(
     favoritePrograms: Set<String>,
     requestInitialFocus: Boolean,
     onInitialFocusHandled: () -> Unit,
+    horizontalScrollState: ScrollState,
+    timelineContentWidth: androidx.compose.ui.unit.Dp,
     onProgramFocused: (ProgramDto) -> Unit,
     onProgramSelected: (ProgramDto) -> Unit,
     onProgramLongClick: (ProgramDto) -> Unit
 ) {
-    val rowState = rememberLazyListState()
     val initialFocusRequester = remember { FocusRequester() }
     val density = androidx.compose.ui.platform.LocalDensity.current
     val initialProgram = channel.programs.firstOrNull {
         EpgTimeHelper.getStatus(it, nowMins) != ProgramStatus.PAST
     } ?: channel.programs.lastOrNull()
 
-    // Bij openen alle rijen zo positioneren dat "nu" op dezelfde schermkolom valt.
-    // Dit gebeurt niet opnieuw bij elke minuut, zodat navigeren niet wordt onderbroken.
-    LaunchedEffect(channel.programs) {
-        val idx = channel.programs.indexOfFirst {
-            EpgTimeHelper.getStatus(it, nowMins) != ProgramStatus.PAST
-        }
-        val target = if (idx >= 0) idx else channel.programs.lastIndex
-        if (target >= 0) {
-            val program = channel.programs[target]
-            val progress = EpgTimeHelper.getProgress(program, nowMins)
-            val itemWidthPx = with(density) {
-                (program.durationMins * 3.2f).coerceIn(150f, 520f).dp.toPx()
-            }
-            val markerOffsetPx = with(density) { 180.dp.toPx() }
-            val scrollOffset = (itemWidthPx * progress - markerOffsetPx).toInt()
-            rowState.scrollToItem(target, scrollOffset)
-            if (requestInitialFocus && initialProgram != null) {
-                androidx.compose.runtime.withFrameNanos { }
-                initialFocusRequester.requestFocus()
-                onInitialFocusHandled()
-            }
+    // De gedeelde tijdas wordt door het scherm gepositioneerd. Alleen de eerste
+    // zender vraagt bij de eerste weergave focus op het huidige programma.
+    LaunchedEffect(channel.programs, requestInitialFocus) {
+        if (requestInitialFocus && initialProgram != null) {
+            androidx.compose.runtime.withFrameNanos { }
+            initialFocusRequester.requestFocus()
+            onInitialFocusHandled()
         }
     }
 
@@ -538,14 +555,23 @@ private fun ChannelTimelineRow(
             )
         }
 
-        LazyRow(
-            state = rowState,
-            horizontalArrangement = Arrangement.spacedBy(10.dp),
-            // Ruimte rond de tegels voor de focus-rand en -vergroting
-            contentPadding = PaddingValues(horizontal = 6.dp, vertical = 6.dp),
+        Box(
             modifier = Modifier
+                .weight(1f)
+                .height(TileHeight + 12.dp)
+                .horizontalScroll(horizontalScrollState)
         ) {
-            items(channel.programs) { program ->
+            Row(
+                modifier = Modifier
+                    .width(timelineContentWidth)
+                    .height(TileHeight + 12.dp)
+            ) {
+                var previousEndMins = 0
+                channel.programs.forEach { program ->
+                    val gapMins = (program.startMins - previousEndMins).coerceAtLeast(0)
+                    if (gapMins > 0) {
+                        Spacer(modifier = Modifier.width((gapMins * TimelineDpPerMinute).dp))
+                    }
                 var focused by remember { mutableStateOf(false) }
                 val status = EpgTimeHelper.getStatus(program, nowMins)
                 val isLive = status == ProgramStatus.LIVE
@@ -584,7 +610,7 @@ private fun ChannelTimelineRow(
                             } else Modifier
                         )
                         // Breedte ~ duur, maar nooit smaller dan nodig om een titel te lezen
-                        .width((program.durationMins * 3.2f).coerceIn(150f, 520f).dp)
+                        .width((program.durationMins * TimelineDpPerMinute).dp)
                         .height(TileHeight)
                         .onFocusChanged { state ->
                             focused = state.isFocused
@@ -618,6 +644,8 @@ private fun ChannelTimelineRow(
                             overflow = TextOverflow.Ellipsis
                         )
                     }
+                }
+                    previousEndMins = program.startMins + program.durationMins
                 }
             }
         }
