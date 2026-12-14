@@ -468,7 +468,7 @@ private fun ChannelTimelineRow(
                     .fillMaxHeight()
             ) {
                 visible.forEach { program ->
-                    key(program.startMins) {
+                    key("${program.startMins}-${program.title}") {
                         ProgramTile(
                             program = program,
                             nowMins = nowMins,
