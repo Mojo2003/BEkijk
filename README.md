@@ -25,8 +25,7 @@ BEkijk is a modern TV guide application focused on Belgian television channels. 
 
 Make sure you have installed:
 
-- [Node.js](https://nodejs.org/)
-- npm (included with Node.js)
+- [Bun](https://bun.sh/)
 
 ### Installation
 
@@ -45,7 +44,7 @@ cd BEkijk
 Install dependencies:
 
 ```bash
-npm install
+bun install
 ```
 
 ### Environment Variables
@@ -59,7 +58,7 @@ Never commit your actual `.env` file or API keys.
 Start the development server:
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 Follow the URL displayed in your terminal to open BEkijk in your browser.
