@@ -221,6 +221,7 @@
       "ketnet.be"
     ],
     "excludeKeywords": [],
+    "exportOrder": 16,
     "id": "ketnet",
     "keywords": [
       "ketnet"
@@ -262,6 +263,7 @@
       "vision",
       "radio"
     ],
+    "exportOrder": 17,
     "id": "tipik",
     "keywords": [
       "tipik"
