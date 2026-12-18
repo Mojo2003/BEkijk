@@ -14,6 +14,7 @@ import type {
 const EPG_URL = 'https://www.open-epg.com/files/belgium.xml.gz';
 const BRUSSELS_TZ = 'Europe/Brussels';
 const CACHE_TTL_MS = 2 * 60 * 60 * 1000; // 2 hours
+const FORCE_REFRESH_COOLDOWN_MS = 5 * 60 * 1000; // max. 1 geforceerde live fetch per 5 minuten
 
 interface ChannelConfig {
   id: string;
@@ -28,231 +29,13 @@ interface ChannelConfig {
   exactIds: string[];
   keywords: string[];
   excludeKeywords?: string[];
-  legacyOrder?: number;
+  exportOrder?: number;
 }
 
-export const CHANNEL_CONFIGS: ChannelConfig[] = [
-  {
-    id: 'vrt1',
-    number: 1,
-    name: 'VRT 1',
-    shortName: 'VRT 1',
-    category: 'vlaams',
-    app: 'VRT MAX',
-    androidPackage: 'be.vrt.vrtnu',
-    deepLink: 'https://www.vrt.be/vrtmax/livestream/video/vrt1/',
-    accentColor: '#00A8E8',
-    exactIds: ['vrt1.be', 'een.be'],
-    keywords: ['vrt 1', 'vrt1', 'een.be'],
-    legacyOrder: 1,
-  },
-  {
-    id: 'canvas',
-    number: 2,
-    name: 'VRT Canvas',
-    shortName: 'CANVAS',
-    category: 'vlaams',
-    app: 'VRT MAX',
-    androidPackage: 'be.vrt.vrtnu',
-    deepLink: 'https://www.vrt.be/vrtmax/livestream/video/canvas/',
-    accentColor: '#38BDF8',
-    exactIds: ['canvas.be'],
-    keywords: ['canvas', 'vrt canvas'],
-    legacyOrder: 2,
-  },
-  {
-    id: 'vtm',
-    number: 3,
-    name: 'VTM',
-    shortName: 'VTM',
-    category: 'vlaams',
-    app: 'VTM GO',
-    androidPackage: 'be.vmma.vtm.zenderapp',
-    deepLink: 'https://www.vtmgo.be/vtmgo/live-kijken/vtm',
-    accentColor: '#F59E0B',
-    exactIds: ['vtm.be'],
-    keywords: ['vtm.be', 'vtm hd', 'vtm'],
-    excludeKeywords: ['vtm 2', 'vtm2', 'vtm 3', 'vtm3', 'vtm 4', 'vtm4', 'gold', 'series', 'xmas'],
-    legacyOrder: 3,
-  },
-  {
-    id: 'play4',
-    number: 4,
-    name: 'Play',
-    shortName: 'PLAY',
-    category: 'vlaams',
-    app: 'GoPlay',
-    androidPackage: 'be.goplay.app',
-    deepLink: 'https://www.goplay.be/tv-gids',
-    accentColor: '#10B981',
-    exactIds: ['play.be', 'play4.be'],
-    keywords: ['play.be', 'play4', 'play 4', 'vier'],
-    excludeKeywords: ['fictie', 'actie', 'reality', 'crime', 'more', 'sports', 'playboy'],
-    legacyOrder: 5,
-  },
-  {
-    id: 'vtm2',
-    number: 5,
-    name: 'VTM 2',
-    shortName: 'VTM 2',
-    category: 'vlaams',
-    app: 'VTM GO',
-    androidPackage: 'be.vmma.vtm.zenderapp',
-    deepLink: 'https://www.vtmgo.be/vtmgo/live-kijken/vtm2',
-    accentColor: '#FB923C',
-    exactIds: ['vtm2.be'],
-    keywords: ['vtm 2', 'vtm2'],
-    legacyOrder: 4,
-  },
-  {
-    id: 'play5',
-    number: 6,
-    name: 'Play Fictie',
-    shortName: 'PLAY FICTIE',
-    category: 'vlaams',
-    app: 'GoPlay',
-    androidPackage: 'be.goplay.app',
-    deepLink: 'https://www.goplay.be/tv-gids',
-    accentColor: '#34D399',
-    exactIds: ['playfictie.be', 'play5.be'],
-    keywords: ['play fictie', 'playfictie', 'play5', 'play 5', 'vijf'],
-    legacyOrder: 6,
-  },
-  {
-    id: 'play6',
-    number: 7,
-    name: 'Play Actie',
-    shortName: 'PLAY ACTIE',
-    category: 'vlaams',
-    app: 'GoPlay',
-    androidPackage: 'be.goplay.app',
-    deepLink: 'https://www.goplay.be/tv-gids',
-    accentColor: '#2DD4BF',
-    exactIds: ['playactie.be', 'play6.be'],
-    keywords: ['play actie', 'playactie', 'play6', 'play 6', 'zes'],
-  },
-  {
-    id: 'vtm3',
-    number: 8,
-    name: 'VTM 3',
-    shortName: 'VTM 3',
-    category: 'vlaams',
-    app: 'VTM GO',
-    androidPackage: 'be.vmma.vtm.zenderapp',
-    deepLink: 'https://www.vtmgo.be/vtmgo/live-kijken/vtm3',
-    accentColor: '#FBBF24',
-    exactIds: ['vtm3.be'],
-    keywords: ['vtm 3', 'vtm3'],
-  },
-  {
-    id: 'vtm4',
-    number: 9,
-    name: 'VTM 4',
-    shortName: 'VTM 4',
-    category: 'vlaams',
-    app: 'VTM GO',
-    androidPackage: 'be.vmma.vtm.zenderapp',
-    deepLink: 'https://www.vtmgo.be/vtmgo/live-kijken/vtm4',
-    accentColor: '#D97706',
-    exactIds: ['vtm4.be'],
-    keywords: ['vtm 4', 'vtm4'],
-  },
-  {
-    id: 'ketnet',
-    number: 10,
-    name: 'Ketnet',
-    shortName: 'KETNET',
-    category: 'vlaams',
-    app: 'VRT MAX',
-    androidPackage: 'be.vrt.vrtnu',
-    deepLink: 'https://www.vrt.be/vrtmax/livestream/video/ketnet/',
-    accentColor: '#F43F5E',
-    exactIds: ['ketnet.be'],
-    keywords: ['ketnet'],
-  },
-  {
-    id: 'laune',
-    number: 11,
-    name: 'La Une',
-    shortName: 'LA UNE',
-    category: 'waals',
-    app: 'RTBF Auvio',
-    androidPackage: 'be.rtbf.auvio',
-    deepLink: 'https://auvio.rtbf.be/direct',
-    accentColor: '#EF4444',
-    exactIds: ['laune.be'],
-    keywords: ['la une', 'laune'],
-    legacyOrder: 7,
-  },
-  {
-    id: 'tipik',
-    number: 12,
-    name: 'Tipik',
-    shortName: 'TIPIK',
-    category: 'waals',
-    app: 'RTBF Auvio',
-    androidPackage: 'be.rtbf.auvio',
-    deepLink: 'https://auvio.rtbf.be/direct',
-    accentColor: '#EC4899',
-    exactIds: ['tipik.be'],
-    keywords: ['tipik'],
-    excludeKeywords: ['vision', 'radio'],
-  },
-  {
-    id: 'rtltvi',
-    number: 13,
-    name: 'RTL TVI',
-    shortName: 'RTL TVI',
-    category: 'waals',
-    app: 'RTL play',
-    androidPackage: 'com.tapptic.rtl.tvi',
-    deepLink: 'https://www.rtlplay.be/direct',
-    accentColor: '#3B82F6',
-    exactIds: ['rtltvi.be'],
-    keywords: ['rtl tvi', 'rtltvi', 'rtl-tvi'],
-    legacyOrder: 8,
-  },
-  {
-    id: 'rtlclub',
-    number: 14,
-    name: 'RTL club',
-    shortName: 'RTL CLUB',
-    category: 'waals',
-    app: 'RTL play',
-    androidPackage: 'com.tapptic.rtl.tvi',
-    deepLink: 'https://www.rtlplay.be/direct',
-    accentColor: '#60A5FA',
-    exactIds: ['rtlclub.be'],
-    keywords: ['rtl club', 'rtlclub'],
-  },
-  {
-    id: 'arte',
-    number: 15,
-    name: 'ARTE',
-    shortName: 'ARTE',
-    category: 'waals',
-    app: 'ARTE',
-    androidPackage: 'tv.arte.plus7',
-    deepLink: 'https://www.arte.tv/fr/direct/',
-    accentColor: '#F97316',
-    exactIds: ['artebelgique.be', 'arte.be'],
-    keywords: ['arte'],
-    legacyOrder: 9,
-  },
-  {
-    id: 'npo1',
-    number: 16,
-    name: 'NPO 1',
-    shortName: 'NPO 1',
-    category: 'nl',
-    app: 'NPO Start',
-    androidPackage: 'nl.uitzendinggemist',
-    deepLink: 'https://npo.nl/start/live?channel=NPO1',
-    accentColor: '#FB7185',
-    exactIds: ['npo1.be'],
-    keywords: ['npo 1', 'npo1'],
-  },
-];
+// Gedeelde zenderconfiguratie (ook gebruikt door fetch_epg.py).
+export const CHANNEL_CONFIGS: ChannelConfig[] = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'channels.json'), 'utf-8')
+) as ChannelConfig[];
 
 interface RawProgram {
   channelKey: string;
@@ -272,6 +55,7 @@ interface EpgCache {
 
 let memoryCache: EpgCache | null = null;
 let inflightFetch: Promise<EpgCache> | null = null;
+let lastForceRefreshAt = 0;
 
 function extractText(val: unknown): string {
   if (val == null) return '';
@@ -550,6 +334,15 @@ async function fetchLiveXmltv(): Promise<EpgCache> {
 }
 
 export async function getEpgCache(forceRefresh = false): Promise<EpgCache> {
+  // Cooldown: een geforceerde refresh mag hoogstens 1x per 5 minuten echt
+  // live fetchen; binnen die tijd geven we de bestaande cache terug.
+  if (forceRefresh && memoryCache && Date.now() - lastForceRefreshAt < FORCE_REFRESH_COOLDOWN_MS) {
+    return memoryCache;
+  }
+  if (forceRefresh) {
+    lastForceRefreshAt = Date.now();
+  }
+
   if (!forceRefresh && memoryCache && Date.now() - memoryCache.fetchedAt < CACHE_TTL_MS) {
     return memoryCache;
   }
@@ -662,8 +455,11 @@ export async function buildGuideResponse(options: {
 
 export async function buildLegacyGuideExport(): Promise<LegacyGuideExport> {
   const guide = await buildGuideResponse({ dayOffset: 0, windowMode: 'primetime' });
-  const legacyOrderIds = ['vrt1', 'canvas', 'vtm', 'vtm2', 'play4', 'play5', 'laune', 'rtltvi', 'arte'];
-  const channels = legacyOrderIds
+  const exportOrderIds = CHANNEL_CONFIGS
+    .filter((cfg) => cfg.exportOrder !== undefined)
+    .sort((a, b) => (a.exportOrder ?? 0) - (b.exportOrder ?? 0))
+    .map((cfg) => cfg.id);
+  const channels = exportOrderIds
     .map((id) => guide.channels.find((c) => c.id === id))
     .filter((c): c is Channel => Boolean(c))
     .map((c) => ({

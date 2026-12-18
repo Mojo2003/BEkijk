@@ -26,87 +26,39 @@ OUTPUT = Path("guide.json")
 WINDOW_START_HOUR = 6   # een tv-dag begint om 06:00
 WINDOW_HOURS = 42       # tv-dag + 18 uur van de volgende dag
 
+# Gedeelde zenderconfiguratie (ook gebruikt door src/server/epgService.ts).
+_CHANNEL_CONFIGS = json.loads(
+    (Path(__file__).parent / "channels.json").read_text(encoding="utf-8")
+)
+
 # (id, name, category, app, androidPackage, deepLink, exactIds, keywords, excludeKeywords)
 CHANNELS = [
-    ("vrt1", "VRT 1", "vlaams", "VRT MAX", "be.vrt.vrtnu",
-     "https://www.vrt.be/vrtmax/livestream/video/vrt1/",
-     ["vrt1.be", "een.be"], ["vrt 1", "vrt1", "een.be"], []),
-    ("canvas", "VRT Canvas", "vlaams", "VRT MAX", "be.vrt.vrtnu",
-     "https://www.vrt.be/vrtmax/livestream/video/canvas/",
-     ["canvas.be"], ["canvas", "vrt canvas"], []),
-    ("vtm", "VTM", "vlaams", "VTM GO", "be.vmma.vtm.zenderapp",
-     "https://www.vtmgo.be/vtmgo/live-kijken/vtm",
-     ["vtm.be"], ["vtm.be", "vtm hd", "vtm"],
-     ["vtm 2", "vtm2", "vtm 3", "vtm3", "vtm 4", "vtm4", "gold", "series", "xmas"]),
-    ("play4", "Play", "vlaams", "GoPlay", "be.goplay.app",
-     "https://www.goplay.be/tv-gids",
-     ["play.be", "play4.be"], ["play.be", "play4", "play 4", "vier"],
-     ["fictie", "actie", "reality", "crime", "more", "sports", "playboy"]),
-    ("vtm2", "VTM 2", "vlaams", "VTM GO", "be.vmma.vtm.zenderapp",
-     "https://www.vtmgo.be/vtmgo/live-kijken/vtm2",
-     ["vtm2.be"], ["vtm 2", "vtm2"], []),
-    ("play5", "Play Fictie", "vlaams", "GoPlay", "be.goplay.app",
-     "https://www.goplay.be/tv-gids",
-     ["playfictie.be", "play5.be"],
-     ["play fictie", "playfictie", "play5", "play 5", "vijf"], []),
-    ("play6", "Play Actie", "vlaams", "GoPlay", "be.goplay.app",
-     "https://www.goplay.be/tv-gids",
-     ["playactie.be", "play6.be"],
-     ["play actie", "playactie", "play6", "play 6", "zes"], []),
-    ("vtm3", "VTM 3", "vlaams", "VTM GO", "be.vmma.vtm.zenderapp",
-     "https://www.vtmgo.be/vtmgo/live-kijken/vtm3",
-     ["vtm3.be"], ["vtm 3", "vtm3"], []),
-    ("vtm4", "VTM 4", "vlaams", "VTM GO", "be.vmma.vtm.zenderapp",
-     "https://www.vtmgo.be/vtmgo/live-kijken/vtm4",
-     ["vtm4.be"], ["vtm 4", "vtm4"], []),
-    ("vtmgold", "VTM GOLD", "vlaams", "VTM GO", "be.vmma.vtm.zenderapp",
-     "https://www.vtmgo.be/vtmgo/live-kijken",
-     ["vtmgold.be", "vtmgold.nl"], ["vtm gold", "vtmgold"], []),
-    ("playreality", "Play Reality", "vlaams", "GoPlay", "be.goplay.app",
-     "https://www.goplay.be/tv-gids",
-     ["playreality.be"], ["play reality", "playreality"], []),
-    ("playcrime", "Play Crime", "vlaams", "GoPlay", "be.goplay.app",
-     "https://www.goplay.be/tv-gids",
-     ["playcrime.be"], ["play crime", "playcrime"], []),
-    ("ketnet", "Ketnet", "vlaams", "VRT MAX", "be.vrt.vrtnu",
-     "https://www.vrt.be/vrtmax/livestream/video/ketnet/",
-     ["ketnet.be"], ["ketnet"], []),
-    ("laune", "La Une", "waals", "RTBF Auvio", "be.rtbf.auvio",
-     "https://auvio.rtbf.be/direct",
-     ["laune.be"], ["la une", "laune"], []),
-    ("tipik", "Tipik", "waals", "RTBF Auvio", "be.rtbf.auvio",
-     "https://auvio.rtbf.be/direct",
-     ["tipik.be"], ["tipik"], ["vision", "radio"]),
-    ("rtltvi", "RTL TVI", "waals", "RTL play", "com.tapptic.rtl.tvi",
-     "https://www.rtlplay.be/direct",
-     ["rtltvi.be"], ["rtl tvi", "rtltvi", "rtl-tvi"], []),
-    ("rtlclub", "RTL club", "waals", "RTL play", "com.tapptic.rtl.tvi",
-     "https://www.rtlplay.be/direct",
-     ["rtlclub.be"], ["rtl club", "rtlclub"], []),
-    ("arte", "ARTE", "waals", "ARTE", "tv.arte.plus7",
-     "https://www.arte.tv/fr/direct/",
-     ["artebelgique.be", "arte.be"], ["arte"], []),
-    ("npo1", "NPO 1", "nl", "NPO Start", "nl.uitzendinggemist",
-     "https://npo.nl/start/live?channel=NPO1",
-     ["npo1.be"], ["npo 1", "npo1"], []),
+    (
+        cfg["id"],
+        cfg["name"],
+        cfg["category"],
+        cfg["app"],
+        cfg["androidPackage"],
+        cfg["deepLink"],
+        cfg["exactIds"],
+        cfg["keywords"],
+        cfg.get("excludeKeywords", []),
+    )
+    for cfg in _CHANNEL_CONFIGS
 ]
 
 # Volgorde en selectie van guide.json (zoals buildLegacyGuideExport)
 EXPORT_IDS = [
-    "vrt1", "canvas",
-    "vtm", "vtm2", "vtm3", "vtm4", "vtmgold",
-    "play4", "play5", "play6", "playreality", "playcrime",
-    "laune", "rtltvi", "arte",
+    cfg["id"]
+    for cfg in sorted(
+        (c for c in _CHANNEL_CONFIGS if c.get("exportOrder") is not None),
+        key=lambda c: c["exportOrder"],
+    )
 ]
 
 # Zenderbadge in de app: (korte tekst, accentkleur). Geen echte logo's, wel herkenbare kleuren.
 BADGES = {
-    "vrt1": ("VRT 1", "#00A8E8"), "canvas": ("CANVAS", "#38BDF8"),
-    "vtm": ("VTM", "#F59E0B"), "vtm2": ("VTM 2", "#FB923C"),
-    "vtm3": ("VTM 3", "#FBBF24"), "vtm4": ("VTM 4", "#D97706"), "vtmgold": ("GOLD", "#EAB308"),
-    "play4": ("PLAY", "#10B981"), "play5": ("FICTIE", "#34D399"), "play6": ("ACTIE", "#2DD4BF"),
-    "playreality": ("REALITY", "#A78BFA"), "playcrime": ("CRIME", "#F87171"),
-    "laune": ("LA UNE", "#EF4444"), "rtltvi": ("RTL TVI", "#3B82F6"), "arte": ("ARTE", "#F97316"),
+    cfg["id"]: (cfg["shortName"], cfg["accentColor"]) for cfg in _CHANNEL_CONFIGS
 }
 
 GENRE_RULES = [
