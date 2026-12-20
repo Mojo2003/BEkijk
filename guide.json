@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 11:04",
+  "updatedAt": "2026-12-20 20:59",
   "windowStartHour": 6,
   "windowStartTs": 1797742800000,
   "channels": [
@@ -642,6 +642,69 @@
           "durationMins": 25,
           "genre": "Serie & Fictie",
           "desc": "Zal het plannetje van Anna lukken tijdens haar verjaardagsfeestje? Simonne en Frank manen Kaat aan tot actie. Marie zorgt ervoor dat Peter enkele dagen kan genieten van rust. Andreas moet zijn hebben en houden alweer bijeenpakken. Robin breekt in de armen van zijn vader."
+        },
+        {
+          "title": "Vrede op aarde",
+          "start": "21:00",
+          "end": "22:00",
+          "startMins": 2340,
+          "durationMins": 60,
+          "genre": "Programma",
+          "desc": "Sven de Leijer blikt met zijn gasten terug op 2026. In de rubriek Wetstraatpraat overloopt Sven de krantenkoppen van januari met onze politici. In de studio wordt Elodie Gabiasherenigd met haar oudste fan, Peter Van de Veire viert 20 jaar ochtendshow en Birgit Aertgeerts komt met een geheime challenge waarmee ze Sve..."
+        },
+        {
+          "title": "De Warmste Dag",
+          "start": "22:00",
+          "end": "22:25",
+          "startMins": 2400,
+          "durationMins": 25,
+          "genre": "Programma",
+          "desc": "Fien Germijns blikt terug op wat Vlaanderen en Brussel in beweging bracht. Bijzondere acties voor De Warmste Week, persoonlijke verhalen, onverwachte ontmoetingen en hartverwarmende momenten krijgen er een plek."
+        },
+        {
+          "title": "Start to race",
+          "start": "22:25",
+          "end": "23:15",
+          "startMins": 2425,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "D-day! Onze drie piloten staan klaar voor hun ultieme uitdaging: de 25 Uur Fun Cup op het legendarische circuit van Spa-Francorchamps. Urenlang racen, fysieke en mentale uitputting en spanning tot de allerlaatste ronde. Houden onze piloten stand en slagen ze erin om deze loodzware race tot een goed einde te brengen?"
+        },
+        {
+          "title": "VRT NWS laat",
+          "start": "23:15",
+          "end": "23:32",
+          "startMins": 2475,
+          "durationMins": 17,
+          "genre": "Nieuws & Actua",
+          "desc": "Compleet nieuwsoverzicht. Met het laatste nieuws, interviews, sport en de weersverwachting."
+        },
+        {
+          "title": "Eurodreams",
+          "start": "23:32",
+          "end": "23:35",
+          "startMins": 2492,
+          "durationMins": 3,
+          "genre": "Programma",
+          "desc": "Over de trekking van de lotto EuroDreams."
+        },
+        {
+          "title": "Het weer (laat)",
+          "start": "23:35",
+          "end": "23:40",
+          "startMins": 2495,
+          "durationMins": 5,
+          "genre": "Nieuws & Actua",
+          "desc": "Dagelijks programma waarin de weersvoorspelling wordt gepresenteerd."
+        },
+        {
+          "title": "Kamp Fly",
+          "start": "23:40",
+          "end": "00:25",
+          "startMins": 2500,
+          "durationMins": 20,
+          "genre": "Programma",
+          "desc": "Een half jaar na Kamp Fly ontvangt Tom alle deelnemers voor een uitgebreide terugblik op het kamp. Hoe gaat het met de acht schoolverlaters? Hebben ze iets opgestoken van Fly en co? Wat passen ze toe? En hebben de acht schoolverlaters hun draai gevonden op school en in het leven?"
         }
       ]
     },
@@ -870,6 +933,42 @@
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Simon reist van de noordelijkste uithoek van Noorwegen tot diep in Lapland, een reis door een wereld waar schoonheid en spanning hand in hand gaan. Maar dit is geen gewone reisgids."
+        },
+        {
+          "title": "Concorde: The Untold Story",
+          "start": "21:00",
+          "end": "21:50",
+          "startMins": 2340,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Dit is het verhaal van de spannende race om het eerste supersonische vliegtuig te bouwen, met als deelnemers de Europese Concorde, de Russische TU144 en de Amerikaanse Boeing 2707. We focussen op de naoorlogse jetrevolutie."
+        },
+        {
+          "title": "Nomaden",
+          "start": "21:50",
+          "end": "22:18",
+          "startMins": 2390,
+          "durationMins": 28,
+          "genre": "Documentaire",
+          "desc": "In het centrum van Australië leven verschillende inheemse gemeenschappen, elk met hun eigen cultuur en tradities. Muziek en taal spelen een belangrijke rol in het bewaren van hun geschiedenis. Nomade Ruben De Maere trekt naar de afgelegen APY Lands, waar hij ontdekt hoe muzikanten hun culturele erfgoed levend prober..."
+        },
+        {
+          "title": "Het weer",
+          "start": "22:18",
+          "end": "22:20",
+          "startMins": 2418,
+          "durationMins": 2,
+          "genre": "Nieuws & Actua",
+          "desc": "Dagelijks programma waarin de weersvoorspelling wordt gepresenteerd."
+        },
+        {
+          "title": "90 minutes",
+          "start": "22:20",
+          "end": "00:20",
+          "startMins": 2420,
+          "durationMins": 100,
+          "genre": "Programma",
+          "desc": "Voetbalmagazine waarin de voetbalactualiteit wordt besproken."
         }
       ]
     },
@@ -1449,6 +1548,33 @@
           "durationMins": 70,
           "genre": "Serie & Fictie",
           "desc": "Johan geniet voor het eerst in jaren opnieuw van een parapentvlucht. Beau en zijn band treden op aan de Belgische kust en nemen de hele familie mee. Vlak voor het hoogseizoen viert het gezin van Staf vakantie aan de Zweedse westkust."
+        },
+        {
+          "title": "Gevangenisdirecteurs",
+          "start": "21:45",
+          "end": "22:55",
+          "startMins": 2385,
+          "durationMins": 70,
+          "genre": "Programma",
+          "desc": "Directeur Ann De Meyer krijgt in Gent bezoek van een Nederlandse journaliste en in Antwerpen geeft directeur An Janssens een rondleiding in de nieuwe gevangenis. Beide directeurs houden een plechtig moment waarop de nieuwe beambten hun eed afleggen."
+        },
+        {
+          "title": "Single Bells",
+          "start": "22:55",
+          "end": "23:30",
+          "startMins": 2455,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Mina zoekt contact met Patrick, de vader die Roel al jaren uit zijn leven weert. Daffy probeert haar reispas te regelen en Babs duwt Thomas opnieuw het datingcircuit in, maar zijn verdriet om Laura blijkt nog lang niet verwerkt."
+        },
+        {
+          "title": "Dancing with the Stars",
+          "start": "23:30",
+          "end": "01:55",
+          "startMins": 2490,
+          "durationMins": 30,
+          "genre": "Programma",
+          "desc": "De dansvloer staat in het teken van kerst. De overgebleven danskoppels brengen feestelijke choreografieën om de jury en het publiek te overtuigen. Na de jurypunten en de kijkersstemmen moet opnieuw een koppel het strijdtoneel verlaten."
         }
       ]
     },
@@ -1632,6 +1758,15 @@
           "durationMins": 230,
           "genre": "Programma",
           "desc": "Vanavond staan er in Londen vier wedstrijden uit de tweede ronde (best of 5 sets) op het programma."
+        },
+        {
+          "title": "Motorway Cops USA",
+          "start": "23:50",
+          "end": "00:50",
+          "startMins": 2510,
+          "durationMins": 10,
+          "genre": "Programma",
+          "desc": "Een melding over gestolen benzine leidt luitenant Frank Stacey naar de lokale school. Patrouilleagent Bill Gibson wordt opgeroepen voor een vermoedelijke autodiefstal."
         }
       ]
     },
@@ -1833,6 +1968,15 @@
           "durationMins": 130,
           "genre": "Programma",
           "desc": "Wanneer vier middelbare scholieren een oude videogame ontdekken, worden ze direct in het spel getrokken. Vrij letterlijk. Ze worden namelijk midden in de jungle wakker in de lichamen van de personages. Dit is de start van een weergaloos avontuur, de vier moeten het gevaarlijke spel zien te spelen zodat ze niet de re..."
+        },
+        {
+          "title": "Dear Santa",
+          "start": "22:45",
+          "end": "00:45",
+          "startMins": 2445,
+          "durationMins": 75,
+          "genre": "Programma",
+          "desc": "In de aanloop naar Kerstmis schrijft de jonge Liam een verlanglijstje, maar door een ongelukkige spelfout stuurt hij zijn brief per ongeluk naar Satan in plaats van naar de Kerstman. De duivel besluit Liam een bezoekje te brengen."
         }
       ]
     },
@@ -2079,6 +2223,24 @@
           "durationMins": 120,
           "genre": "Programma",
           "desc": "Een vader zint op wraak nadat zijn zoon in het kruisvuur van een gevecht tussen twee bendes terechtkomt en op kerstavond sterft. Hij neemt vechtlessen en zet alles op alles om fysiek klaar te zijn voor een confrontatie met de moordenaar."
+        },
+        {
+          "title": "Fawlty Towers",
+          "start": "22:35",
+          "end": "23:10",
+          "startMins": 2435,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Basil heeft 75 pond gewonnen met de paardenrennen. Omdat hij van Sybil niet mag gokken, moet hij de herkomst van het geld verborgen houden. Ondertussen beweert de oude en hardhorige Mrs. Richards dat iemand in het hotel haar geld heeft gestolen."
+        },
+        {
+          "title": "Fawlty Towers",
+          "start": "23:10",
+          "end": "00:00",
+          "startMins": 2470,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Basil vermoedt dat een van de hotelgasten een vrouw heeft binnengesmokkeld in zijn kamer en hij gaat op zoek naar de dame. Daarbij gedraagt hij zich zo vreemd dat Sybil denkt dat hij een Australische gast probeert te verleiden."
         }
       ]
     },
@@ -2406,6 +2568,51 @@
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Emiel en Victor lopen in een homobar Jean-Paul tegen het lijf. Hij is per ongeluk in de zaak beland en doet alsof hij zijn vader niet kent. Francis heeft opnieuw een afspraakje met Lea."
+        },
+        {
+          "title": "Pa heeft een lief",
+          "start": "21:05",
+          "end": "21:40",
+          "startMins": 2345,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Betty heeft een flinke boon voor Francis. Omdat ze weet dat hij op vrouwen met lange benen valt, koopt ze speciaal voor hem schoenen met hoge hakken."
+        },
+        {
+          "title": "Tegen de Sterren Op",
+          "start": "21:40",
+          "end": "22:20",
+          "startMins": 2380,
+          "durationMins": 40,
+          "genre": "Programma",
+          "desc": "De acteurs zullen nog meer en sneller op de actualiteit inspelen. Ze kruipen ook in de huid van tal van nieuwe personages en ook de echte BV's zullen oog in oog komen te staan met hun 'dubbelgangers'."
+        },
+        {
+          "title": "Cheers",
+          "start": "22:20",
+          "end": "22:55",
+          "startMins": 2420,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Het spel van een hockeykeeper wordt alsmaar slechter als hij met Carla begint te daten."
+        },
+        {
+          "title": "Nonkel Jef",
+          "start": "22:55",
+          "end": "23:25",
+          "startMins": 2455,
+          "durationMins": 30,
+          "genre": "Programma",
+          "desc": "Een productiehuis wil een reportage maken over Jef. Johnny heeft een auto gekocht voor Odette."
+        },
+        {
+          "title": "Are You Being Served?",
+          "start": "23:25",
+          "end": "00:05",
+          "startMins": 2485,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Wanneer de verkoopcijfers beginnen te dalen, wordt het personeel gevraagd mee te denken over hoe de inkomsten verbeterd kunnen worden. Een modeshow behoort tot de mogelijkheden, alleen het vinden van geschikte modellen blijkt een uitdaging."
         }
       ]
     },
@@ -2864,83 +3071,83 @@
       "accentColor": "#34D399",
       "programs": [
         {
-          "title": "Bockies Haardvuur",
-          "start": "05:00",
-          "end": "07:00",
+          "title": "Monster-in-Law",
+          "start": "06:00",
+          "end": "07:35",
           "startMins": 0,
-          "durationMins": 60,
+          "durationMins": 95,
           "genre": "Programma",
-          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+          "desc": "Charlotte vindt eindelijk de liefde van haar leven na een reeks van vreselijke blind dates. Haar perfecte man is Kevin. Helaas doet zijn genadeloze moeder er alles aan om hun relatie te beëindigen. Als Charlotte hierachter komt, is ze razend."
         },
         {
           "title": "Castle",
-          "start": "07:00",
-          "end": "07:50",
-          "startMins": 60,
-          "durationMins": 50,
+          "start": "07:35",
+          "end": "08:15",
+          "startMins": 95,
+          "durationMins": 40,
           "genre": "Programma",
           "desc": "Een theateracteur, in de rol van Hamlet, wordt vermoord; Castle en Beckett gaan backstage en onderzoeken de zaak. Ondertussen wordt Kevin meegesleurd in zijn dochters kinderfeestje."
         },
         {
           "title": "Geen uitzending",
-          "start": "07:50",
-          "end": "08:20",
-          "startMins": 110,
+          "start": "08:15",
+          "end": "08:45",
+          "startMins": 135,
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Geen uitzending."
         },
         {
           "title": "Castle",
-          "start": "08:20",
-          "end": "09:15",
-          "startMins": 140,
+          "start": "08:45",
+          "end": "09:40",
+          "startMins": 165,
           "durationMins": 55,
           "genre": "Programma",
           "desc": "Een met bijlenzwaaiende psychiatrisch patiënt valt dood neer in het kantoor van Castle. Hij onderzoekt de zaak samen met Beckett, Castle denkt dat ze te maken hebben met de Antichrist."
         },
         {
           "title": "Castle",
-          "start": "09:15",
-          "end": "10:10",
-          "startMins": 195,
-          "durationMins": 55,
+          "start": "09:40",
+          "end": "10:30",
+          "startMins": 220,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Castle en Beckett hebben een aanwijzing, en staan klaar om de strijd aan te gaan met LokSat. Maar een onverwachte kanteling zorgt ervoor dat alles in gevaar is."
         },
         {
           "title": "Rizzoli & Isles",
-          "start": "10:10",
-          "end": "11:10",
-          "startMins": 250,
+          "start": "10:30",
+          "end": "11:30",
+          "startMins": 270,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Rechercheur Jane Rizzoli en lijkschouwer Maura Isles onderzoeken de moord op een rijk stel."
         },
         {
           "title": "Rizzoli & Isles",
-          "start": "11:10",
-          "end": "12:05",
-          "startMins": 310,
-          "durationMins": 55,
+          "start": "11:30",
+          "end": "12:20",
+          "startMins": 330,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Het team onderzoekt een mogelijke copycat van de Boston Strangler. Jane botst met haar nieuwe baas en Maura komt in de problemen met haar gewoonte om ieders problemen te analyseren."
         },
         {
           "title": "Rizzoli & Isles",
-          "start": "12:05",
-          "end": "13:00",
-          "startMins": 365,
-          "durationMins": 55,
+          "start": "12:20",
+          "end": "13:10",
+          "startMins": 380,
+          "durationMins": 50,
           "genre": "Serie & Fictie",
           "desc": "Jane en Maura onderzoeken de dood van een vijftienjarige jongen wiens familie uit Kaapverdië komt. De omstandigheden zijn mysterieus. Janes moeder regelt een verrassingsdate voor haar."
         },
         {
           "title": "Rizzoli & Isles",
-          "start": "13:00",
+          "start": "13:10",
           "end": "14:00",
-          "startMins": 420,
-          "durationMins": 60,
+          "startMins": 430,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Nadat een studente op klaarlichte dag wordt neergeschoten, blijkt uit het onderzoek dat ze meerdere geheimen bij zich droeg. Ondertussen krijgt Janes moeder Angela ruzie met haar vader over de auto."
         },
@@ -2974,18 +3181,18 @@
         {
           "title": "Criminal Minds",
           "start": "16:45",
-          "end": "17:45",
+          "end": "17:40",
           "startMins": 645,
-          "durationMins": 60,
+          "durationMins": 55,
           "genre": "Programma",
           "desc": "Het BAU-team moet een oude zaak van Rossi en Gideon heropenen om een ontsnapte gevangene te kunnen opsporen. Ze halen daarbij herinneringen op, op zoek naar een nieuwe aanwijzing."
         },
         {
           "title": "Criminal Minds",
-          "start": "17:45",
+          "start": "17:40",
           "end": "18:35",
-          "startMins": 705,
-          "durationMins": 50,
+          "startMins": 700,
+          "durationMins": 55,
           "genre": "Programma",
           "desc": "Het BAU-team begeeft zich naar Indianapolis, Indiana, waar een koffiebar werd opgeblazen. Er zou een verband zijn met een aanslag op een school eerder die week."
         },
@@ -3019,36 +3226,36 @@
         {
           "title": "Boston Blue",
           "start": "21:15",
-          "end": "22:10",
+          "end": "22:15",
           "startMins": 915,
-          "durationMins": 55,
+          "durationMins": 60,
           "genre": "Programma",
           "desc": "Lena en Danny raken verwikkeld in een moordonderzoek, wanneer een klokkenluider die betrokken was bij een van Mae's rechtszaken dood wordt aangetroffen. Ondertussen bereiden Jonah en Sean zich voor op hun eerste officiële werkdag."
         },
         {
           "title": "Memory of a Killer",
-          "start": "22:10",
+          "start": "22:15",
           "end": "23:10",
-          "startMins": 970,
-          "durationMins": 60,
+          "startMins": 975,
+          "durationMins": 55,
           "genre": "Programma",
           "desc": "Na een schokkende onthulling probeert Angelo in een race tegen de klok de mensen van wie hij houdt te beschermen tegen de vernietigende acties van The Ferryman."
         },
         {
           "title": "Memory of a Killer",
           "start": "23:10",
-          "end": "00:05",
+          "end": "00:10",
           "startMins": 1030,
-          "durationMins": 55,
+          "durationMins": 60,
           "genre": "Serie & Fictie",
           "desc": "EpN: 10, TE: 10 Wanneer huurmoordenaar Angelo te maken krijgt met een vroege vorm van Alzheimer, botsen zijn werelden en brengt hij zijn familie in gevaar."
         },
         {
           "title": "Poker Face",
-          "start": "00:05",
+          "start": "00:10",
           "end": "01:15",
-          "startMins": 1085,
-          "durationMins": 70,
+          "startMins": 1090,
+          "durationMins": 65,
           "genre": "Programma",
           "desc": "Charlie probeert een nieuw leven op te bouwen in de stad, maar haar housewarming komt in gevaar wanneer een buur op verdachte wijze om het leven komt."
         },
@@ -3064,18 +3271,18 @@
         {
           "title": "Watson",
           "start": "02:10",
-          "end": "02:55",
+          "end": "02:50",
           "startMins": 1210,
-          "durationMins": 45,
+          "durationMins": 40,
           "genre": "Programma",
           "desc": "In een race tegen de klok proberen Watson en de Fellows een man en zijn zwangere vrouw uit een zinkgat te redden. De toekomst van Ingrids therapiegroep is onzeker."
         },
         {
           "title": "Watson",
-          "start": "02:55",
+          "start": "02:50",
           "end": "03:35",
-          "startMins": 1255,
-          "durationMins": 40,
+          "startMins": 1250,
+          "durationMins": 45,
           "genre": "Programma",
           "desc": "Een patiënt met een mysterieuze neurologische aandoening komt aan bij de kliniek. Watson en zijn team ontdekken dat de patiënt tijdens een traumatische situatie in de kindertijd gedwongen werd de eigen ouders op te eten. Ondertussen vraagt Adam zich af hoe zijn toekomst eruit gaat zien nu hij vader wordt."
         },
@@ -3249,6 +3456,42 @@
           "durationMins": 105,
           "genre": "Serie & Fictie",
           "desc": "Wanneer hun plannen voor een vakantie-uitje in het water vallen, moet een koppel hun kerstdagen doorbrengen met hun familie. Terwijl Brad niet kan wachten tot de uren voorbij zijn, overweegt Kate of haar familie geschift is of niet."
+        },
+        {
+          "title": "Friends",
+          "start": "22:20",
+          "end": "22:55",
+          "startMins": 2420,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "De vrienden fantaseren over hoe anders hun leven had kunnen lopen: Rachel en Ross hebben elk een liefdeloos huwelijk, Monica is een maagd met overgewicht, de arme Chandler werkt voor tv-ster Joey, en Phoebe is een gestreste beurshandelaar."
+        },
+        {
+          "title": "Friends",
+          "start": "22:55",
+          "end": "23:25",
+          "startMins": 2455,
+          "durationMins": 30,
+          "genre": "Programma",
+          "desc": "In de doorlopende fantasie van de vrienden geeft Ross de aanzet tot een trio met zijn vrouw en een vriendin, en valt hij vervolgens buiten de boot. Chandler en Monica helpen elkaar over de eenzaamheid heen. Phoebe glipt weg uit het ziekenhuis."
+        },
+        {
+          "title": "Modern Family",
+          "start": "23:25",
+          "end": "23:55",
+          "startMins": 2485,
+          "durationMins": 30,
+          "genre": "Programma",
+          "desc": "Het huis van de Dunphy's barst uit zijn voegen wanneer Dylans hippiemoeder intrekt en Jerry, de eenzame stiefvader van Claire, op bezoek wil komen. Jay en Gloria proberen Manny te helpen met zijn liefdesverdriet."
+        },
+        {
+          "title": "Modern Family",
+          "start": "23:55",
+          "end": "00:30",
+          "startMins": 2515,
+          "durationMins": 5,
+          "genre": "Programma",
+          "desc": "Cameron hoopt iedereen tevreden te houden bij het jaarlijkse kerstdiner. Claire probeert Jay te vermijden wanneer hij van plan is haar een baan aan te bieden bij zijn bedrijf. Luke moet de gevolgen onder ogen zien na zijn zoen met Manny's ex."
         }
       ]
     },
@@ -3265,162 +3508,162 @@
         {
           "title": "Bockies Haardvuur",
           "start": "05:00",
-          "end": "06:05",
+          "end": "06:10",
           "startMins": 0,
-          "durationMins": 5,
+          "durationMins": 10,
           "genre": "Programma",
           "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "Hawaii Five-0",
-          "start": "06:05",
-          "end": "06:45",
-          "startMins": 5,
+          "start": "06:10",
+          "end": "06:50",
+          "startMins": 10,
           "durationMins": 40,
           "genre": "Nieuws & Actua",
           "desc": "McGarrett overschrijdt een grens en wordt gearresteerd tijdens het onderzoek naar de dood van zijn voormalige SEAL-partner. Zijn partner stierf tijdens een noodlanding op een vliegdekschip. Adam keert terug naar Oahu met slecht nieuws."
         },
         {
           "title": "Hawaii Five-0",
-          "start": "06:45",
-          "end": "07:30",
-          "startMins": 45,
+          "start": "06:50",
+          "end": "07:35",
+          "startMins": 50,
           "durationMins": 45,
           "genre": "Programma",
           "desc": "McGarrett onderzoekt een oude zaak waar zijn grootvader en de beroemde Honolulu detective Chang Apana aan werkten in de jaren veertig. McGarrett en Dany maken zich op voor de opening van hun restaurant."
         },
         {
           "title": "Hawaii Five-0",
-          "start": "07:30",
+          "start": "07:35",
           "end": "08:25",
-          "startMins": 90,
-          "durationMins": 55,
+          "startMins": 95,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Grovers ouders en broer komen aan op het eiland Oahu om Thanksgiving te vieren. Een diefstal loopt mis en de dief wordt verpletterd door een lege kluis. Hij overleeft het ongeval niet."
         },
         {
           "title": "Hawaii Five-0",
           "start": "08:25",
-          "end": "09:25",
+          "end": "09:20",
           "startMins": 145,
-          "durationMins": 60,
+          "durationMins": 55,
           "genre": "Programma",
           "desc": "Een buurtwaker wordt vermoord na de arrestatie van een burger. Het team duikt in de wereld van superhelden en strips om de moordenaar te vinden."
         },
         {
           "title": "See No Evil",
-          "start": "09:25",
-          "end": "10:25",
-          "startMins": 205,
+          "start": "09:20",
+          "end": "10:20",
+          "startMins": 200,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "De studente Samantha Josephson stapt in 2019 na een avondje uit met vrienden in wat ze voor haar Uber houdt. Ze wordt nooit meer levend teruggezien. Omdat de politie weinig aanwijzingen heeft, zijn camerabeelden cruciaal om de dader op te sporen."
         },
         {
           "title": "Geen uitzending",
-          "start": "10:25",
-          "end": "11:25",
-          "startMins": 265,
+          "start": "10:20",
+          "end": "11:20",
+          "startMins": 260,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Geen uitzending."
         },
         {
           "title": "See No Evil",
-          "start": "11:25",
+          "start": "11:20",
           "end": "12:25",
-          "startMins": 325,
-          "durationMins": 60,
+          "startMins": 320,
+          "durationMins": 65,
           "genre": "Programma",
           "desc": "Na een verontrustende melding over haar welzijn vinden agenten de 79-jarige Avanell Cowgill vermoord in haar huis. De rechercheurs hopen dat camerabeelden hen de nodige informatie zullen geven om de moordenaar te ontmaskeren."
         },
         {
           "title": "See No Evil",
           "start": "12:25",
-          "end": "13:30",
+          "end": "13:25",
           "startMins": 385,
-          "durationMins": 65,
+          "durationMins": 60,
           "genre": "Programma",
           "desc": "In 2014 wordt een Chinese studente dood teruggevonden in een universiteitsstad in Iowa. Camerabeelden wijzen op een geplande moord. De politie start een internationaal onderzoek om de dader op te sporen."
         },
         {
           "title": "See No Evil",
-          "start": "13:30",
-          "end": "14:30",
-          "startMins": 450,
+          "start": "13:25",
+          "end": "14:25",
+          "startMins": 445,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Miljoenen Amerikanen worden dagelijks gefilmd door bewakingscamera's. De meesten zijn gewone mensen die hun leven leiden. Maar sommigen worden vastgelegd terwijl ze zware misdaden plegen."
         },
         {
           "title": "See No Evil",
-          "start": "14:30",
-          "end": "15:30",
-          "startMins": 510,
+          "start": "14:25",
+          "end": "15:25",
+          "startMins": 505,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "In augustus 1994 loopt een avondje uit bij Miami fataal af voor twee jonge vrouwen en een bekende clubeigenaar. Omdat er weinig bewijsmateriaal is, hopen speurders met beelden van een verborgen videocamera de moorden op te lossen."
         },
         {
           "title": "Anger Management",
-          "start": "15:30",
-          "end": "16:05",
-          "startMins": 570,
-          "durationMins": 35,
+          "start": "15:25",
+          "end": "15:55",
+          "startMins": 565,
+          "durationMins": 30,
           "genre": "Programma",
           "desc": "Charlie's patiënt trekt in bij Charlie's vader, Ed. Ze veroorzaken samen een auto-ongeluk, en Charlie moet opdraaien voor de schade."
         },
         {
           "title": "Anger Management",
-          "start": "16:05",
-          "end": "16:35",
-          "startMins": 605,
+          "start": "15:55",
+          "end": "16:25",
+          "startMins": 595,
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Als Kate aan Charlie dat één van haar patiënten nog maagd is wil Charlie haar helpen. Ondertussen is Jennifer woedend wanneer Sam een tatoeage neemt."
         },
         {
           "title": "Anger Management",
-          "start": "16:35",
-          "end": "17:05",
-          "startMins": 635,
-          "durationMins": 30,
+          "start": "16:25",
+          "end": "17:00",
+          "startMins": 625,
+          "durationMins": 35,
           "genre": "Programma",
           "desc": "Charlie raakt jaloers als Jennifer met een heel jong vriendje aan komt zetten. Ondertussen helpt Patrick Lacey bij de voorbereidingen voor een modellenklus."
         },
         {
           "title": "Anger Management",
-          "start": "17:05",
-          "end": "17:35",
-          "startMins": 665,
+          "start": "17:00",
+          "end": "17:30",
+          "startMins": 660,
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Charlie wordt gegijzeld tijdens een opstand in een gevangenis. Ondertussen organiseren Lacey, Nolan en Ed een surprisefeestje voor Patrick ter ere van zijn verjaardag."
         },
         {
           "title": "Anger Management",
-          "start": "17:35",
-          "end": "18:05",
-          "startMins": 695,
+          "start": "17:30",
+          "end": "18:00",
+          "startMins": 690,
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Charlie en Kate zijn bereid om onorthodoxe methoden aan te wenden om hun onderzoek te financieren. Verder blijkt Nolans nieuwe vriendinnetje wel heel jong te zijn."
         },
         {
           "title": "Anger Management",
-          "start": "18:05",
-          "end": "18:35",
-          "startMins": 725,
+          "start": "18:00",
+          "end": "18:30",
+          "startMins": 720,
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Charlie probeert te voorkomen dat Kate seks heeft met een hooggeplaatste bestuurder voor de financiering van hun onderzoek. Ondertussen geeft Martin relatieadvies aan Lacey."
         },
         {
           "title": "Anger Management",
-          "start": "18:35",
+          "start": "18:30",
           "end": "19:05",
-          "startMins": 755,
-          "durationMins": 30,
+          "startMins": 750,
+          "durationMins": 35,
           "genre": "Programma",
           "desc": "Charlie vraagt aan Sean of hij samen met hem een enorm feest te organiseren. Ondertussen zorgt Lacey er, per ongeluk, voor dat Ed verslaafd raakt aan drugs."
         },
@@ -3472,11 +3715,20 @@
         {
           "title": "The Girl With the Dragon Tattoo",
           "start": "00:55",
-          "end": "03:40",
+          "end": "03:30",
           "startMins": 1135,
-          "durationMins": 165,
+          "durationMins": 155,
           "genre": "Serie & Fictie",
           "desc": "De steenrijke Henrik Vanger vraagt journalist Mikael Blomkvist om de verdwijning van zijn nichtje, veertig jaar geleden, te onderzoeken. Blomkvist werkt samen met de zonderlinge hacker Lisbeth Salander. Ze graven diep in het verleden van de Vanger-familie en komen de donkerste geheimen tegen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "03:30",
+          "end": "03:40",
+          "startMins": 1290,
+          "durationMins": 10,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "Bockies Haardvuur",
@@ -3684,6 +3936,24 @@
           "durationMins": 135,
           "genre": "Programma",
           "desc": "Voordat hij 's werelds beroemdste chocoladefabriek opent, droomt een jonge Willy Wonka ervan snoepmaker te worden. Hij gaat op avontuur en ontmoet tijdens zijn reis een gevangengenomen Oempa Loempa."
+        },
+        {
+          "title": "Star Trek: Strange New Worlds",
+          "start": "22:50",
+          "end": "23:55",
+          "startMins": 2450,
+          "durationMins": 65,
+          "genre": "Programma",
+          "desc": "Pike voert een riskante reddingsactie uit achter de vijandelijke linies terwijl de landingsgroep op de vlucht is voor een dodelijke vijand."
+        },
+        {
+          "title": "Hawaii Five-0",
+          "start": "23:55",
+          "end": "01:00",
+          "startMins": 2515,
+          "durationMins": 5,
+          "genre": "Programma",
+          "desc": "Nadat hij een huurmoordenaar in zijn eigen huis heeft afgeslacht, vluchten McGarrett en Joe White naar Montana om zich voor te bereiden op een gevecht."
         }
       ]
     },
@@ -3698,218 +3968,272 @@
       "accentColor": "#A78BFA",
       "programs": [
         {
-          "title": "Het feestmenu van ..",
-          "start": "05:50",
-          "end": "06:40",
+          "title": "Bockies Haardvuur",
+          "start": "05:00",
+          "end": "06:35",
           "startMins": 0,
-          "durationMins": 40,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "06:35",
+          "end": "07:20",
+          "startMins": 35,
+          "durationMins": 45,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Het feestmenu van ..",
+          "start": "07:20",
+          "end": "08:10",
+          "startMins": 80,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Laat je tijdens de feestdagen inspireren door de njam-chefs die voor een compleet en overheerlijk feestmenu zorgen. Roger Van Damme zorgt op zijn eigen manier voor een feestelijk menu zonder stress."
         },
         {
           "title": "De Eregast",
-          "start": "06:40",
-          "end": "07:30",
-          "startMins": 40,
-          "durationMins": 50,
+          "start": "08:10",
+          "end": "08:55",
+          "startMins": 130,
+          "durationMins": 45,
           "genre": "Programma",
           "desc": "Vandaag ontvangt de heilige njam-drievuldigheid dé driesterrenchef van Antwerpen: Viki Geunes. Op het menu staan een rondje appels plukken en drie heerlijke gerechten: Italiaanse tartaar, hertenkalf Rossini en crème brûlée van witte chocolade."
         },
         {
           "title": "Nuances",
-          "start": "07:30",
-          "end": "07:55",
-          "startMins": 90,
-          "durationMins": 25,
+          "start": "08:55",
+          "end": "09:25",
+          "startMins": 175,
+          "durationMins": 30,
           "genre": "Programma",
           "desc": "Thierry Theys is erop uit om te koken met minder voor de hand liggende ingrediënten, dit keer duif."
         },
         {
           "title": "Comfort Food",
-          "start": "07:55",
-          "end": "08:10",
-          "startMins": 115,
+          "start": "09:25",
+          "end": "09:40",
+          "startMins": 205,
           "durationMins": 15,
           "genre": "Jeugd",
           "desc": "Gerechtjes die gezelligheid oproepen en iedereen doen glimlachen, kinderen inclusief. Het old time Favorite van Jeroen de Pauws dochter is een stevig slaatje met enorm veel gesmolten kaas en zelfgemaakte mikadostokjes."
         },
         {
           "title": "Merry Kiss Cam",
-          "start": "08:10",
-          "end": "09:55",
-          "startMins": 130,
-          "durationMins": 105,
+          "start": "09:40",
+          "end": "11:10",
+          "startMins": 220,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "Twee mensen uit heel verschillende werelden ontmoeten elkaar via een kisscam."
         },
         {
           "title": "The Art of Christmas",
-          "start": "09:55",
-          "end": "11:35",
-          "startMins": 235,
-          "durationMins": 100,
+          "start": "11:10",
+          "end": "12:40",
+          "startMins": 310,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "De nieuwste galerietentoonstelling van kunstenaar Liv James gaat letterlijk in vlammen op. Ze neemt een baan aan als docent op een plaatselijke basisschool om rond te komen."
         },
         {
           "title": "Goudappels",
-          "start": "11:35",
-          "end": "13:25",
-          "startMins": 335,
-          "durationMins": 110,
+          "start": "12:40",
+          "end": "14:15",
+          "startMins": 400,
+          "durationMins": 95,
           "genre": "Jeugd",
           "desc": "Alle ouders, kinderen en grootouders sluiten het jaar in stijl af in. Iedereen maakt zich op voor een feestelijke avond. Hoewel oudjaar sommigen ook een beetje mismoedig maakt. Zo beleven ze allemaal het middernachtelijk uur op hun eigen manier. Tijd om de balans op te maken én voor goede voornemens."
         },
         {
           "title": "Designing Christmas With You",
-          "start": "13:25",
-          "end": "15:10",
-          "startMins": 445,
-          "durationMins": 105,
+          "start": "14:15",
+          "end": "15:45",
+          "startMins": 495,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "Interieurontwerper Colbie Clark is gevraagd om het historische Chapman House te versieren voor het kerstbal, en wil zich zo bewijzen aan haar baas. Ze moet nauw samenwerken met Ben, de knappe manager van het landgoed."
         },
         {
           "title": "The Nutcracker Wish",
-          "start": "15:10",
-          "end": "16:55",
-          "startMins": 550,
-          "durationMins": 105,
+          "start": "15:45",
+          "end": "17:15",
+          "startMins": 585,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "Geen beschrijving beschikbaar."
         },
         {
           "title": "Leah's Perfect Gift",
-          "start": "16:55",
-          "end": "18:45",
-          "startMins": 655,
-          "durationMins": 110,
+          "start": "17:15",
+          "end": "18:55",
+          "startMins": 675,
+          "durationMins": 100,
           "genre": "Serie & Fictie",
           "desc": "Leah vergezelt haar vriend naar Connecticut om een traditionele kerst met zijn familie te beleven."
         },
         {
           "title": "A Very Vermont Christmas",
-          "start": "18:45",
+          "start": "18:55",
           "end": "20:35",
-          "startMins": 765,
-          "durationMins": 110,
+          "startMins": 775,
+          "durationMins": 100,
           "genre": "Serie & Fictie",
           "desc": "Een skikampioen en een brouwmeester uit Vermont vormen een onwaarschijnlijk duo om een seizoensgebonden bier te brouwen in de hoop zo het bedrijf van haar familie voor Kerstmis te kunnen redden."
         },
         {
           "title": "My Christmas Storybook with You",
           "start": "20:35",
-          "end": "22:20",
+          "end": "22:10",
           "startMins": 875,
-          "durationMins": 105,
+          "durationMins": 95,
           "genre": "Programma",
           "desc": "Om haar carrière te redden werkt een geliefde kinderboekenschrijfster samen met een stugge klusjesman aan een nieuw kerstboek. In een afgelegen hut ontstaat tijdens het schrijven onverwacht een warme kerstromance."
         },
         {
           "title": "A Sprinkle of Christmas",
-          "start": "22:20",
-          "end": "00:15",
-          "startMins": 980,
-          "durationMins": 115,
+          "start": "22:10",
+          "end": "23:50",
+          "startMins": 970,
+          "durationMins": 100,
           "genre": "Programma",
           "desc": "Bakker Libby heeft haar zaak net op tijd voor de kerst geopend. Ze belandt in een verhitte online vete met Peter nadat hij de bakkerij een vernietigende recensie heeft gegeven."
         },
         {
           "title": "A Christmas Frequency",
-          "start": "00:15",
-          "end": "02:10",
-          "startMins": 1095,
-          "durationMins": 115,
+          "start": "23:50",
+          "end": "01:20",
+          "startMins": 1070,
+          "durationMins": 90,
           "genre": "Entertainment",
           "desc": "De onlangs gescheiden Brooke presenteert een radiotalkshow. Als haar luistercijfers dalen, overtuigt producent Kenzie Brooke om de luisteraars te vertellen over haar scheiding en om live te daten tijdens de show."
         },
         {
           "title": "Bockies Haardvuur",
-          "start": "02:10",
+          "start": "01:20",
+          "end": "02:55",
+          "startMins": 1160,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "02:55",
+          "end": "04:30",
+          "startMins": 1255,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "04:30",
           "end": "05:00",
-          "startMins": 1210,
-          "durationMins": 170,
+          "startMins": 1350,
+          "durationMins": 30,
           "genre": "Programma",
           "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "Bockies Haardvuur",
           "start": "05:00",
-          "end": "07:15",
+          "end": "06:35",
           "startMins": 1380,
-          "durationMins": 135,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "06:35",
+          "end": "08:10",
+          "startMins": 1475,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "08:10",
+          "end": "08:30",
+          "startMins": 1570,
+          "durationMins": 20,
           "genre": "Programma",
           "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "De Gastentafel",
-          "start": "07:15",
-          "end": "07:55",
-          "startMins": 1515,
-          "durationMins": 40,
+          "start": "08:30",
+          "end": "09:15",
+          "startMins": 1590,
+          "durationMins": 45,
           "genre": "Programma",
           "desc": "Jan Buytaert bereidt verschillende gerechtjes die je enkel af hoeft te werken op het moment dat de gasten binnen zijn. De rest van de avond is het ook voor de gastvrouw- of heer alleen nog maar genieten."
         },
         {
           "title": "Roger van Damme: Desserts",
-          "start": "07:55",
-          "end": "08:15",
-          "startMins": 1555,
-          "durationMins": 20,
+          "start": "09:15",
+          "end": "09:30",
+          "startMins": 1635,
+          "durationMins": 15,
           "genre": "Programma",
           "desc": "Op basis van amandelen als centraal product maakt Roger van Damme een heerlijk dessert klaar."
         },
         {
           "title": "The Christmas Eve Feast",
-          "start": "08:15",
-          "end": "10:05",
-          "startMins": 1575,
-          "durationMins": 110,
+          "start": "09:30",
+          "end": "11:00",
+          "startMins": 1650,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "Silvy reist voor Kerstmis terug naar huis, naar Boston, om het 'Feest van de Zeven Vissen' voor te bereiden, terwijl haar oma herstelt van een blessure. Daar raakt ze gecharmeerd van Ethan, een lokale fotograaf die de maaltijd vastlegt."
         },
         {
           "title": "A Christmas Frequency",
-          "start": "10:05",
-          "end": "11:50",
-          "startMins": 1685,
-          "durationMins": 105,
+          "start": "11:00",
+          "end": "12:35",
+          "startMins": 1740,
+          "durationMins": 95,
           "genre": "Entertainment",
           "desc": "De onlangs gescheiden Brooke presenteert een radiotalkshow. Als haar luistercijfers dalen, overtuigt producent Kenzie Brooke om de luisteraars te vertellen over haar scheiding en om live te daten tijdens de show."
         },
         {
           "title": "We Met in December",
-          "start": "11:50",
-          "end": "13:30",
-          "startMins": 1790,
-          "durationMins": 100,
+          "start": "12:35",
+          "end": "14:10",
+          "startMins": 1835,
+          "durationMins": 95,
           "genre": "Programma",
           "desc": "Annie Lane en Dave Weeks ontmoeten elkaar in een vakantiehotel en worden verliefd. Wanneer ze elkaar uit het oog verliezen, gaan ze elk op hun eigen zoektocht, leren wijze lessen en maken keuzes die hun leven voorgoed veranderen."
         },
         {
           "title": "Merry Little Mystery",
-          "start": "13:30",
-          "end": "15:10",
-          "startMins": 1890,
-          "durationMins": 100,
+          "start": "14:10",
+          "end": "15:40",
+          "startMins": 1930,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "Natasha treedt in de voetsporen van haar opa als de geheime kerstman van de stad en bezorgt cadeautjes aan buren. Wanneer een journalist de identiteit van de gulle schenker wil ontrafelen, doet Natasha er alles aan om het geheim te bewaren."
         },
         {
           "title": "My Christmas Storybook with You",
-          "start": "15:10",
-          "end": "17:00",
-          "startMins": 1990,
-          "durationMins": 110,
+          "start": "15:40",
+          "end": "17:10",
+          "startMins": 2020,
+          "durationMins": 90,
           "genre": "Programma",
           "desc": "Om haar carrière te redden werkt een geliefde kinderboekenschrijfster samen met een stugge klusjesman aan een nieuw kerstboek. In een afgelegen hut ontstaat tijdens het schrijven onverwacht een warme kerstromance."
         },
         {
           "title": "The Holiday Spark",
-          "start": "17:00",
+          "start": "17:10",
           "end": "18:45",
-          "startMins": 2100,
-          "durationMins": 105,
+          "startMins": 2110,
+          "durationMins": 95,
           "genre": "Programma",
           "desc": "Wanneer illustrator Laura bij het met rook gevulde huis van haar ouders aankomt en daar een charmante brandweerman aantreft, slaat er onverwacht een vonk over."
         },
@@ -3925,11 +4249,20 @@
         {
           "title": "Honey's Christmas Wish",
           "start": "20:35",
-          "end": "22:20",
+          "end": "22:25",
           "startMins": 2315,
-          "durationMins": 105,
+          "durationMins": 110,
           "genre": "Programma",
           "desc": "Mysterieuze kerstcadeaus bij Honey's Guesthouse leiden Brittany naar een onverwachte romance, terwijl ze de identiteit van de geheime gever ontdekt."
+        },
+        {
+          "title": "Creating Christmas",
+          "start": "22:25",
+          "end": "00:15",
+          "startMins": 2425,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Harper, een lerares die hoopt door te breken als illustrator, werkt samen met Caleb, een veeleisende kinderboekenschrijver. Hij wil dat ze tijdens de kerstdagen doorwerken in een schilderachtig stadje in Colorado."
         }
       ]
     },
@@ -3946,81 +4279,81 @@
         {
           "title": "Bockies Haardvuur",
           "start": "05:00",
-          "end": "06:45",
+          "end": "06:35",
           "startMins": 0,
-          "durationMins": 45,
+          "durationMins": 35,
           "genre": "Programma",
           "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "Without a Trace",
-          "start": "06:45",
-          "end": "07:30",
-          "startMins": 45,
+          "start": "06:35",
+          "end": "07:20",
+          "startMins": 35,
           "durationMins": 45,
           "genre": "Programma",
           "desc": "Het team is een man op het spoor die verdween toen hij in de oceaan besloot te zwemmen. De relatie tussen Danny en Elena bloeit op."
         },
         {
           "title": "Cold Case",
-          "start": "07:30",
-          "end": "08:10",
-          "startMins": 90,
-          "durationMins": 40,
+          "start": "07:20",
+          "end": "08:05",
+          "startMins": 80,
+          "durationMins": 45,
           "genre": "Programma",
           "desc": "Rechercheur Lilly Rush interviewt een dienstmeisje dat meer dan vijfentwintig jaar eerder getuige was van de dood van een tienermeisje tijdens een feest op een luxe landgoed."
         },
         {
           "title": "Jesse Stone: Thin Ice",
-          "start": "08:10",
-          "end": "09:45",
-          "startMins": 130,
+          "start": "08:05",
+          "end": "09:40",
+          "startMins": 125,
           "durationMins": 95,
           "genre": "Programma",
           "desc": "Jesse Stone en kapitein Healy worden neergeschoten wanneer ze in Boston op eigen houtje op onderzoek uit gaan. Ondertussen leidt een cryptische brief vanuit Paradise de moeder van een ontvoerd kind naar Stone."
         },
         {
           "title": "Holly Jolly Homicides",
-          "start": "09:45",
-          "end": "10:40",
-          "startMins": 225,
+          "start": "09:40",
+          "end": "10:35",
+          "startMins": 220,
           "durationMins": 55,
           "genre": "Programma",
           "desc": "Tijdens Kerst wordt een geliefd familielid vergiftigd teruggevonden. Het onderzoek legt verborgen conflicten en onverwachte verdachten bloot achter de schijn van een warme feestperiode."
         },
         {
           "title": "Holly Jolly Homicides",
-          "start": "10:40",
-          "end": "11:35",
-          "startMins": 280,
+          "start": "10:35",
+          "end": "11:30",
+          "startMins": 275,
           "durationMins": 55,
           "genre": "Programma",
           "desc": "Een chique feestavond verandert in een misdaadscène wanneer een gast dood wordt teruggevonden. Onder de glitter ontdekt het onderzoek een mix van jaloezie, bedrog en verborgen rivaliteiten."
         },
         {
           "title": "Cold Justice",
-          "start": "11:35",
-          "end": "12:55",
-          "startMins": 335,
+          "start": "11:30",
+          "end": "12:50",
+          "startMins": 330,
           "durationMins": 80,
           "genre": "Programma",
           "desc": "Onderzoekers proberen geruchten te ontkrachten en de waarheid te achterhalen over de schokkende moord op een zeventienjarig meisje in Colorado."
         },
         {
           "title": "Cold Justice",
-          "start": "12:55",
-          "end": "13:50",
-          "startMins": 415,
+          "start": "12:50",
+          "end": "13:45",
+          "startMins": 410,
           "durationMins": 55,
           "genre": "Programma",
           "desc": "Kelly en Steve proberen de moord op te lossen van een vrouw die op brute wijze werd neergestoken en daarna in brand werd gestoken om de misdaad te verbergen."
         },
         {
           "title": "Cold Justice",
-          "start": "13:50",
+          "start": "13:45",
           "end": "14:45",
-          "startMins": 470,
-          "durationMins": 55,
+          "startMins": 465,
+          "durationMins": 60,
           "genre": "Programma",
           "desc": "Kelly en Steve onderzoeken een 28 jaar oude cold case waarbij een appartementencomplex in brand werd gestoken, wat leidde tot de moord op een jonge moeder en haar tweejarige zoontje."
         },
@@ -4036,18 +4369,18 @@
         {
           "title": "Cold Justice",
           "start": "15:40",
-          "end": "16:40",
+          "end": "16:35",
           "startMins": 580,
-          "durationMins": 60,
+          "durationMins": 55,
           "genre": "Serie & Fictie",
           "desc": "Kelly en Tonya onderzoeken een 24 jaar oude cold case van een viervoudige moord op drie generaties van dezelfde familie, waaronder een zes weken oude baby."
         },
         {
           "title": "24 Hours in Police Custody",
-          "start": "16:40",
+          "start": "16:35",
           "end": "17:40",
-          "startMins": 640,
-          "durationMins": 60,
+          "startMins": 635,
+          "durationMins": 65,
           "genre": "Programma",
           "desc": "Een blik achter de schermen van het onderzoek naar een van de ergste seriematige pedofielen van het land. Een zaak die agenten naar steeds duistere plekken voert wanneer er in de voormalige tuin van de dader diverse grote botten worden aangetroffen."
         },
@@ -4090,189 +4423,207 @@
         {
           "title": "Holly Jolly Homicides",
           "start": "21:35",
-          "end": "22:30",
+          "end": "22:35",
           "startMins": 935,
-          "durationMins": 55,
+          "durationMins": 60,
           "genre": "Programma",
           "desc": "Op nieuwjaarsdag slaat de feestvreugde om wanneer iemand onder verdachte omstandigheden sterft. Het onderzoek brengt verborgen spanningen en een dodelijk voornemen aan het licht achter de frisse start van het nieuwe jaar."
         },
         {
           "title": "True Crime Belgium",
-          "start": "22:30",
+          "start": "22:35",
           "end": "23:35",
-          "startMins": 990,
-          "durationMins": 65,
+          "startMins": 995,
+          "durationMins": 60,
           "genre": "Programma",
           "desc": "Op 18 mei 2013 wordt Leopoldine De Decker (76) door haar zoon dood aangetroffen in haar appartementje in de Antwerpse volkswijk 'Den Dam'. De schippersweduwe was gekneveld en haar gezicht afgeplakt met ducttape, waardoor ze was gestikt."
         },
         {
           "title": "Jesse Stone: No Remorse",
           "start": "23:35",
-          "end": "01:15",
+          "end": "01:20",
           "startMins": 1055,
-          "durationMins": 100,
+          "durationMins": 105,
           "genre": "Programma",
           "desc": "Voormalig politiechef Jesse Stone wordt geschorst, waarna hij door een vriend wordt ingehuurd om een reeks moorden in Boston te onderzoeken. Ondertussen helpt Stone zijn oude afdeling in Paradise met hun eigen misdaadgolf. Hij ontdekt verbanden tussen de moorden in Boston en de corruptie in Paradise. Terwijl hij wor..."
         },
         {
           "title": "Truth Be Told",
-          "start": "01:15",
-          "end": "02:15",
-          "startMins": 1155,
+          "start": "01:20",
+          "end": "02:20",
+          "startMins": 1160,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Om het meisje van de chantagevideo te vinden, vraagt Poppy Eva om hulp. Aames deelt verontrustende informatie over de camerabeelden van de plaats delict."
         },
         {
           "title": "Truth Be Told",
-          "start": "02:15",
+          "start": "02:20",
           "end": "03:00",
-          "startMins": 1215,
-          "durationMins": 45,
+          "startMins": 1220,
+          "durationMins": 40,
           "genre": "Programma",
           "desc": "Poppy is nog nauwelijks bijgekomen van een aanval, maar Poppy zoekt alweer verder naar de verdachte. Markus wil de hulp van Shreve inroepen."
         },
         {
           "title": "Bockies Haardvuur",
           "start": "03:00",
-          "end": "05:00",
+          "end": "04:35",
           "startMins": 1260,
-          "durationMins": 120,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "04:35",
+          "end": "05:00",
+          "startMins": 1355,
+          "durationMins": 25,
           "genre": "Programma",
           "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "Bockies Haardvuur",
           "start": "05:00",
-          "end": "06:30",
+          "end": "06:35",
           "startMins": 1380,
-          "durationMins": 90,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
+        },
+        {
+          "title": "Bockies Haardvuur",
+          "start": "06:35",
+          "end": "06:40",
+          "startMins": 1475,
+          "durationMins": 5,
           "genre": "Programma",
           "desc": "Sfeervolle wintervideo waarin televisie- en radiomaker Bockie De Repper gezellig plaatsneemt voor een knisperend haardvuur, ideaal om tijdens de koude dagen een warme sfeer in je woonkamer te brengen."
         },
         {
           "title": "Cold Case",
-          "start": "06:30",
-          "end": "07:15",
-          "startMins": 1470,
+          "start": "06:40",
+          "end": "07:25",
+          "startMins": 1480,
           "durationMins": 45,
           "genre": "Programma",
           "desc": "Rechercheur Lilly Rush interviewt een dienstmeisje dat meer dan vijfentwintig jaar eerder getuige was van de dood van een tienermeisje tijdens een feest op een luxe landgoed."
         },
         {
           "title": "Cold Justice",
-          "start": "07:15",
-          "end": "08:00",
-          "startMins": 1515,
-          "durationMins": 45,
+          "start": "07:25",
+          "end": "08:15",
+          "startMins": 1525,
+          "durationMins": 50,
           "genre": "Serie & Fictie",
           "desc": "Kelly en Tonya onderzoeken een 24 jaar oude cold case van een viervoudige moord op drie generaties van dezelfde familie, waaronder een zes weken oude baby."
         },
         {
           "title": "Snapped",
-          "start": "08:00",
-          "end": "08:50",
-          "startMins": 1560,
+          "start": "08:15",
+          "end": "09:05",
+          "startMins": 1575,
           "durationMins": 50,
           "genre": "Programma",
           "desc": "Een augustusdag verandert in een nachtmerrie-dag voor Bakersfield wanneer een vader vermoord wordt aangetroffen in een veld. De politie wordt langs een ongebruikelijk spoor van bewijsmateriaal geleid naar een op camera vastgelegde moordenaar."
         },
         {
           "title": "Buried in the Backyard",
-          "start": "08:50",
-          "end": "09:45",
-          "startMins": 1610,
-          "durationMins": 55,
+          "start": "09:05",
+          "end": "09:55",
+          "startMins": 1625,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Wanneer de populaire eigenaar van een boetiekmotel op een paradijselijk eiland in Florida verdwijnt te midden van tekenen van vals spel, werken de dodelijke geheimen van een schilderachtig strandstadje langzaam omhoog door het ongerepte witte zand."
         },
         {
           "title": "World's Most Evil Killers",
-          "start": "09:45",
-          "end": "10:40",
-          "startMins": 1665,
+          "start": "09:55",
+          "end": "10:50",
+          "startMins": 1675,
           "durationMins": 55,
           "genre": "Programma",
           "desc": "Seriemoordenaar Robert Hansen uit Alaska terroriseert de gemeenschap door meedogenloos het leven te beroven van minstens zeventien vrouwen tijdens een aangrijpende periode van tien jaar."
         },
         {
           "title": "Holly Jolly Homicides",
-          "start": "10:40",
-          "end": "11:40",
-          "startMins": 1720,
-          "durationMins": 60,
+          "start": "10:50",
+          "end": "11:45",
+          "startMins": 1730,
+          "durationMins": 55,
           "genre": "Programma",
           "desc": "Op kerstavond wordt een ogenschijnlijk warme familiebijeenkomst ruw verstoord door een onverwachte dood. Het onderzoek legt verborgen spanningen en een dodelijk motief bloot achter de feestelijke façade."
         },
         {
           "title": "Holly Jolly Homicides",
-          "start": "11:40",
-          "end": "12:40",
-          "startMins": 1780,
+          "start": "11:45",
+          "end": "12:45",
+          "startMins": 1785,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Een gezellige Friendsgiving loopt abrupt mis wanneer een van de gasten dood wordt aangetroffen. Het onderzoek onthult verborgen conflicten, jaloezie en een schokkende waarheid achter de vriendschappelijke sfeer."
         },
         {
           "title": "Cold Justice",
-          "start": "12:40",
-          "end": "13:35",
-          "startMins": 1840,
+          "start": "12:45",
+          "end": "13:40",
+          "startMins": 1845,
           "durationMins": 55,
           "genre": "Serie & Fictie",
           "desc": "Kelly en Tonya onderzoeken een 24 jaar oude cold case van een viervoudige moord op drie generaties van dezelfde familie, waaronder een zes weken oude baby."
         },
         {
           "title": "Snapped",
-          "start": "13:35",
-          "end": "14:25",
-          "startMins": 1895,
+          "start": "13:40",
+          "end": "14:30",
+          "startMins": 1900,
           "durationMins": 50,
           "genre": "Programma",
           "desc": "Een augustusdag verandert in een nachtmerrie-dag voor Bakersfield wanneer een vader vermoord wordt aangetroffen in een veld. De politie wordt langs een ongebruikelijk spoor van bewijsmateriaal geleid naar een op camera vastgelegde moordenaar."
         },
         {
           "title": "Deadly Greed",
-          "start": "14:25",
-          "end": "15:25",
-          "startMins": 1945,
+          "start": "14:30",
+          "end": "15:30",
+          "startMins": 1950,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Angela Murray berooft een oudere zakenman. Tanya Nelson neemt wraak op een waarzegster. Darlene Spears verkiest misdaad boven een eerlijke kans en Elaine Young verbergt haar financiële fouten door moord."
         },
         {
           "title": "Deadly Greed",
-          "start": "15:25",
-          "end": "16:25",
-          "startMins": 2005,
+          "start": "15:30",
+          "end": "16:30",
+          "startMins": 2010,
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Maureen McDermont vermoordt haar huisgenoot voor de levensverzekering. Maria Manning vermoordt haar rijke minnaar in de 19e eeuw. Angelika Gavare misbruikt het vertrouwen van een oudere buurvrouw."
         },
         {
           "title": "Homicide for the Holidays",
-          "start": "16:25",
+          "start": "16:30",
           "end": "17:20",
-          "startMins": 2065,
-          "durationMins": 55,
+          "startMins": 2070,
+          "durationMins": 50,
           "genre": "Programma",
           "desc": "Geliefde kerstboomboeren worden geëxecuteerd op de voorbank van hun auto en er wordt een klopjacht op hun moordenaar geopend die de rechercheurs meer dan drie decennia met de zaak bezighoudt voordat gerechtigheid eindelijk geschiedt."
         },
         {
           "title": "Homicide for the Holidays",
           "start": "17:20",
-          "end": "18:10",
+          "end": "18:15",
           "startMins": 2120,
-          "durationMins": 50,
+          "durationMins": 55,
           "genre": "Programma",
           "desc": "Nadat een gezin vermoord is aangetroffen in hun huis in Santa Claus, Georgia, hangt de jacht op hun moordenaar af van de ooggetuigenverklaring van de drie jonge dochters."
         },
         {
           "title": "Cold Justice",
-          "start": "18:10",
+          "start": "18:15",
           "end": "19:35",
-          "startMins": 2170,
-          "durationMins": 85,
+          "startMins": 2175,
+          "durationMins": 80,
           "genre": "Programma",
           "desc": "Kelly en Abbey onderzoeken de brute moord op een zwangere vrouw, die nog 112 kon bellen, maar overleed voordat ze haar dader kon noemen. Ooggetuigen in een nabijgelegen bar zouden kunnen helpen de zaak op te lossen."
         },
@@ -4293,6 +4644,33 @@
           "durationMins": 60,
           "genre": "Programma",
           "desc": "Wanneer het lichaam van een succesvolle advocaat wordt gevonden in een kanaal in Zuid-Florida, gebruiken rechercheurs innovatieve technologie om de gruwelijke stappen van een boosaardige moordenaar te volgen."
+        },
+        {
+          "title": "World's Most Evil Killers",
+          "start": "21:30",
+          "end": "22:30",
+          "startMins": 2370,
+          "durationMins": 60,
+          "genre": "Programma",
+          "desc": "Paul Runge, een berekende moordenaar, vindt en misleidt zijn slachtoffers via advertenties. Zijn zaak blijkt belangrijk in het voortdurende debat rondom het instellen van de doodstraf in Illinois."
+        },
+        {
+          "title": "Cold Case",
+          "start": "22:30",
+          "end": "23:25",
+          "startMins": 2430,
+          "durationMins": 55,
+          "genre": "Programma",
+          "desc": "Een vrouw vraagt Lilly om de moord op de eerste vrouw van haar verloofde te onderzoeken en wijst met de vinger naar een gevangene die een gevangenisstraf uitzit voor een niet-gerelateerde misdaad."
+        },
+        {
+          "title": "The Act",
+          "start": "23:25",
+          "end": "00:35",
+          "startMins": 2485,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Toegewijde moeder Dee Dee Blanchard en haar lieve dochter Gypsy komen aan in een nieuwe stad, waar Gypsy zich eenzaam voelt vanwege een overvloed aan medische problemen en waar ze graag vrienden wil maken."
         }
       ]
     },
@@ -4547,7 +4925,7 @@
           "startMins": 1415,
           "durationMins": 20,
           "genre": "Programma",
-          "desc": "Fin des programmes."
+          "desc": "Geen beschrijving beschikbaar."
         },
         {
           "title": "Viva For life - Les Matinées",
@@ -4764,6 +5142,24 @@
           "durationMins": 100,
           "genre": "Programma",
           "desc": "L'Arc-en-ciel est un authentique lieu associatif à Marmande qui accueille des personnes ordinaires, mais violentées par la vie. Ses adhérents se soutiennent mutuellement dans leur lutte contre les difficultés quotidiennes. Quand on menace de les expulser, un élan de solidarité s'organise autour de Pierre, le fondate..."
+        },
+        {
+          "title": "À la recherche de Pierre Richard",
+          "start": "22:00",
+          "end": "23:00",
+          "startMins": 2400,
+          "durationMins": 60,
+          "genre": "Programma",
+          "desc": "Sur les traces de l'acteur burlesque Pierre Richard, figure incontournable du cinéma français des années 1970 et 1980."
+        },
+        {
+          "title": "Portraits d'une exclusion : du chômage au CPAS",
+          "start": "23:00",
+          "end": "00:11",
+          "startMins": 2460,
+          "durationMins": 60,
+          "genre": "Programma",
+          "desc": "Dans l'intimité des entretiens individuels du CPAS de Liège, des personnes exclues du chômage viennent demander le revenu d'intégration sociale. Un huis clos où se révèle la réalité de celles et ceux que la réforme du chômage ébranle, et où se dessine le rôle des travailleurs sociaux, pris entre rigueur administrati..."
         }
       ]
     },
@@ -5145,6 +5541,42 @@
           "durationMins": 125,
           "genre": "Programma",
           "desc": "Cap sur la Belgique et son chocolat ! Au programme : des classiques ultra-gourmands, des trompe-l'œil bluffants et un invité : le youtubeur Joyca. Avec Cyril Lignac, les pâtissiers s'attaquent au chocolat liégeois, un grand classique belge."
+        },
+        {
+          "title": "Le meilleur pâtissier : qui réintégrera la tente ?",
+          "start": "22:35",
+          "end": "23:38",
+          "startMins": 2435,
+          "durationMins": 63,
+          "genre": "Programma",
+          "desc": "Le pâtissier sortant du jour et le gagnant du précédent face à face vont sublimer une des spécialités les plus connues de la Belgique : la gaufre ! Mais attention, ils devront réaliser une création hybride en mariant la gaufre à un grand classique de la pâtisserie. Noémie Honiat sera accompagnée d'un des plus grands..."
+        },
+        {
+          "title": "Météo",
+          "start": "23:38",
+          "end": "23:40",
+          "startMins": 2498,
+          "durationMins": 2,
+          "genre": "Nieuws & Actua",
+          "desc": "Les bulletins météo tiennent les téléspectateurs au courant des prévisions."
+        },
+        {
+          "title": "Les petites histoires des grandes chansons",
+          "start": "23:40",
+          "end": "23:45",
+          "startMins": 2500,
+          "durationMins": 5,
+          "genre": "Programma",
+          "desc": "Dans ce format court, deux Hugues se partagent l'écran : chacun propose une anecdote autour d'une chanson, l'une vraie, l'autre totalement inventée."
+        },
+        {
+          "title": "RTL INFO 19 heures",
+          "start": "23:45",
+          "end": "00:25",
+          "startMins": 2505,
+          "durationMins": 15,
+          "genre": "Nieuws & Actua",
+          "desc": "L'ensemble des équipes de la rédaction se mobilise afin de faire preuve de réactivité dans n'importe quelles circonstances. RTL INFO 19 heures vous tient informé de toute l'actualité belge, économique, internationale et sportive."
         }
       ]
     },
@@ -5535,6 +5967,33 @@
           "durationMins": 45,
           "genre": "Programma",
           "desc": "Émission de débats en compagnie d'une équipe de journalistes chroniqueurs se relayant en fonction des sujets. Diffusée quotidiennement, elle traite sous un autre angle les faits d'actualité en France et dans le monde."
+        },
+        {
+          "title": "50 nuances de Grecs",
+          "start": "20:50",
+          "end": "20:55",
+          "startMins": 2330,
+          "durationMins": 5,
+          "genre": "Programma",
+          "desc": "Entre Artémis allergique au lactose, Hestia allergique au gluten et Athéna vegan, on n'est pas près de réorganiser des banquets sur l'Olympe."
+        },
+        {
+          "title": "Rio Bravo",
+          "start": "20:55",
+          "end": "23:15",
+          "startMins": 2335,
+          "durationMins": 140,
+          "genre": "Programma",
+          "desc": "Wheeler, l'ami du shérif John Chance, est assassiné par le frère du puissant Nathan. Chance arrête le meurtrier et l'enferme en prison. Il ne peut compter que sur le soutien de Dude, son adjoint devenu alcoolique à la suite d'un chagrin d'amour, de Colorado, un jeune tireur d'élite, et de Stumpy, un vieillard infirm..."
+        },
+        {
+          "title": "Dean Martin: King of Cool",
+          "start": "23:15",
+          "end": "00:10",
+          "startMins": 2475,
+          "durationMins": 45,
+          "genre": "Programma",
+          "desc": "Né en 1917 de parents italiens, Dean Martin grandit au sein d'un clan désargenté et soudé. Il commence comme croupier dans la salle de jeux clandestine tout en faisant entendre sa voix de crooner dans les clubs. Dans les années 1940, il croise Jerry Lewis, rencontre décisive qui débouchera sur un duo comique explosi..."
         }
       ]
     }
