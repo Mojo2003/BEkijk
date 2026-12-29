@@ -10,6 +10,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -21,6 +22,8 @@ import androidx.tv.material3.Text
 import be.bekijk.tv.R
 import be.bekijk.tv.data.EpgRepository
 import be.bekijk.tv.data.GuidePayload
+import be.bekijk.tv.data.LiveChannelDto
+import be.bekijk.tv.data.LiveStreams
 import be.bekijk.tv.ui.TvGuideScreen
 import kotlinx.coroutines.launch
 
@@ -38,6 +41,8 @@ class MainActivity : ComponentActivity() {
 private fun BEkijkTvApp() {
     val scope = rememberCoroutineScope()
     var guide by remember { mutableStateOf<GuidePayload?>(null) }
+    var liveChannels by remember { mutableStateOf<List<LiveChannelDto>>(emptyList()) }
+    val context = LocalContext.current
     var loading by remember { mutableStateOf(true) }
     var errorMsg by remember { mutableStateOf<String?>(null) }
 
@@ -46,6 +51,7 @@ private fun BEkijkTvApp() {
             loading = true
             errorMsg = null
             try {
+                liveChannels = LiveStreams.load(context)
                 guide = EpgRepository.fetchGuide()
             } catch (e: Exception) {
                 errorMsg = e.message ?: "Kan TV-gids niet ophalen."
@@ -118,6 +124,7 @@ private fun BEkijkTvApp() {
             guide != null -> {
                 TvGuideScreen(
                     guide = guide!!,
+                    liveChannels = liveChannels,
                     onRefresh = { loadGuide() }
                 )
             }

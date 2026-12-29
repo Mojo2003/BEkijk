@@ -27,11 +27,20 @@ class PlayerActivity : ComponentActivity() {
 
     override fun onStart() {
         super.onStart()
-        val url = intent.getStringExtra(EXTRA_URL) ?: return finish()
+        val urls = intent.getStringArrayListExtra(EXTRA_URLS).orEmpty()
+        if (urls.isEmpty()) return finish()
+        var index = 0
         player = ExoPlayer.Builder(this).build().also { exo ->
             playerView.player = exo
             exo.addListener(object : Player.Listener {
                 override fun onPlayerError(error: PlaybackException) {
+                    // Speelt deze link niet, probeer dan de reservelink.
+                    if (index < urls.lastIndex) {
+                        index += 1
+                        exo.setMediaItem(MediaItem.fromUri(urls[index]))
+                        exo.prepare()
+                        return
+                    }
                     Toast.makeText(
                         this@PlayerActivity,
                         "Stream niet beschikbaar (${error.errorCodeName})",
@@ -40,7 +49,7 @@ class PlayerActivity : ComponentActivity() {
                     finish()
                 }
             })
-            exo.setMediaItem(MediaItem.fromUri(url))
+            exo.setMediaItem(MediaItem.fromUri(urls[index]))
             exo.playWhenReady = true
             exo.prepare()
         }
@@ -54,9 +63,10 @@ class PlayerActivity : ComponentActivity() {
     }
 
     companion object {
-        private const val EXTRA_URL = "streamUrl"
+        private const val EXTRA_URLS = "streamUrls"
 
-        fun intent(context: Context, url: String): Intent =
-            Intent(context, PlayerActivity::class.java).putExtra(EXTRA_URL, url)
+        fun intent(context: Context, urls: List<String>): Intent =
+            Intent(context, PlayerActivity::class.java)
+                .putStringArrayListExtra(EXTRA_URLS, ArrayList(urls))
     }
 }

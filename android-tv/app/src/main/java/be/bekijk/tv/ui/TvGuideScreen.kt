@@ -37,6 +37,7 @@ import androidx.tv.material3.*
 import be.bekijk.tv.data.ChannelDto
 import be.bekijk.tv.data.EpgTimeHelper
 import be.bekijk.tv.data.GuidePayload
+import be.bekijk.tv.data.LiveChannelDto
 import be.bekijk.tv.data.LiveStreams
 import be.bekijk.tv.data.ProgramDto
 import be.bekijk.tv.data.ProgramStatus
@@ -48,9 +49,10 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-/** Hoofdsecties van de app. "Radio" en "Nieuws" komen er later bij. */
+/** Hoofdsecties van de app. "Nieuws" komt er later bij. */
 enum class GuideSection(val label: String) {
-    TV("TV")
+    TV("TV"),
+    RADIO("Radio")
 }
 
 /** Vaste volgorde van de zenders. Onbekende zenders komen achteraan. */
@@ -113,6 +115,7 @@ private fun Modifier.stickyStart(shiftPx: () -> Float, widthStepPx: Int): Modifi
 @Composable
 fun TvGuideScreen(
     guide: GuidePayload,
+    liveChannels: List<LiveChannelDto>,
     onRefresh: () -> Unit
 ) {
     val context = LocalContext.current
@@ -136,9 +139,11 @@ fun TvGuideScreen(
             guide.channels.maxOfOrNull { ch -> ch.programs.maxOfOrNull { it.startMins + it.durationMins } ?: 0 } ?: 0
         )
     }
-    val filteredChannels = remember(guide, activeSection, totalMins) {
+    val filteredChannels = remember(guide, liveChannels, activeSection, totalMins) {
         val base = when (activeSection) {
-            GuideSection.TV -> LiveStreams.appendTo(guide.channels, totalMins)
+            GuideSection.TV -> guide.channels + LiveStreams.channels(liveChannels, "tv", totalMins)
+                .filter { live -> guide.channels.none { it.id == live.id } }
+            GuideSection.RADIO -> LiveStreams.channels(liveChannels, "radio", totalMins)
         }
         base.sortedBy { ch ->
             val i = ChannelOrder.indexOf(ch.id)
@@ -305,7 +310,7 @@ fun TvGuideScreen(
                         scrollPx = scrollPx,
                         onViewportWidth = { viewportPx = it }
                     )
-                    val firstLiveId = filteredChannels.firstOrNull { it.streamUrl.isNotBlank() }?.id
+                    val firstLiveId = filteredChannels.firstOrNull { it.streamUrls.isNotEmpty() }?.id
                     LazyColumn(
                         verticalArrangement = Arrangement.spacedBy(2.dp),
                         contentPadding = PaddingValues(vertical = 2.dp),
@@ -499,7 +504,7 @@ private fun ChannelTimelineRow(
                 overflow = TextOverflow.Ellipsis
             )
             Text(
-                text = if (channel.streamUrl.isNotBlank()) "▶ ${channel.app}" else channel.app,
+                text = if (channel.streamUrls.isNotEmpty()) "▶ ${channel.app}" else channel.app,
                 color = ColorMuted,
                 fontSize = 11.sp,
                 maxLines = 1,
@@ -680,7 +685,7 @@ private fun ProgramHeroBanner(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                     Text(
-                        text = if (channel.streamUrl.isNotBlank()) "NU LIVE · ${channel.name}"
+                        text = if (channel.streamUrls.isNotEmpty()) "NU LIVE · ${channel.name}"
                             else "$statusLabel · ${channel.name} · ${program.start} – ${program.end} · ${program.genre}",
                         color = if (status == ProgramStatus.LIVE) ColorAccent else ColorMuted,
                         fontSize = 12.sp,
@@ -714,7 +719,7 @@ private fun ProgramHeroBanner(
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     // Een stream zonder gids heeft geen begin of einde.
-                    if (channel.streamUrl.isBlank()) when (status) {
+                    if (channel.streamUrls.isEmpty()) when (status) {
                         ProgramStatus.LIVE -> {
                             val progress = EpgTimeHelper.getProgress(program, nowMins)
                             val remaining = EpgTimeHelper.getRemainingMinutes(program, nowMins)
@@ -757,7 +762,7 @@ private fun ProgramHeroBanner(
                 )
             ) {
                 Text(
-                    text = if (channel.streamUrl.isNotBlank()) "Kijk live" else "Kijk via ${channel.app}",
+                    text = if (channel.streamUrls.isNotEmpty()) "Kijk live" else "Kijk via ${channel.app}",
                     fontWeight = FontWeight.SemiBold
                 )
             }

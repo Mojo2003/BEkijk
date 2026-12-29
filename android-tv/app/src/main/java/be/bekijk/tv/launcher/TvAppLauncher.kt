@@ -28,8 +28,8 @@ object TvAppLauncher {
 
     fun openChannel(context: Context, channel: ChannelDto) {
         // Zenders met een eigen stream spelen in BEkijk zelf.
-        if (channel.streamUrl.isNotBlank()) {
-            tryStart(context, PlayerActivity.intent(context, channel.streamUrl))
+        if (channel.streamUrls.isNotEmpty()) {
+            tryStart(context, PlayerActivity.intent(context, channel.streamUrls))
             return
         }
 
