@@ -301,27 +301,32 @@ fun TvGuideScreen(
                         scrollPx = scrollPx,
                         onViewportWidth = { viewportPx = it }
                     )
+                    val firstLiveId = filteredChannels.firstOrNull { it.streamUrl.isNotBlank() }?.id
                     LazyColumn(
                         verticalArrangement = Arrangement.spacedBy(2.dp),
                         contentPadding = PaddingValues(vertical = 2.dp),
                         modifier = Modifier.fillMaxSize()
                     ) {
                         items(filteredChannels, key = { it.id }) { channel ->
-                            ChannelTimelineRow(
-                                channel = channel,
-                                nowMins = nowMins,
-                                totalMins = totalMins,
-                                isSelected = channel.id == selectedChannel?.id,
-                                jumpSignal = jumpSignal,
-                                scrollPx = scrollPx,
-                                viewportPx = viewportPx,
-                                onProgramFocused = { prog ->
-                                    selectedChannel = channel
-                                    selectedProgram = prog
-                                    ensureVisible(prog)
-                                },
-                                onProgramSelected = { TvAppLauncher.openChannel(context, channel) }
-                            )
+                            Column {
+                                // Tussenkop boven de eerste zender met een eigen stream.
+                                if (channel.id == firstLiveId) LiveDivider()
+                                ChannelTimelineRow(
+                                    channel = channel,
+                                    nowMins = nowMins,
+                                    totalMins = totalMins,
+                                    isSelected = channel.id == selectedChannel?.id,
+                                    jumpSignal = jumpSignal,
+                                    scrollPx = scrollPx,
+                                    viewportPx = viewportPx,
+                                    onProgramFocused = { prog ->
+                                        selectedChannel = channel
+                                        selectedProgram = prog
+                                        ensureVisible(prog)
+                                    },
+                                    onProgramSelected = { TvAppLauncher.openChannel(context, channel) }
+                                )
+                            }
                         }
                     }
                 }
@@ -353,6 +358,32 @@ fun TvGuideScreen(
                 )
             }
         }
+    }
+}
+
+/** Scheidingslijn met kop: vanaf hier speelt BEkijk de zenders zelf af. */
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun LiveDivider() {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 14.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Text(
+            text = "▶ LIVE ZENDERS",
+            color = ColorAccent,
+            fontSize = 13.sp,
+            fontWeight = FontWeight.Bold
+        )
+        Box(
+            modifier = Modifier
+                .weight(1f)
+                .height(1.dp)
+                .background(ColorAccent.copy(alpha = 0.5f))
+        )
     }
 }
 
@@ -461,7 +492,7 @@ private fun ChannelTimelineRow(
                 overflow = TextOverflow.Ellipsis
             )
             Text(
-                text = channel.app,
+                text = if (channel.streamUrl.isNotBlank()) "▶ ${channel.app}" else channel.app,
                 color = ColorMuted,
                 fontSize = 11.sp,
                 maxLines = 1,
