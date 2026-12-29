@@ -197,7 +197,9 @@ fun TvGuideScreen(
     LaunchedEffect(nowTarget) {
         val wasFollowing = abs(scrollX.value - followedTarget) <= 40f * density
         followedTarget = nowTarget
-        if (initialised && wasFollowing && !scrollX.isRunning) scrollX.snapTo(nowTarget)
+        // Staat de focus op een lopend programma, dan hoort de lijn altijd op haar vaste plaats.
+        val onLive = selectedProgram?.let { EpgTimeHelper.getStatus(it, nowMins) } == ProgramStatus.LIVE
+        if (initialised && (onLive || wasFollowing) && !scrollX.isRunning) scrollX.snapTo(nowTarget)
     }
 
     /** Scroll zo weinig mogelijk, net genoeg om de gefocuste tegel leesbaar in beeld te houden. */
@@ -209,6 +211,8 @@ fun TvGuideScreen(
         val pad = 24f * density
         val cur = scrollX.value
         val target = when {
+            // Lopend programma: de lijn blijft staan, het programma schuift eronder.
+            EpgTimeHelper.getStatus(program, nowMins) == ProgramStatus.LIVE -> nowTargetState.value
             right - cur < need -> left - pad
             left + need > cur + viewportPx -> left + need - viewportPx + pad
             else -> return
@@ -319,6 +323,7 @@ fun TvGuideScreen(
                                     jumpSignal = jumpSignal,
                                     scrollPx = scrollPx,
                                     viewportPx = viewportPx,
+                                    isAtNow = { abs(scrollX.value - nowTargetState.value) <= 40f * density },
                                     onProgramFocused = { prog ->
                                         selectedChannel = channel
                                         selectedProgram = prog
@@ -442,12 +447,14 @@ private fun ChannelTimelineRow(
     jumpSignal: Int,
     scrollPx: () -> Float,
     viewportPx: Int,
+    isAtNow: () -> Boolean,
     onProgramFocused: (ProgramDto) -> Unit,
     onProgramSelected: (ProgramDto) -> Unit
 ) {
     val density = LocalDensity.current.density
     val nowFocus = remember { FocusRequester() }
     val isSelectedState = rememberUpdatedState(isSelected)
+    val scope = rememberCoroutineScope()
 
     // Na een sprong naar "Nu" krijgt het live-programma van de geselecteerde zender de focus.
     LaunchedEffect(jumpSignal) {
@@ -521,7 +528,24 @@ private fun ChannelTimelineRow(
                             density = density,
                             scrollPx = scrollPx,
                             focusRequester = if (program.startMins == nowProgram?.startMins) nowFocus else null,
-                            onFocused = { onProgramFocused(program) },
+                            onFocused = {
+                                // Kom je vanaf een andere zender terwijl de gids op "Nu" staat,
+                                // dan gaat de focus naar het lopende programma.
+                                val redirect = !isSelectedState.value && isAtNow() &&
+                                    nowProgram != null && program != nowProgram &&
+                                    EpgTimeHelper.getStatus(nowProgram, nowMins) == ProgramStatus.LIVE
+                                if (redirect) {
+                                    scope.launch {
+                                        try {
+                                            nowFocus.requestFocus()
+                                        } catch (_: Exception) {
+                                            onProgramFocused(program)
+                                        }
+                                    }
+                                } else {
+                                    onProgramFocused(program)
+                                }
+                            },
                             onClick = { onProgramSelected(program) }
                         )
                     }
