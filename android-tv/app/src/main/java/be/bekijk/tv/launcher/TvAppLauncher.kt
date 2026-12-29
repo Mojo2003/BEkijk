@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import be.bekijk.tv.PlayerActivity
 import be.bekijk.tv.data.ChannelDto
 
 object TvAppLauncher {
@@ -26,6 +27,12 @@ object TvAppLauncher {
     )
 
     fun openChannel(context: Context, channel: ChannelDto) {
+        // Zenders met een eigen stream spelen in BEkijk zelf.
+        if (channel.streamUrls.isNotEmpty()) {
+            tryStart(context, PlayerActivity.intent(context, channel.streamUrls))
+            return
+        }
+
         val pkg = channel.androidPackage.ifBlank { FALLBACK_PACKAGES[channel.app].orEmpty() }
 
         // 1. Probeer rechtstreeks de livestream deep-link te openen in de Android TV-app

@@ -1,5 +1,6 @@
 package be.bekijk.tv.data
 
+import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
@@ -29,6 +30,8 @@ data class ChannelDto(
     // Badge in de app: korte naam en accentkleur (#RRGGBB). Leeg bij oudere guide.json.
     val shortName: String = "",
     val accentColor: String = "",
+    // Rechtstreekse stream die BEkijk zelf afspeelt. Leeg = openen via de app van de omroep.
+    val streamUrls: List<String> = emptyList(),
     val programs: List<ProgramDto>
 )
 
@@ -47,6 +50,75 @@ enum class ProgramStatus {
     LIVE,
     UPCOMING,
     PAST
+}
+
+/** Een zender uit assets/live.json: een eigen stream, zonder gidsgegevens. */
+@Serializable
+data class LiveChannelDto(
+    val id: String,
+    val name: String,
+    val section: String = "tv",
+    val shortName: String = "",
+    val accentColor: String = "",
+    // Eerste link eerst; de volgende zijn reserve als die niet speelt.
+    val urls: List<String>
+)
+
+object LiveStreams {
+    // Hetzelfde bestand zit in de APK. Wat op main staat, krijgt voorrang.
+    private const val LIVE_URL =
+        "https://raw.githubusercontent.com/Mojo2003/BEkijk/main/android-tv/app/src/main/assets/live.json"
+
+    private val json = Json { ignoreUnknownKeys = true }
+
+    suspend fun load(context: Context): List<LiveChannelDto> = withContext(Dispatchers.IO) {
+        try {
+            val connection = (URL(LIVE_URL).openConnection() as HttpURLConnection).apply {
+                connectTimeout = 5_000
+                readTimeout = 5_000
+            }
+            try {
+                parse(connection.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() })
+            } finally {
+                connection.disconnect()
+            }
+        } catch (_: Exception) {
+            // Niet bereikbaar of fout in het bestand: gebruik de meegeleverde lijst.
+            try {
+                parse(context.assets.open("live.json").bufferedReader(Charsets.UTF_8).use { it.readText() })
+            } catch (_: Exception) {
+                emptyList()
+            }
+        }
+    }
+
+    private fun parse(raw: String): List<LiveChannelDto> = json.decodeFromString<List<LiveChannelDto>>(raw)
+
+    /** Zet de streamzenders van een sectie om, met een doorlopende tegel "Live". */
+    fun channels(live: List<LiveChannelDto>, section: String, totalMins: Int): List<ChannelDto> {
+        val program = ProgramDto(
+            title = "Live",
+            start = "Rechtstreeks",
+            end = "",
+            startMins = 0,
+            durationMins = totalMins,
+            genre = "Live",
+            desc = "Rechtstreekse uitzending, zonder programmagegevens."
+        )
+        return live.filter { it.section == section && it.urls.isNotEmpty() }.distinctBy { it.id }.map {
+            ChannelDto(
+                id = it.id,
+                name = it.name,
+                category = section,
+                app = "Live",
+                deepLink = "",
+                shortName = it.shortName,
+                accentColor = it.accentColor,
+                streamUrls = it.urls,
+                programs = listOf(program)
+            )
+        }
+    }
 }
 
 object EpgTimeHelper {

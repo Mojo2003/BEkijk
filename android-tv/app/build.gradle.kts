@@ -57,6 +57,11 @@ dependencies {
     // Jetpack Compose for TV
     implementation("androidx.tv:tv-material:1.0.0")
 
+    // Ingebouwde speler voor rechtstreekse (HLS-)streams
+    implementation("androidx.media3:media3-exoplayer:1.5.1")
+    implementation("androidx.media3:media3-exoplayer-hls:1.5.1")
+    implementation("androidx.media3:media3-ui:1.5.1")
+
     // Coroutines & JSON parsing voor guide.json
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")

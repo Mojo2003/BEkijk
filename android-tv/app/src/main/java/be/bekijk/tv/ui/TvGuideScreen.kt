@@ -2,7 +2,8 @@ package be.bekijk.tv.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -36,6 +37,8 @@ import androidx.tv.material3.*
 import be.bekijk.tv.data.ChannelDto
 import be.bekijk.tv.data.EpgTimeHelper
 import be.bekijk.tv.data.GuidePayload
+import be.bekijk.tv.data.LiveChannelDto
+import be.bekijk.tv.data.LiveStreams
 import be.bekijk.tv.data.ProgramDto
 import be.bekijk.tv.data.ProgramStatus
 import be.bekijk.tv.launcher.TvAppLauncher
@@ -46,17 +49,17 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-enum class TvFilter(val label: String) {
-    ALL("Alle"),
-    VLAAMS("Vlaams"),
-    WAALS("Waals")
+/** Hoofdsecties van de app. "Nieuws" komt er later bij. */
+enum class GuideSection(val label: String) {
+    TV("TV"),
+    RADIO("Radio")
 }
 
 /** Vaste volgorde van de zenders. Onbekende zenders komen achteraan. */
 private val ChannelOrder = listOf(
     "vrt1", "canvas", "vtm", "vtm2", "vtm3", "vtm4", "vtmgold",
-    "play4", "play5", "play6", "playreality", "playcrime",
-    "laune", "rtltvi", "arte"
+    "play4", "play5", "play6", "playreality", "playcrime", "ketnet",
+    "laune", "tipik", "rtltvi", "arte"
 )
 
 // Vaste afmetingen: een vaste hero-hoogte voorkomt dat het hele scherm verspringt.
@@ -72,7 +75,7 @@ private val LabelGap = 16.dp
 private val NowAnchor = 150.dp
 // Alleen tegels dicht bij het scherm worden getekend (anders zijn het er duizenden).
 private const val CullChunkDp = 400f
-private const val CullMarginDp = 700f
+private const val CullMarginDp = 300f
 
 private val ColorAccent = Color(0xFFFFD21F)
 private val ColorMuted = Color(0xFF94A3B8)
@@ -97,12 +100,13 @@ private fun parseAccent(hex: String): Color {
  * Houdt de titel van een breed programma zichtbaar aan de linkerrand terwijl je verder scrolt,
  * zodat je niet naar een lege tegel kijkt.
  */
-private fun Modifier.stickyStart(tileLeftPx: Float, minTextPx: Float, scrollPx: () -> Float): Modifier =
+private fun Modifier.stickyStart(shiftPx: () -> Float, widthStepPx: Int): Modifier =
     layout { measurable, constraints ->
-        val maxShift = (constraints.maxWidth - minTextPx).coerceAtLeast(0f)
-        val shift = (scrollPx() - tileLeftPx).coerceIn(0f, maxShift).roundToInt()
+        val shift = shiftPx().roundToInt()
+        // De tekstbreedte verandert in stappen, zodat niet elk beeldje opnieuw gemeten wordt.
+        val measuredShift = shift / widthStepPx * widthStepPx
         val placeable = measurable.measure(
-            Constraints(0, (constraints.maxWidth - shift).coerceAtLeast(0), 0, constraints.maxHeight)
+            Constraints(0, (constraints.maxWidth - measuredShift).coerceAtLeast(0), 0, constraints.maxHeight)
         )
         layout(constraints.maxWidth, constraints.maxHeight) { placeable.place(shift, 0) }
     }
@@ -111,12 +115,13 @@ private fun Modifier.stickyStart(tileLeftPx: Float, minTextPx: Float, scrollPx: 
 @Composable
 fun TvGuideScreen(
     guide: GuidePayload,
+    liveChannels: List<LiveChannelDto>,
     onRefresh: () -> Unit
 ) {
     val context = LocalContext.current
     val density = LocalDensity.current.density
     val scope = rememberCoroutineScope()
-    var activeFilter by remember { mutableStateOf(TvFilter.ALL) }
+    var activeSection by remember { mutableStateOf(GuideSection.TV) }
     var nowMins by remember(guide) {
         mutableStateOf(EpgTimeHelper.currentMinutesSinceWindow(guide.windowStartHour, guide.windowStartTs))
     }
@@ -128,11 +133,17 @@ fun TvGuideScreen(
         }
     }
 
-    val filteredChannels = remember(guide, activeFilter) {
-        val base = when (activeFilter) {
-            TvFilter.ALL -> guide.channels
-            TvFilter.VLAAMS -> guide.channels.filter { it.category == "vlaams" }
-            TvFilter.WAALS -> guide.channels.filter { it.category == "waals" }
+    val totalMins = remember(guide) {
+        max(
+            600,
+            guide.channels.maxOfOrNull { ch -> ch.programs.maxOfOrNull { it.startMins + it.durationMins } ?: 0 } ?: 0
+        )
+    }
+    val filteredChannels = remember(guide, liveChannels, activeSection, totalMins) {
+        val base = when (activeSection) {
+            GuideSection.TV -> guide.channels + LiveStreams.channels(liveChannels, "tv", totalMins)
+                .filter { live -> guide.channels.none { it.id == live.id } }
+            GuideSection.RADIO -> LiveStreams.channels(liveChannels, "radio", totalMins)
         }
         base.sortedBy { ch ->
             val i = ChannelOrder.indexOf(ch.id)
@@ -152,12 +163,6 @@ fun TvGuideScreen(
     var jumpSignal by remember { mutableIntStateOf(0) }
     val guard = remember { ScrollGuard() }
 
-    val totalMins = remember(guide) {
-        max(
-            600,
-            guide.channels.maxOfOrNull { ch -> ch.programs.maxOfOrNull { it.startMins + it.durationMins } ?: 0 } ?: 0
-        )
-    }
     val maxScroll = max(0f, totalMins * DpPerMin * density - viewportPx)
     val nowTarget = ((nowMins * DpPerMin - NowAnchor.value) * density).coerceIn(0f, maxScroll)
     val nowTargetState = rememberUpdatedState(nowTarget)
@@ -191,6 +196,17 @@ fun TvGuideScreen(
         jumpToNow()
     }
 
+    // Zolang je niet weggebladerd bent, schuift het raster mee met de klok
+    // en blijft de gele lijn op dezelfde plaats staan.
+    var followedTarget by remember(guide) { mutableFloatStateOf(nowTarget) }
+    LaunchedEffect(nowTarget) {
+        val wasFollowing = abs(scrollX.value - followedTarget) <= 40f * density
+        followedTarget = nowTarget
+        // Staat de focus op een lopend programma, dan hoort de lijn altijd op haar vaste plaats.
+        val onLive = selectedProgram?.let { EpgTimeHelper.getStatus(it, nowMins) } == ProgramStatus.LIVE
+        if (initialised && (onLive || wasFollowing) && !scrollX.isRunning) scrollX.snapTo(nowTarget)
+    }
+
     /** Scroll zo weinig mogelijk, net genoeg om de gefocuste tegel leesbaar in beeld te houden. */
     fun ensureVisible(program: ProgramDto) {
         if (guard.on || viewportPx <= 0) return
@@ -200,11 +216,19 @@ fun TvGuideScreen(
         val pad = 24f * density
         val cur = scrollX.value
         val target = when {
+            // Lopend programma: de lijn blijft staan, het programma schuift eronder.
+            EpgTimeHelper.getStatus(program, nowMins) == ProgramStatus.LIVE -> nowTargetState.value
             right - cur < need -> left - pad
             left + need > cur + viewportPx -> left + need - viewportPx + pad
             else -> return
         }
-        scope.launch { scrollX.animateTo(target.coerceIn(0f, maxScroll), tween(180)) }
+        // Een veer behoudt de snelheid als je tijdens de animatie verder drukt.
+        scope.launch {
+            scrollX.animateTo(
+                target.coerceIn(0f, maxScroll),
+                spring(stiffness = Spring.StiffnessMediumLow, visibilityThreshold = 1f)
+            )
+        }
     }
 
     Column(
@@ -232,11 +256,11 @@ fun TvGuideScreen(
                 )
 
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    TvFilter.entries.forEach { filter ->
+                    GuideSection.entries.forEach { section ->
                         FilterChipButton(
-                            label = filter.label,
-                            selected = activeFilter == filter,
-                            onClick = { activeFilter = filter }
+                            label = section.label,
+                            selected = activeSection == section,
+                            onClick = { activeSection = section }
                         )
                     }
                 }
@@ -286,27 +310,33 @@ fun TvGuideScreen(
                         scrollPx = scrollPx,
                         onViewportWidth = { viewportPx = it }
                     )
+                    val firstLiveId = filteredChannels.firstOrNull { it.streamUrls.isNotEmpty() }?.id
                     LazyColumn(
                         verticalArrangement = Arrangement.spacedBy(2.dp),
                         contentPadding = PaddingValues(vertical = 2.dp),
                         modifier = Modifier.fillMaxSize()
                     ) {
                         items(filteredChannels, key = { it.id }) { channel ->
-                            ChannelTimelineRow(
-                                channel = channel,
-                                nowMins = nowMins,
-                                totalMins = totalMins,
-                                isSelected = channel.id == selectedChannel?.id,
-                                jumpSignal = jumpSignal,
-                                scrollPx = scrollPx,
-                                viewportPx = viewportPx,
-                                onProgramFocused = { prog ->
-                                    selectedChannel = channel
-                                    selectedProgram = prog
-                                    ensureVisible(prog)
-                                },
-                                onProgramSelected = { TvAppLauncher.openChannel(context, channel) }
-                            )
+                            Column {
+                                // Tussenkop boven de eerste zender met een eigen stream.
+                                if (channel.id == firstLiveId) LiveDivider()
+                                ChannelTimelineRow(
+                                    channel = channel,
+                                    nowMins = nowMins,
+                                    totalMins = totalMins,
+                                    isSelected = channel.id == selectedChannel?.id,
+                                    jumpSignal = jumpSignal,
+                                    scrollPx = scrollPx,
+                                    viewportPx = viewportPx,
+                                    isAtNow = { abs(scrollX.value - nowTargetState.value) <= 40f * density },
+                                    onProgramFocused = { prog ->
+                                        selectedChannel = channel
+                                        selectedProgram = prog
+                                        ensureVisible(prog)
+                                    },
+                                    onProgramSelected = { TvAppLauncher.openChannel(context, channel) }
+                                )
+                            }
                         }
                     }
                 }
@@ -338,6 +368,32 @@ fun TvGuideScreen(
                 )
             }
         }
+    }
+}
+
+/** Scheidingslijn met kop: vanaf hier speelt BEkijk de zenders zelf af. */
+@OptIn(ExperimentalTvMaterial3Api::class)
+@Composable
+private fun LiveDivider() {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 14.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Text(
+            text = "▶ LIVE ZENDERS",
+            color = ColorAccent,
+            fontSize = 13.sp,
+            fontWeight = FontWeight.Bold
+        )
+        Box(
+            modifier = Modifier
+                .weight(1f)
+                .height(1.dp)
+                .background(ColorAccent.copy(alpha = 0.5f))
+        )
     }
 }
 
@@ -396,12 +452,14 @@ private fun ChannelTimelineRow(
     jumpSignal: Int,
     scrollPx: () -> Float,
     viewportPx: Int,
+    isAtNow: () -> Boolean,
     onProgramFocused: (ProgramDto) -> Unit,
     onProgramSelected: (ProgramDto) -> Unit
 ) {
     val density = LocalDensity.current.density
     val nowFocus = remember { FocusRequester() }
     val isSelectedState = rememberUpdatedState(isSelected)
+    val scope = rememberCoroutineScope()
 
     // Na een sprong naar "Nu" krijgt het live-programma van de geselecteerde zender de focus.
     LaunchedEffect(jumpSignal) {
@@ -446,7 +504,7 @@ private fun ChannelTimelineRow(
                 overflow = TextOverflow.Ellipsis
             )
             Text(
-                text = channel.app,
+                text = if (channel.streamUrls.isNotEmpty()) "▶ ${channel.app}" else channel.app,
                 color = ColorMuted,
                 fontSize = 11.sp,
                 maxLines = 1,
@@ -468,14 +526,31 @@ private fun ChannelTimelineRow(
                     .fillMaxHeight()
             ) {
                 visible.forEach { program ->
-                    key(program.startMins) {
+                    key("${program.startMins}-${program.title}") {
                         ProgramTile(
                             program = program,
                             nowMins = nowMins,
                             density = density,
                             scrollPx = scrollPx,
                             focusRequester = if (program.startMins == nowProgram?.startMins) nowFocus else null,
-                            onFocused = { onProgramFocused(program) },
+                            onFocused = {
+                                // Kom je vanaf een andere zender terwijl de gids op "Nu" staat,
+                                // dan gaat de focus naar het lopende programma.
+                                val redirect = !isSelectedState.value && isAtNow() &&
+                                    nowProgram != null && program != nowProgram &&
+                                    EpgTimeHelper.getStatus(nowProgram, nowMins) == ProgramStatus.LIVE
+                                if (redirect) {
+                                    scope.launch {
+                                        try {
+                                            nowFocus.requestFocus()
+                                        } catch (_: Exception) {
+                                            onProgramFocused(program)
+                                        }
+                                    }
+                                } else {
+                                    onProgramFocused(program)
+                                }
+                            },
                             onClick = { onProgramSelected(program) }
                         )
                     }
@@ -503,6 +578,14 @@ private fun ProgramTile(
     val startMins = max(0, program.startMins)
     val endMins = program.startMins + program.durationMins
     val widthDp = ((endMins - startMins) * DpPerMin - 3f).coerceAtLeast(6f)
+
+    // Verandert alleen voor de tegel die links uit beeld schuift; de andere tegels
+    // hoeven tijdens het scrollen niet opnieuw opgemaakt te worden.
+    val tileLeftPx = startMins * DpPerMin * density
+    val maxShiftPx = ((widthDp - 90f) * density).coerceAtLeast(0f)
+    val shift = remember(tileLeftPx, maxShiftPx) {
+        derivedStateOf { (scrollPx() - tileLeftPx).coerceIn(0f, maxShiftPx) }
+    }
 
     Surface(
         onClick = onClick,
@@ -532,7 +615,7 @@ private fun ProgramTile(
     ) {
         Column(
             modifier = Modifier
-                .stickyStart(startMins * DpPerMin * density, 90f * density, scrollPx)
+                .stickyStart({ shift.value }, (24f * density).roundToInt().coerceAtLeast(1))
                 .fillMaxSize()
                 .padding(horizontal = 10.dp, vertical = 6.dp),
             verticalArrangement = Arrangement.SpaceBetween
@@ -602,7 +685,8 @@ private fun ProgramHeroBanner(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                     Text(
-                        text = "$statusLabel · ${channel.name} · ${program.start} – ${program.end} · ${program.genre}",
+                        text = if (channel.streamUrls.isNotEmpty()) "NU LIVE · ${channel.name}"
+                            else "$statusLabel · ${channel.name} · ${program.start} – ${program.end} · ${program.genre}",
                         color = if (status == ProgramStatus.LIVE) ColorAccent else ColorMuted,
                         fontSize = 12.sp,
                         fontWeight = FontWeight.SemiBold,
@@ -634,7 +718,8 @@ private fun ProgramHeroBanner(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    when (status) {
+                    // Een stream zonder gids heeft geen begin of einde.
+                    if (channel.streamUrls.isEmpty()) when (status) {
                         ProgramStatus.LIVE -> {
                             val progress = EpgTimeHelper.getProgress(program, nowMins)
                             val remaining = EpgTimeHelper.getRemainingMinutes(program, nowMins)
@@ -676,7 +761,10 @@ private fun ProgramHeroBanner(
                     contentColor = Color(0xFF0B0E14)
                 )
             ) {
-                Text(text = "Kijk via ${channel.app}", fontWeight = FontWeight.SemiBold)
+                Text(
+                    text = if (channel.streamUrls.isNotEmpty()) "Kijk live" else "Kijk via ${channel.app}",
+                    fontWeight = FontWeight.SemiBold
+                )
             }
         }
     }

@@ -1,0 +1,415 @@
+[
+  {
+    "accentColor": "#00A8E8",
+    "androidPackage": "be.vrt.vrtnu",
+    "app": "VRT MAX",
+    "category": "vlaams",
+    "deepLink": "https://www.vrt.be/vrtmax/livestream/video/vrt1/",
+    "exactIds": [
+      "vrt1.be",
+      "een.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 1,
+    "id": "vrt1",
+    "keywords": [
+      "vrt 1",
+      "vrt1",
+      "een.be"
+    ],
+    "name": "VRT 1",
+    "number": 1,
+    "shortName": "VRT 1"
+  },
+  {
+    "accentColor": "#38BDF8",
+    "androidPackage": "be.vrt.vrtnu",
+    "app": "VRT MAX",
+    "category": "vlaams",
+    "deepLink": "https://www.vrt.be/vrtmax/livestream/video/canvas/",
+    "exactIds": [
+      "canvas.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 2,
+    "id": "canvas",
+    "keywords": [
+      "canvas",
+      "vrt canvas"
+    ],
+    "name": "VRT Canvas",
+    "number": 2,
+    "shortName": "CANVAS"
+  },
+  {
+    "accentColor": "#F59E0B",
+    "androidPackage": "be.vmma.vtm.zenderapp",
+    "app": "VTM GO",
+    "category": "vlaams",
+    "deepLink": "https://www.vtmgo.be/vtmgo/live-kijken/vtm",
+    "exactIds": [
+      "vtm.be"
+    ],
+    "excludeKeywords": [
+      "vtm 2",
+      "vtm2",
+      "vtm 3",
+      "vtm3",
+      "vtm 4",
+      "vtm4",
+      "gold",
+      "series",
+      "xmas"
+    ],
+    "exportOrder": 3,
+    "id": "vtm",
+    "keywords": [
+      "vtm.be",
+      "vtm hd",
+      "vtm"
+    ],
+    "name": "VTM",
+    "number": 3,
+    "shortName": "VTM"
+  },
+  {
+    "accentColor": "#10B981",
+    "androidPackage": "be.goplay.app",
+    "app": "GoPlay",
+    "category": "vlaams",
+    "deepLink": "https://www.goplay.be/tv-gids",
+    "exactIds": [
+      "play.be",
+      "play4.be"
+    ],
+    "excludeKeywords": [
+      "fictie",
+      "actie",
+      "reality",
+      "crime",
+      "more",
+      "sports",
+      "playboy"
+    ],
+    "exportOrder": 8,
+    "id": "play4",
+    "keywords": [
+      "play.be",
+      "play4",
+      "play 4",
+      "vier"
+    ],
+    "name": "Play",
+    "number": 4,
+    "shortName": "PLAY"
+  },
+  {
+    "accentColor": "#FB923C",
+    "androidPackage": "be.vmma.vtm.zenderapp",
+    "app": "VTM GO",
+    "category": "vlaams",
+    "deepLink": "https://www.vtmgo.be/vtmgo/live-kijken/vtm2",
+    "exactIds": [
+      "vtm2.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 4,
+    "id": "vtm2",
+    "keywords": [
+      "vtm 2",
+      "vtm2"
+    ],
+    "name": "VTM 2",
+    "number": 5,
+    "shortName": "VTM 2"
+  },
+  {
+    "accentColor": "#34D399",
+    "androidPackage": "be.goplay.app",
+    "app": "GoPlay",
+    "category": "vlaams",
+    "deepLink": "https://www.goplay.be/tv-gids",
+    "exactIds": [
+      "playfictie.be",
+      "play5.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 9,
+    "id": "play5",
+    "keywords": [
+      "play fictie",
+      "playfictie",
+      "play5",
+      "play 5",
+      "vijf"
+    ],
+    "name": "Play Fictie",
+    "number": 6,
+    "shortName": "FICTIE"
+  },
+  {
+    "accentColor": "#2DD4BF",
+    "androidPackage": "be.goplay.app",
+    "app": "GoPlay",
+    "category": "vlaams",
+    "deepLink": "https://www.goplay.be/tv-gids",
+    "exactIds": [
+      "playactie.be",
+      "play6.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 10,
+    "id": "play6",
+    "keywords": [
+      "play actie",
+      "playactie",
+      "play6",
+      "play 6",
+      "zes"
+    ],
+    "name": "Play Actie",
+    "number": 7,
+    "shortName": "ACTIE"
+  },
+  {
+    "accentColor": "#FBBF24",
+    "androidPackage": "be.vmma.vtm.zenderapp",
+    "app": "VTM GO",
+    "category": "vlaams",
+    "deepLink": "https://www.vtmgo.be/vtmgo/live-kijken/vtm3",
+    "exactIds": [
+      "vtm3.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 5,
+    "id": "vtm3",
+    "keywords": [
+      "vtm 3",
+      "vtm3"
+    ],
+    "name": "VTM 3",
+    "number": 8,
+    "shortName": "VTM 3"
+  },
+  {
+    "accentColor": "#D97706",
+    "androidPackage": "be.vmma.vtm.zenderapp",
+    "app": "VTM GO",
+    "category": "vlaams",
+    "deepLink": "https://www.vtmgo.be/vtmgo/live-kijken/vtm4",
+    "exactIds": [
+      "vtm4.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 6,
+    "id": "vtm4",
+    "keywords": [
+      "vtm 4",
+      "vtm4"
+    ],
+    "name": "VTM 4",
+    "number": 9,
+    "shortName": "VTM 4"
+  },
+  {
+    "accentColor": "#F43F5E",
+    "androidPackage": "be.vrt.vrtnu",
+    "app": "VRT MAX",
+    "category": "vlaams",
+    "deepLink": "https://www.vrt.be/vrtmax/livestream/video/ketnet/",
+    "exactIds": [
+      "ketnet.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 16,
+    "id": "ketnet",
+    "keywords": [
+      "ketnet"
+    ],
+    "name": "Ketnet",
+    "number": 10,
+    "shortName": "KETNET"
+  },
+  {
+    "accentColor": "#EF4444",
+    "androidPackage": "be.rtbf.auvio",
+    "app": "RTBF Auvio",
+    "category": "waals",
+    "deepLink": "https://auvio.rtbf.be/direct",
+    "exactIds": [
+      "laune.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 13,
+    "id": "laune",
+    "keywords": [
+      "la une",
+      "laune"
+    ],
+    "name": "La Une",
+    "number": 11,
+    "shortName": "LA UNE"
+  },
+  {
+    "accentColor": "#EC4899",
+    "androidPackage": "be.rtbf.auvio",
+    "app": "RTBF Auvio",
+    "category": "waals",
+    "deepLink": "https://auvio.rtbf.be/direct",
+    "exactIds": [
+      "tipik.be"
+    ],
+    "excludeKeywords": [
+      "vision",
+      "radio"
+    ],
+    "exportOrder": 17,
+    "id": "tipik",
+    "keywords": [
+      "tipik"
+    ],
+    "name": "Tipik",
+    "number": 12,
+    "shortName": "TIPIK"
+  },
+  {
+    "accentColor": "#3B82F6",
+    "androidPackage": "com.tapptic.rtl.tvi",
+    "app": "RTL play",
+    "category": "waals",
+    "deepLink": "https://www.rtlplay.be/direct",
+    "exactIds": [
+      "rtltvi.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 14,
+    "id": "rtltvi",
+    "keywords": [
+      "rtl tvi",
+      "rtltvi",
+      "rtl-tvi"
+    ],
+    "name": "RTL TVI",
+    "number": 13,
+    "shortName": "RTL TVI"
+  },
+  {
+    "accentColor": "#60A5FA",
+    "androidPackage": "com.tapptic.rtl.tvi",
+    "app": "RTL play",
+    "category": "waals",
+    "deepLink": "https://www.rtlplay.be/direct",
+    "exactIds": [
+      "rtlclub.be"
+    ],
+    "excludeKeywords": [],
+    "id": "rtlclub",
+    "keywords": [
+      "rtl club",
+      "rtlclub"
+    ],
+    "name": "RTL club",
+    "number": 14,
+    "shortName": "RTL CLUB"
+  },
+  {
+    "accentColor": "#F97316",
+    "androidPackage": "tv.arte.plus7",
+    "app": "ARTE",
+    "category": "waals",
+    "deepLink": "https://www.arte.tv/fr/direct/",
+    "exactIds": [
+      "artebelgique.be",
+      "arte.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 15,
+    "id": "arte",
+    "keywords": [
+      "arte"
+    ],
+    "name": "ARTE",
+    "number": 15,
+    "shortName": "ARTE"
+  },
+  {
+    "accentColor": "#FB7185",
+    "androidPackage": "nl.uitzendinggemist",
+    "app": "NPO Start",
+    "category": "nl",
+    "deepLink": "https://npo.nl/start/live?channel=NPO1",
+    "exactIds": [
+      "npo1.be"
+    ],
+    "excludeKeywords": [],
+    "id": "npo1",
+    "keywords": [
+      "npo 1",
+      "npo1"
+    ],
+    "name": "NPO 1",
+    "number": 16,
+    "shortName": "NPO 1"
+  },
+  {
+    "accentColor": "#EAB308",
+    "androidPackage": "be.vmma.vtm.zenderapp",
+    "app": "VTM GO",
+    "category": "vlaams",
+    "deepLink": "https://www.vtmgo.be/vtmgo/live-kijken",
+    "exactIds": [
+      "vtmgold.be",
+      "vtmgold.nl"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 7,
+    "id": "vtmgold",
+    "keywords": [
+      "vtm gold",
+      "vtmgold"
+    ],
+    "name": "VTM GOLD",
+    "number": 17,
+    "shortName": "GOLD"
+  },
+  {
+    "accentColor": "#A78BFA",
+    "androidPackage": "be.goplay.app",
+    "app": "GoPlay",
+    "category": "vlaams",
+    "deepLink": "https://www.goplay.be/tv-gids",
+    "exactIds": [
+      "playreality.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 11,
+    "id": "playreality",
+    "keywords": [
+      "play reality",
+      "playreality"
+    ],
+    "name": "Play Reality",
+    "number": 18,
+    "shortName": "REALITY"
+  },
+  {
+    "accentColor": "#F87171",
+    "androidPackage": "be.goplay.app",
+    "app": "GoPlay",
+    "category": "vlaams",
+    "deepLink": "https://www.goplay.be/tv-gids",
+    "exactIds": [
+      "playcrime.be"
+    ],
+    "excludeKeywords": [],
+    "exportOrder": 12,
+    "id": "playcrime",
+    "keywords": [
+      "play crime",
+      "playcrime"
+    ],
+    "name": "Play Crime",
+    "number": 19,
+    "shortName": "CRIME"
+  }
+]

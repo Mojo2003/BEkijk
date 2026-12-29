@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Bookmark, Calendar, Grid, Monitor, RefreshCw, Search, Smartphone, Tv, X } from 'lucide-react';
 import type { Channel, GuideResponse, Program, WindowMode } from './types/epg.ts';
 import { NowNextView } from './components/NowNextView.tsx';
@@ -30,6 +30,8 @@ export default function App() {
   const [nowTs, setNowTs] = useState<number>(() => Date.now());
 
   const [selectedDetail, setSelectedDetail] = useState<{ channel: Channel; program: Program } | null>(null);
+  // Alleen het laatste gidsverzoek mag state bijwerken (race condition bij snel wisselen).
+  const guideRequestSeq = useRef(0);
 
   const [favorites, setFavorites] = useState<string[]>(() => {
     try {
@@ -72,6 +74,8 @@ export default function App() {
   }, []);
 
   const fetchGuide = useCallback(async (day: number, windowM: WindowMode, forceRefresh = false) => {
+    const requestSeq = ++guideRequestSeq.current;
+    const isLatest = () => requestSeq === guideRequestSeq.current;
     try {
       if (forceRefresh) setRefreshing(true);
       else setLoading(true);
@@ -83,12 +87,16 @@ export default function App() {
       const res = await fetch(url, { method: forceRefresh ? 'POST' : 'GET' });
       if (!res.ok) throw new Error('Kan de Belgische TV-gids niet ophalen.');
       const data = (await res.json()) as GuideResponse;
+      if (!isLatest()) return;
       setGuide(data);
     } catch (err) {
+      if (!isLatest()) return;
       setError(err instanceof Error ? err.message : 'Onbekende fout bij laden van de gids.');
     } finally {
-      setLoading(false);
-      setRefreshing(false);
+      if (isLatest()) {
+        setLoading(false);
+        setRefreshing(false);
+      }
     }
   }, []);
 
