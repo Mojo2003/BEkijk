@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 01:36",
+  "updatedAt": "2026-12-29 05:30",
   "windowStartHour": 6,
   "windowStartTs": 1798434000000,
   "channels": [
@@ -6219,6 +6219,2037 @@
           "durationMins": 30,
           "genre": "Programma",
           "desc": "Les montagnes lapones « tunturi », comme les appellent les Sami, comptent parmi les plus anciennes de la planète. Selon les légendes ancestrales, il s'agirait de géants endormis. Sur leurs flancs vivent carcajous, rennes, renards, harfangs, lagopèdes des saules, belettes et ours. Entre mythologie nordique et vie sau..."
+        }
+      ]
+    },
+    {
+      "id": "ketnet",
+      "name": "Ketnet",
+      "category": "vlaams",
+      "app": "VRT MAX",
+      "androidPackage": "be.vrt.vrtnu",
+      "deepLink": "https://www.vrt.be/vrtmax/livestream/video/ketnet/",
+      "shortName": "KETNET",
+      "accentColor": "#F43F5E",
+      "programs": [
+        {
+          "title": "Tik Tak",
+          "start": "06:00",
+          "end": "06:05",
+          "startMins": 0,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Er is een moersleutel gemaakt van bouten en een bulldozer tekent een moersleutel in het zand. Boekenmeisje maakt een wieg met magie."
+        },
+        {
+          "title": "Bumba",
+          "start": "06:05",
+          "end": "06:10",
+          "startMins": 5,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Bumba speelt biljart, maar de ballen gaan wel heel gek doen."
+        },
+        {
+          "title": "Timbalo",
+          "start": "06:10",
+          "end": "06:15",
+          "startMins": 10,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Vaar samen met Toto, Pepe en Zaza op de boot van Mimi. Ze spelen lotto of tekenen iets op een magnetisch tekenbord. Leer nummers met flessen limonade en bouw een kassa."
+        },
+        {
+          "title": "Ellie de olifant",
+          "start": "06:15",
+          "end": "06:20",
+          "startMins": 15,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Ellie de Olifant en haar vriendjes zijn op weg naar de verjaardag van Beer. Ze hebben cadeautjes bij zich, maar raken de weg kwijt. Dan geeft Ellie aan Hond de tip om de geur van taart op te sporen."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "06:20",
+          "end": "06:25",
+          "startMins": 20,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Simon",
+          "start": "06:25",
+          "end": "06:30",
+          "startMins": 25,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Simon en Gaspard logeren een weekend bij oma en opa. In de moestuin ziet Simon dat de tomaten nog groen zijn. Opa vertelt hem dat er 's nachts elfjes de tomaten rood komen verven. Dat wil Simon met zijn eigen ogen zien!"
+        },
+        {
+          "title": "Kaatje kent het verschil",
+          "start": "06:30",
+          "end": "06:35",
+          "startMins": 30,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Kaatje en haar vriendjes ontdekken het verschil tussen op en onder."
+        },
+        {
+          "title": "Dropje",
+          "start": "06:35",
+          "end": "06:40",
+          "startMins": 35,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Dropje viert zijn verjaardag met een zelfgemaakte kroon en een hele grote taart."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "06:40",
+          "end": "06:45",
+          "startMins": 40,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Bing",
+          "start": "06:45",
+          "end": "06:50",
+          "startMins": 45,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Bing wil graag duizelig worden op de draaimolen en de draaischotel, maar Pando duwt hem te snel. Bing leert dat een beetje duizelig zijn leuk is, maar te duizelig zijn is helemaal niet leuk."
+        },
+        {
+          "title": "Toet Toet Cory Carson",
+          "start": "06:50",
+          "end": "06:55",
+          "startMins": 50,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Cory sluipt weg om stiekem met zijn vriendjes een griezelige film kijken. Maar als hij 's nachts bang wordt van schaduwen en geluiden in de kamer, heeft hij spijt van zijn beslissing."
+        },
+        {
+          "title": "Mojo Wisseltop",
+          "start": "06:55",
+          "end": "07:05",
+          "startMins": 55,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Op de heetste dag van het jaar blokkeert Betty de ijskar. Mojo en Bo moeten haar stoppen voor het hele dorp bedolven wordt onder ijs."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "07:05",
+          "end": "07:10",
+          "startMins": 65,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Biggen Bouwers",
+          "start": "07:10",
+          "end": "07:20",
+          "startMins": 70,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "De biggen schieten Fred te hulp om zijn boek terug te vinden, maar als ze aankomen, stort zijn hele boekenkast in. De biggen schieten in actie: Cornelia en Charlie repareren de boekenkast en Cesar gaat op zoek naar het boek, met behulp van de buren."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "07:20",
+          "end": "07:24",
+          "startMins": 80,
+          "durationMins": 4,
+          "genre": "Jeugd",
+          "desc": "Marie is verliefd op een jonge topchef. Ze nodigt hem uit om te komen eten en wil iets lekker maken."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "07:24",
+          "end": "07:30",
+          "startMins": 84,
+          "durationMins": 6,
+          "genre": "Jeugd",
+          "desc": "Marie wil dat Samson meer fruit eet en geeft hem een appel. Maar dat wil Samson niet. Marie heeft een idee. Als Samson de appel niet wil opeten, zet ze de appel dan maar op zijn hoofd. Met pijl-en-boog mikt ze op de appel."
+        },
+        {
+          "title": "Molang",
+          "start": "07:30",
+          "end": "07:35",
+          "startMins": 90,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Molang, een nieuwsgierig, enthousiast konijn en Piu Piu, een verlegen, maar slimme kip, leren veel over vriendschap en het leven en beleven samen veel avonturen."
+        },
+        {
+          "title": "Schaar Steen Papier (met Steffi)",
+          "start": "07:35",
+          "end": "07:45",
+          "startMins": 95,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Wanneer de dagen op hun donkerste zijn, zorgt Steffi ervoor dat je de meest coole lamp ever kunt maken! Ze knutselt zelf een Lava lamp die eruit ziet als een draak die vuur in zijn buik heeft zitten!"
+        },
+        {
+          "title": "Hallo Kroket",
+          "start": "07:45",
+          "end": "08:00",
+          "startMins": 105,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Dagelijkse liveshow waarin de KETNET-wrappers je meetrekken in de wereld van KETNET en die van de Ketnetters. Verwacht je aan bekende gasten, zotte primeurs, leuke optredens, spannende spelletjes en nog zo veel meer. HALLO KROKET!"
+        },
+        {
+          "title": "Waiko",
+          "start": "08:00",
+          "end": "08:20",
+          "startMins": 120,
+          "durationMins": 20,
+          "genre": "Jeugd",
+          "desc": "Alienstof kleeft op de koffiekoeken van Ida's feestontbijt. Ondanks pogingen van de vier vrienden om al het stof veilig te verwijderen, geraakt Bibi toch besmet. En dat is een groot probleem. Ze zal nu stilaan zélf in een alien veranderen."
+        },
+        {
+          "title": "Videoclips #likeme",
+          "start": "08:20",
+          "end": "08:25",
+          "startMins": 140,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De videoclip van 'Morgen wordt het beter' uit aflevering 11."
+        },
+        {
+          "title": "Week week",
+          "start": "08:25",
+          "end": "08:40",
+          "startMins": 145,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Zorah kijkt uit naar haar eerste optreden met de band, maar de wereld lijkt vastbesloten om alles in de soep te laten lopen. Met de hulp van Bibi en Sam leert ze hoe de redding soms uit heel onverwachte hoeken kan komen."
+        },
+        {
+          "title": "Wrappers met een W",
+          "start": "08:40",
+          "end": "08:55",
+          "startMins": 160,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Wanneer Harry Styles last minute niet naar Hallo Kroket blijkt te kunnen komen, moeten Emma en Thomas in een race tegen de tijd op zoek naar een waardige vervanger."
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "08:55",
+          "end": "09:00",
+          "startMins": 175,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Grizzy wordt wakker na een dutje en is uitgehongerd. Dan blijkt de laatste pot Yummy chocoladepasta leeg te zijn en Grizzy komt op het idee om chocoladepoeder te mengen met kokosmelk. De Lemmings, die net zo gulzig zijn, willen hun deel van de drank."
+        },
+        {
+          "title": "Pluisje durf te vliegen",
+          "start": "09:00",
+          "end": "10:20",
+          "startMins": 180,
+          "durationMins": 80,
+          "genre": "Jeugd",
+          "desc": "Pluisje is een jong en vrolijk vogeltje dat graag samen met zijn beste vriendinnetje Ploveria speelt. Maar Pluisje durft niet te vliegen. En dat is een probleem, want Pluisje moet alleen de winter zien te overleven, terwijl zijn familie naar het zuiden trekt."
+        },
+        {
+          "title": "Molang",
+          "start": "10:20",
+          "end": "10:25",
+          "startMins": 260,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Molang, een nieuwsgierig, enthousiast konijn en Piu Piu, een verlegen, maar slimme kip, leren veel over vriendschap en het leven en beleven samen veel avonturen."
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "10:25",
+          "end": "10:30",
+          "startMins": 265,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Nadat Grizzly een einde maakt aan de rodeo van de Lemmingen op een schaap, verbannen ze hem in zijn slaap naar de kerker van het kasteel. Als hij wakker wordt, vindt hij daar een magische herdersstaf en ontsnapt met behulp van de schapen."
+        },
+        {
+          "title": "Tik Tak",
+          "start": "10:30",
+          "end": "10:35",
+          "startMins": 270,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Ontdek dansende tomaten in de serre in de tuin, een toverpop aan de muur van de slaapkamer en zie hoe Boekenjongen brood roostert door te toveren."
+        },
+        {
+          "title": "Bumba",
+          "start": "10:35",
+          "end": "10:40",
+          "startMins": 275,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Bumbina en Babaki spelen met de bal."
+        },
+        {
+          "title": "Timbalo",
+          "start": "10:40",
+          "end": "10:45",
+          "startMins": 280,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Zaza heeft autopech en Mimi komt haar slepen. De bomen dansen aan de kant van de weg omdat het Toto's verjaardag is en dan eten onze vrienden heerlijke taart."
+        },
+        {
+          "title": "Uki",
+          "start": "10:45",
+          "end": "10:50",
+          "startMins": 285,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Uki wil net zo'n schild als Tortuga en probeert zijn eigen schild te maken van een kartonnen doos."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "10:50",
+          "end": "10:55",
+          "startMins": 290,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Flanel & Pluis",
+          "start": "10:55",
+          "end": "11:00",
+          "startMins": 295,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Waterdruppels vallen op de vloer. Pluis is gefascineerd door het water, maar wil niet nat worden! Hoe kunnen ze de druppels vangen en toch droog blijven?"
+        },
+        {
+          "title": "Kaatje kan het",
+          "start": "11:00",
+          "end": "11:05",
+          "startMins": 300,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Kamiel leert de kleuren, doe je mee?"
+        },
+        {
+          "title": "Ridder Muis",
+          "start": "11:05",
+          "end": "11:15",
+          "startMins": 305,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "In een vriendelijk, middeleeuws universum leven de licht ontvlambare Muis en de zachtmoedige Draak, twee onafscheidelijke vriendinnen. Wanneer Muis het weer eens op haar heupen krijgt, wil niemand in haar buurt zijn, behalve de verdraagzame Draak."
+        },
+        {
+          "title": "Edmond & Lucy",
+          "start": "11:15",
+          "end": "11:25",
+          "startMins": 315,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Iedereen haalt zijn schatten tevoorschijn om te ruilen op ruilhandeldag, behalve Lucy, die niet geïnteresseerd is. Edmond vindt een prachtige vuursteen die Lucy kan gebruiken voor haar speerpunt."
+        },
+        {
+          "title": "Vos en Haas",
+          "start": "11:25",
+          "end": "11:35",
+          "startMins": 325,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Rock probeert het portret van Pimpin te schilderen; gefrustreerd gooit hij zijn essays die de wind waait naar de bewoners van het bos. Ze zijn ervan overtuigd dat de vreemde tekeningen een schatkaart voorstellen. De schattenjacht is begonnen."
+        },
+        {
+          "title": "Yetili vertelt",
+          "start": "11:35",
+          "end": "11:45",
+          "startMins": 335,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Dit jaar beginnen Nina, Leon en Yeti lekker vroeg met de festiviteiten. Ze zijn al begonnen aan de kerstversiering voor de boekwinkel. Ze knutselen en willen de winkel versieren."
+        },
+        {
+          "title": "Casper en Emma",
+          "start": "11:45",
+          "end": "11:55",
+          "startMins": 345,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Hilde heeft een plat pakket meegekregen vanuit de meubelzaak, die zij moet samenstellen. Casper en Emma komen haar helpen. Samen leren ze de instructies op te volgen en het resultaat is een mooie ladekast."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "11:55",
+          "end": "12:00",
+          "startMins": 355,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De burgemeester nodigt Samson uit voor het bal van de burgemeester. Samson belooft te komen."
+        },
+        {
+          "title": "Kleine dingen",
+          "start": "12:00",
+          "end": "12:05",
+          "startMins": 360,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Yellow vindt een xylofoon waarbij een noot ontbreekt en zoekt overal naar een oplossing."
+        },
+        {
+          "title": "De week van Karrewiet met VGT",
+          "start": "12:05",
+          "end": "12:15",
+          "startMins": 365,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Weekoverzicht van dit infomagazine voor de jeugd met het belangrijkste nieuws, getolkt in Vlaamse Gebarentaal (VGT)."
+        },
+        {
+          "title": "Wannabe's",
+          "start": "12:15",
+          "end": "12:30",
+          "startMins": 375,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Shana wil een onvergetelijke fandag organiseren. Met nóg meer activiteiten dan op de fandag van haar rivale Totally Tina. De planning zit propvol en Shana kan alle hulp van haar vrienden gebruiken."
+        },
+        {
+          "title": "Hallo Kroket",
+          "start": "12:30",
+          "end": "12:45",
+          "startMins": 390,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Dagelijkse liveshow waarin de KETNET-wrappers je meetrekken in de wereld van KETNET en die van de Ketnetters. Verwacht je aan bekende gasten, zotte primeurs, leuke optredens, spannende spelletjes en nog zo veel meer. HALLO KROKET!"
+        },
+        {
+          "title": "Mega Mindy",
+          "start": "12:45",
+          "end": "13:10",
+          "startMins": 405,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Er is een taartbakwedstrijd in het dorp, en iedereen probeert vals te spelen om te winnen. Mieke probeert dit tegen te gaan door Toby als tweede jurylid aan te wijzen, maar dat blijkt minder goed te werken dan ze had verwacht."
+        },
+        {
+          "title": "Mega Maffe Monsterfreaks",
+          "start": "13:10",
+          "end": "13:20",
+          "startMins": 430,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Op Halloweenavond wordt Ernest er door Arthur ingeluisd voor een jachtmissie."
+        },
+        {
+          "title": "100% Wolf: The Book Of Hath",
+          "start": "13:20",
+          "end": "13:45",
+          "startMins": 440,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Freddy en zijn vrienden wagen zich door het tijdgat op zoek naar de vermiste tweeling. Ze ontmoeten Freddy's voorouder en ontdekken de waarheid het magische boek en waar het vandaan komt."
+        },
+        {
+          "title": "Coop Troep",
+          "start": "13:45",
+          "end": "13:55",
+          "startMins": 465,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Sam belt de troep omdat een van haar puppy's zijn speeltje kwijt is. Maggie en Flo gaan op zoek naar het speeltje en volgen de route van Sam en de puppy's. Ondertussen voeren Clive, Billy en Jo een goochelshow op om de pups te vermaken."
+        },
+        {
+          "title": "Kleine dingen",
+          "start": "13:55",
+          "end": "14:00",
+          "startMins": 475,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Wanneer de Ukkepukkies een raket vinden, vliegen ze naar een nieuwe plek."
+        },
+        {
+          "title": "Tik Tak",
+          "start": "14:00",
+          "end": "14:05",
+          "startMins": 480,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Er wordt gekeken naar een blokpuzzel van een chimpansee en een origami windmolen. Boekenmeisje maakt en bespeelt een gitaar door te toveren."
+        },
+        {
+          "title": "Bumba",
+          "start": "14:05",
+          "end": "14:10",
+          "startMins": 485,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Vlaamse animatiereeks over de avonturen van circusclown Bumba en zijn vriendjes Bumbina, Bumbalu, Kiwi de vogel, Nanadu de berin en Tumbi de olifant. Samen verkennen ze op een grappige en educatieve manier de wereld waarin ze leven."
+        },
+        {
+          "title": "Timbalo",
+          "start": "14:10",
+          "end": "14:15",
+          "startMins": 490,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Pepe bouwt een auto en rijdt naar de muzikant. Mimi en Zaza zijn er ook. Ze vliegen over het dorp in heteluchtballonnen. Thuis eten ze stukjes ananas en spelen ze met de dobbelstenen en maken ze een bloempot in mozaïek."
+        },
+        {
+          "title": "Pong Pong Dino",
+          "start": "14:15",
+          "end": "14:20",
+          "startMins": 495,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De Pang Pang Dino-vriendjes ontdekken lange spaghettislierten. Titi heeft moeite om de lange slierten op te tillen, en bij het zien daarvan bedenken de vriendjes een wedstrijdje spaghettivergooien."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "14:20",
+          "end": "14:25",
+          "startMins": 500,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Meneer Papier",
+          "start": "14:25",
+          "end": "14:30",
+          "startMins": 505,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Meneer Papier wandelt door het bos met een rugzak. Aangekomen bij een open plek besluit hij een tent op te zetten. Hij wijst naar de wolken en vertelt Poes dat hij een vis en een banaan ziet."
+        },
+        {
+          "title": "Kaatjes Kameraadjes",
+          "start": "14:30",
+          "end": "14:35",
+          "startMins": 510,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Het is Nieuwjaar en dat willen Kaatje en haar vriendjes vieren! Maar hoe vier je Nieuwjaar? Misschien weten de kameraadjes dat wel?"
+        },
+        {
+          "title": "Charlie",
+          "start": "14:35",
+          "end": "14:40",
+          "startMins": 515,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Als je een nieuwsgierig klein konijntje bent, is alles fascinerend en wil je overal alles van weten - zelfs de taal van dieren. Van al die dieren is de kikker ongetwijfeld de meest mysterieuze. Niemand weet wat er schuilgaat achter zijn vreemde taal, maar Charlie en Monica slagen erin die te begrijpen."
+        },
+        {
+          "title": "Pol de Piratenmuis",
+          "start": "14:40",
+          "end": "14:45",
+          "startMins": 520,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Pitt komt vast te zitten in de schattenhoop. De piratenvrienden schieten hem te hulp. Ze beseffen allemaal dat Robin Pitt heeft verteld waar de verstopplek voor de gevonden schatten was."
+        },
+        {
+          "title": "Yetili vertelt",
+          "start": "14:45",
+          "end": "14:54",
+          "startMins": 525,
+          "durationMins": 9,
+          "genre": "Jeugd",
+          "desc": "Yeti leest voor uit een boek van Kate Beaton. Het speelt af in een koninkrijk vol met krijgers. Prinses Dennenappel kijkt uit naar haar verjaardag en laat iedereen weten dat ze een groot paard wil die geschikt is voor een echte krijger."
+        },
+        {
+          "title": "Rintje",
+          "start": "14:54",
+          "end": "15:00",
+          "startMins": 534,
+          "durationMins": 6,
+          "genre": "Jeugd",
+          "desc": "Rintje heeft geen zin om zijn kamer op te ruimen en besluit weg te lopen naar een plek waar hij dat nooit meer hoeft te doen: de schuur. Henriette en Tobias komen er ook gezellig bij wonen, maar als het etenstijd is gaan ze toch maar weer naar huis."
+        },
+        {
+          "title": "Lena's Boerderij",
+          "start": "15:00",
+          "end": "15:05",
+          "startMins": 540,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Lena's lievelingssokken zitten vol gaten, allemaal door de motten. Om de schade te herstellen, willen ze verse wol in huis halen. Maar wol staat erom bekend bijzonder lekker te smaken."
+        },
+        {
+          "title": "Sam & Julia",
+          "start": "15:05",
+          "end": "15:15",
+          "startMins": 545,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Het is weer tijd voor de jaarlijkse kaasjacht, maar Julia heeft een klein probleem. Haar neus zit verstopt, dus ze kan niet ruiken. Sam heeft iets waarmee ze toch mee kan doen."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "15:15",
+          "end": "15:20",
+          "startMins": 555,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Kabam!",
+          "start": "15:20",
+          "end": "15:30",
+          "startMins": 560,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Als Joy per ongeluk iets belangrijks kapot maakt, durft ze dat niet te vertellen. Gelukkig vindt ze steun bij een onverwachte vriend, die haar een handje helpt."
+        },
+        {
+          "title": "Lu en de dolle boel minis",
+          "start": "15:30",
+          "end": "15:35",
+          "startMins": 570,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Lu en Barnaby vinden een kartonnen doos, maar worden het niet eens over hoe ze ermee gaan spelen."
+        },
+        {
+          "title": "Aap, Poot, Pies",
+          "start": "15:35",
+          "end": "15:45",
+          "startMins": 575,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Alle dieren poepen, alleen Aisha lukt het niet. Luc zegt dat ze zich niet zo druk moet maken en dat blijkt een goede raad. Midden in een spelletje, holt ze naar de wc het lukt. Ze is zelf heel trots op haar drol, maar Luc vindt hem vooral stinken."
+        },
+        {
+          "title": "Saïd & Anna",
+          "start": "15:45",
+          "end": "15:55",
+          "startMins": 585,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Zonia neemt het rad van een hamsterkooi mee naar de werkplaats. De kooi en de hamster blijven in de winkel. Said en Anna vinden het zielig voor de hamster. Voorzichtig laten ze de hamster even los."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "15:55",
+          "end": "16:00",
+          "startMins": 595,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Samson en Marie doen mee aan de wedstrijd voor het mooiste busje van het dorp. De prijs: een vakantie op Ibiza. Alleen is hun busje een beetje saai. Ze moeten iets doen om het flitsender te maken. Maar de twee hebben totaal andere ideeën."
+        },
+        {
+          "title": "De avonturen van kleine pinguïn",
+          "start": "16:00",
+          "end": "16:05",
+          "startMins": 600,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Oscar en Leah genieten van het leven op het strand en ontmoeten een andere vriendelijke krab."
+        },
+        {
+          "title": "Interstellar Ella",
+          "start": "16:05",
+          "end": "16:15",
+          "startMins": 605,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "De bende speelt tikkertje met meteoroïden, maar Glitch volgt Slippy's instructies niet. Hij beseft al snel dat het komt omdat Glitch de komeet zag die hij al maanden volgt."
+        },
+        {
+          "title": "Het betoverde dorp van Pinokkio",
+          "start": "16:15",
+          "end": "16:25",
+          "startMins": 615,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Pinokkio en Bettina worden gered uit de klauwen van de Grote Boze Wolf door een mysterieuze jager."
+        },
+        {
+          "title": "De Marsupilami's",
+          "start": "16:25",
+          "end": "16:35",
+          "startMins": 625,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "De tweeling gaat kamperen met school, maar de Marsu's willen graag mee. Hun geluiden zorgen voor achterdocht bij Bibi, die op onderzoek gaat, en zo oog in oog komt met een krokodil. De Marsu's moeten haar redden en onopgemerkt blijven."
+        },
+        {
+          "title": "De Chimera Wachters",
+          "start": "16:35",
+          "end": "16:45",
+          "startMins": 635,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Thelma doet Céra schrikken en die maakt haar onzichtbaar. Wendy moet de Chimera vinden en discreet te werk gaan om haar zus te redden."
+        },
+        {
+          "title": "Shaun het schaap",
+          "start": "16:45",
+          "end": "16:55",
+          "startMins": 645,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Bitzer en de schapen moeten een nacht buiten slapen. De schapen zijn aanvankelijk blij met hun hippe glampingplek, maar naarmate het weer verslechtert, wordt Bitzers tent steeds aanlokkelijker."
+        },
+        {
+          "title": "Where's Chicky?",
+          "start": "16:55",
+          "end": "17:00",
+          "startMins": 655,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Komische computeranimatiereeks over de avonturen van een kuikentje."
+        },
+        {
+          "title": "Draken: beschermers van Berk",
+          "start": "17:00",
+          "end": "17:20",
+          "startMins": 660,
+          "durationMins": 20,
+          "genre": "Jeugd",
+          "desc": "Screaming Death richt zich op andere eilanden en dreigt het leefgebied van de draak te vernietigen."
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "17:20",
+          "end": "17:25",
+          "startMins": 680,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De opslagruimte van de cabine is leeg en Grizzly's maag knort. In zijn verrekijker ziet hij de Lemmingen muntjes een chocolade-automaat gooien. De beer gaat naar hen toe, maar moet dan op zoek naar muntjes."
+        },
+        {
+          "title": "Beroepen",
+          "start": "17:25",
+          "end": "17:30",
+          "startMins": 685,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Om beter te begrijpen waaruit bepaalde beroepen bestaan, leggen schoolkinderen met hun woorden de beroepen van hun ouders uit."
+        },
+        {
+          "title": "Nachtwacht",
+          "start": "17:30",
+          "end": "17:55",
+          "startMins": 690,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Schemermeer wordt omgeven door een dikke, mysterieuze mist. De Nachtwacht maakt zich zorgen, wanneer blijkt dat steeds meer inwoners van het stadje verdwijnen."
+        },
+        {
+          "title": "Karrewiet",
+          "start": "17:55",
+          "end": "18:05",
+          "startMins": 715,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Infomagazine voor de jeugd."
+        },
+        {
+          "title": "GameKeepers",
+          "start": "18:05",
+          "end": "18:30",
+          "startMins": 725,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Mats en Sari komen terecht in een dinoreservaat, waar ze het ei van een T-Rex in de broedmachine moeten leggen. Ze moeten niet alleen nachtwakers omzeilen, maar worden ook belaagd door moordzuchtige skeletten van dinosaurussen."
+        },
+        {
+          "title": "Hallo Kroket",
+          "start": "18:30",
+          "end": "18:45",
+          "startMins": 750,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Dagelijkse liveshow waarin de KETNET-wrappers je meetrekken in de wereld van KETNET en die van de Ketnetters. Verwacht je aan bekende gasten, zotte primeurs, leuke optredens, spannende spelletjes en nog zo veel meer. HALLO KROKET!"
+        },
+        {
+          "title": "#LikeMe",
+          "start": "18:45",
+          "end": "19:15",
+          "startMins": 765,
+          "durationMins": 30,
+          "genre": "Jeugd",
+          "desc": "Louise krijgt post van een geheimzinnige bewonderaar en gaat naar hem op zoek tijdens het anti-Valentijnsfeest, dat ze organiseert met Mia en Jules. Manu plant een grote verrassing voor Jennifer."
+        },
+        {
+          "title": "De regels van Floor",
+          "start": "19:15",
+          "end": "19:25",
+          "startMins": 795,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Jan heeft een metaaldetector gekocht. Volgens Floor heel triest, maar Kees vindt het fantastisch. Hij en zijn vriend Jeroen doen er stiekem een bijzonder gevaarlijke vondst mee op het speelveldje."
+        },
+        {
+          "title": "De Hoppers",
+          "start": "19:25",
+          "end": "19:40",
+          "startMins": 805,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Om middernacht staat het tweede seizoen van de favoriete tv-serie van Arno en Daria online. Broer en zus spannen samen en bedenken een plan om van hun ouders toestemming te krijgen om 's nachts te mogen opblijven en de serie te kijken."
+        },
+        {
+          "title": "Shaun het schaap",
+          "start": "19:40",
+          "end": "19:50",
+          "startMins": 820,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Als de boer een avond weg is, genieten Shaun en de kudde van de gemakken van het huis, maar een stroomstoring gooit roet in het eten. Nu moeten de schapen in het pikdonker uit het huis weg zien te komen."
+        },
+        {
+          "title": "Karrewiet",
+          "start": "19:50",
+          "end": "19:55",
+          "startMins": 830,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Infomagazine voor de jeugd."
+        },
+        {
+          "title": "Noodle and Bun",
+          "start": "19:55",
+          "end": "20:00",
+          "startMins": 835,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Als Bun ontvoerd wordt door aliens, moeten Noodle en Bagel de pony hem terughalen."
+        },
+        {
+          "title": "Geen uitzending",
+          "start": "20:00",
+          "end": "20:15",
+          "startMins": 840,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Geen uitzending."
+        },
+        {
+          "title": "VRT NWS journaal met VGT",
+          "start": "20:15",
+          "end": "20:55",
+          "startMins": 855,
+          "durationMins": 40,
+          "genre": "Jeugd",
+          "desc": "Nieuws en sport, getolkt in Vlaamse Gebarentaal (VGT)."
+        },
+        {
+          "title": "Altijd welkom",
+          "start": "20:55",
+          "end": "21:25",
+          "startMins": 895,
+          "durationMins": 30,
+          "genre": "Jeugd",
+          "desc": "Om Arne te herdenken, organiseert Lieve Rock Arne: een festival in de tuin, met Arnes favoriete muziek en tenten om te blijven slapen. Zijn vrienden zijn opnieuw uitgenodigd. Vanavond is Lieve gewoon Lieve, niet de mama. Heeft ze zelf gezegd. De vrienden doen hun best om er een leuke avond van te maken, maar niet ie..."
+        },
+        {
+          "title": "Geen uitzending",
+          "start": "21:25",
+          "end": "05:25",
+          "startMins": 925,
+          "durationMins": 480,
+          "genre": "Jeugd",
+          "desc": "Geen uitzending."
+        },
+        {
+          "title": "Geen uitzending",
+          "start": "05:25",
+          "end": "06:00",
+          "startMins": 1405,
+          "durationMins": 35,
+          "genre": "Jeugd",
+          "desc": "Geen uitzending."
+        },
+        {
+          "title": "Tik Tak",
+          "start": "06:00",
+          "end": "06:05",
+          "startMins": 1440,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Er is een fanfare die een fornuis onthult en een spelletje memory met een maki. Boekenjongen maakt een bal door te toveren."
+        },
+        {
+          "title": "Bumba",
+          "start": "06:05",
+          "end": "06:10",
+          "startMins": 1445,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Vlaamse animatiereeks over de avonturen van circusclown Bumba en zijn vriendjes Bumbina, Bumbalu, Kiwi de vogel, Nanadu de berin en Tumbi de olifant. Samen verkennen ze op een grappige en educatieve manier de wereld waarin ze leven."
+        },
+        {
+          "title": "Timbalo",
+          "start": "06:10",
+          "end": "06:15",
+          "startMins": 1450,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Help Pepe om de juiste keuze te maken en Mimi met haar puzzel. Verken de cijfers en raad het figuur dat Zaza blaast met haar zeepbellen. Zaza, Mimi en Toto gaan zeilen en zien prachtige dieren in de zee."
+        },
+        {
+          "title": "Ellie de olifant",
+          "start": "06:15",
+          "end": "06:20",
+          "startMins": 1455,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Ellie de Olifant en haar vriendjes graven een zwembad. Eekhoorn is verdrietig, want hij kan niet zwemmen. Toch helpt hij mee."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "06:20",
+          "end": "06:25",
+          "startMins": 1460,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Simon",
+          "start": "06:25",
+          "end": "06:30",
+          "startMins": 1465,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Morgen gaan Simon en zijn klas voor het eerst zwemmen. Daar heeft hij echt geen zin in! Lou is ook bang en Simon troost haar en spoort haar aan het toch te proberen."
+        },
+        {
+          "title": "Kaatje kent het verschil",
+          "start": "06:30",
+          "end": "06:35",
+          "startMins": 1470,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Kaatje en haar vriendjes ontdekken het verschil tussen traag en snel."
+        },
+        {
+          "title": "Dropje",
+          "start": "06:35",
+          "end": "06:40",
+          "startMins": 1475,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Dropje haalt `de kriebel' uit de trui van een buurmeisje. Het is fijn dat het nu niet meer kriebelt, maar het is wel een beetje koud."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "06:40",
+          "end": "06:45",
+          "startMins": 1480,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Bing",
+          "start": "06:45",
+          "end": "06:50",
+          "startMins": 1485,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Bing bouwt een huis van de bank en wat kussens. Coco besluit dat dat het perfecte begin is voor een spelletje Grote Boze Wolf met Sula en Charlie. Bing vindt het leuk om de wolf te zijn totdat hij zijn zelfgebouwde huis niet in mag."
+        },
+        {
+          "title": "Toet Toet Cory Carson",
+          "start": "06:50",
+          "end": "06:55",
+          "startMins": 1490,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Technisch gezien is Karen maar een steen, maar voor Cory is Karen ook zijn beste vriendin. Dus als ze vermist is en niemand haar kan vinden, is Cory vastbesloten haar overal te zoeken."
+        },
+        {
+          "title": "Mojo Wisseltop",
+          "start": "06:55",
+          "end": "07:10",
+          "startMins": 1495,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Filo het bestelwagentje rijdt rond met Fabio de kok zijn kaastaart. Maar als er te hard mee geschud wordt, kan de taart ontploffen. Mojo en Bo voorkomen een kaasknal."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "07:10",
+          "end": "07:15",
+          "startMins": 1510,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Biggen Bouwers",
+          "start": "07:15",
+          "end": "07:24",
+          "startMins": 1515,
+          "durationMins": 9,
+          "genre": "Jeugd",
+          "desc": "Katty wilt weten hoe het voelt om overal naartoe te stuiteren, net als Sacha. De Biggenbouwers bouwen speciaal voor haar een eierbuggy. Wilf laat het echter op hol slaan en de biggen moeten alles eraan doen om de buggy te stoppen."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "07:24",
+          "end": "07:30",
+          "startMins": 1524,
+          "durationMins": 6,
+          "genre": "Jeugd",
+          "desc": "Marie en Samson maken een herinneringendoos. Ze kiezen elk spulletjes uit die ze zullen begraven, in de hoop dat iemand hun herinneringendoos binnen een paar honderd jaar vindt."
+        },
+        {
+          "title": "Molang",
+          "start": "07:30",
+          "end": "07:35",
+          "startMins": 1530,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Molang, een nieuwsgierig, enthousiast konijn en Piu Piu, een verlegen, maar slimme kip, leren veel over vriendschap en het leven en beleven samen veel avonturen."
+        },
+        {
+          "title": "Schaar Steen Papier (met Steffi)",
+          "start": "07:35",
+          "end": "07:45",
+          "startMins": 1535,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Steffi is zot van natuur en beestjes. Daarom timmert ze met plezier een egelhuisje in elkaar. Gewoon een oud keukenkastje en takken van het bos. En nu maar hopen dat ze niet te veel op haar vingers slaat... au!"
+        },
+        {
+          "title": "Hallo Kroket",
+          "start": "07:45",
+          "end": "08:00",
+          "startMins": 1545,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Dagelijkse liveshow waarin de KETNET-wrappers je meetrekken in de wereld van KETNET en die van de Ketnetters. Verwacht je aan bekende gasten, zotte primeurs, leuke optredens, spannende spelletjes en nog zo veel meer. HALLO KROKET!"
+        },
+        {
+          "title": "Waiko",
+          "start": "08:00",
+          "end": "08:20",
+          "startMins": 1560,
+          "durationMins": 20,
+          "genre": "Jeugd",
+          "desc": "De vier helden zijn meteen gek op een lief, klein en schattig alientje. Een Tralalaat! Terwijl Ion het onder zijn hoede wil nemen als zijn huisdier, blijkt echter dat de Tralalaat groeit... en groeit... en blijft groeien!"
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "08:20",
+          "end": "08:25",
+          "startMins": 1580,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Grizzy ergert zich aan een luidruchtig gevangenisspel tussen de Lemmingen en een wasbeer en onderbreekt hen. Ze vallen naar beneden en landen op een open plek waar hun val een zwart-witte tegel vernietigt die yin en yang voorstelt."
+        },
+        {
+          "title": "Week week",
+          "start": "08:25",
+          "end": "08:40",
+          "startMins": 1585,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "De eerste week van een nieuw samengesteld gezin begint zoals verwacht: met te weinig lakens, verkeerd gespelde namen en een planning waar niemand wijs uit raakt. Terwijl de volwassenen krampachtig proberen alles te regelen, zoeken de kinderen hun plek. Gelukkig is er Bibi, die weet dat je niet altijd elegant moet la..."
+        },
+        {
+          "title": "Wrappers met een W",
+          "start": "08:40",
+          "end": "08:55",
+          "startMins": 1600,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Terwijl Lee oppast op Nona's nichtje Mina, maken Emma en Thomas de Ketnetstudio klaar voor een levensbelangrijke veiligheidscontrole door een strenge inspectrice."
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "08:55",
+          "end": "09:00",
+          "startMins": 1615,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Tijdens een gevecht om een geleipudding verbant Grizzly de Lemmingen naar de kerker. Met behulp van een mechanisme veranderen ze de omgeving in een heldenfantasie en vinden ze een geheime elfenkamer, waarin zij de elven zijn en Grizzly een tovenaar."
+        },
+        {
+          "title": "Reis naar het Noorden",
+          "start": "09:00",
+          "end": "10:20",
+          "startMins": 1620,
+          "durationMins": 80,
+          "genre": "Jeugd",
+          "desc": "In de negentiende eeuw begint een jong Russisch meisje aan een avontuurlijke zoektocht naar haar opa, een ontdekkingsreiziger die nooit terugkeerde van zijn laatste expeditie naar de Noordpool."
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "10:20",
+          "end": "10:25",
+          "startMins": 1700,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De Lemmingen zijn druk aan het spelen met een schaap. Maar wanneer deze Grizzly's koekjes ruikt, gaat hij eropaf. Grizzly is erg gecharmeerd van het wollige dier, en is bereid zijn snack te delen. De Lemmingen pikken het niet en willen hem terug."
+        },
+        {
+          "title": "Grizzy & the Lemmings",
+          "start": "10:25",
+          "end": "10:30",
+          "startMins": 1705,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Grizzly wordt wreed gewekt door de Lemmingen die een steekspel doen op schapen. Hij lokt de schapen weg met eten, waarna de Lemmingen hem verbannen tijdens zijn middagslaapje. De woedende beer bereidt zijn wraak voor, gewapend met een katapult."
+        },
+        {
+          "title": "Tik Tak",
+          "start": "10:30",
+          "end": "10:35",
+          "startMins": 1710,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Ontdek een aankleedpuzzel van een kruiwagen en een klei-animatie cadeau. Boekenmeisje speelt met een konijntje door te toveren."
+        },
+        {
+          "title": "Bumba",
+          "start": "10:35",
+          "end": "10:40",
+          "startMins": 1715,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Vlaamse animatiereeks over de avonturen van circusclown Bumba en zijn vriendjes Bumbina, Bumbalu, Kiwi de vogel, Nanadu de berin en Tumbi de olifant. Samen verkennen ze op een grappige en educatieve manier de wereld waarin ze leven."
+        },
+        {
+          "title": "Timbalo",
+          "start": "10:40",
+          "end": "10:45",
+          "startMins": 1720,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Zoek uit wat Zaza en Mimi doen terwijl Toto hulp nodig heeft bij het vullen van een doos in zijn winkel. Kijk goed wie er in de trein zit en ontdek veel kleine dieren."
+        },
+        {
+          "title": "Uki",
+          "start": "10:45",
+          "end": "10:50",
+          "startMins": 1725,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Uki speelt op de glijbaan, glijdt naar beneden en probeert zo ver mogelijk te springen."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "10:50",
+          "end": "10:55",
+          "startMins": 1730,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Flanel & Pluis",
+          "start": "10:55",
+          "end": "11:00",
+          "startMins": 1735,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Waterdruppels vallen op de vloer. Pluis is gefascineerd door het water, maar wil niet nat worden! Hoe kunnen ze de druppels vangen en toch droog blijven?"
+        },
+        {
+          "title": "Kaatje kan het",
+          "start": "11:00",
+          "end": "11:05",
+          "startMins": 1740,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Kaatje leert een bal vangen, doe je mee?"
+        },
+        {
+          "title": "Ridder Muis",
+          "start": "11:05",
+          "end": "11:15",
+          "startMins": 1745,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "In een vriendelijk, middeleeuws universum leven de licht ontvlambare Muis en de zachtmoedige Draak, twee onafscheidelijke vriendinnen. Wanneer Muis het weer eens op haar heupen krijgt, wil niemand in haar buurt zijn, behalve de verdraagzame Draak."
+        },
+        {
+          "title": "Edmond & Lucy",
+          "start": "11:15",
+          "end": "11:25",
+          "startMins": 1755,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Terwijl iedereen een show in elkaar zet om het Honingfeest te vieren, is Lucy boos nadat ze de rol van lelietje-van-dalen heeft gekregen. Ze vindt een bloem zijn te saai voor haar."
+        },
+        {
+          "title": "Vos en Haas",
+          "start": "11:25",
+          "end": "11:35",
+          "startMins": 1765,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Noisette besluit haar boomhut opnieuw te schilderen in een meer modieuze kleur. Zeker niet zoals de vreselijke donkerharige man bij Bernard en Lola's huis. Maar opeens wil Bernard ook zijn huis opnieuw schilderen."
+        },
+        {
+          "title": "Yetili vertelt",
+          "start": "11:35",
+          "end": "11:45",
+          "startMins": 1775,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Yeti vertelt over Eli en zijn tovermatras. Eli is een leeuw die graag slaapt. Door zijn matras beleeft hij 's nachts avonturen, maar dan valt Eli plots door een gat in de matras. Hij weet niet of er aan de andere kant dromen of nachtmerries zijn."
+        },
+        {
+          "title": "Casper en Emma",
+          "start": "11:45",
+          "end": "11:55",
+          "startMins": 1785,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Op een rustige dag mag Casper een klant in de winkel helpen. Casper vindt het geen moeilijk werk maar de winkeleigenaar legt hem uit wat er allemaal komt kijken bij het runnen van een winkel."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "11:55",
+          "end": "12:00",
+          "startMins": 1795,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Samson heeft de hik. Marie probeert een paar trucjes uit om hem van zijn vervelende hik af te helpen. Maar wanneer Marie Samson ontzettend hard laat schrikken, wordt hij boos op haar."
+        },
+        {
+          "title": "Mush Mush en de Zwammetjes",
+          "start": "12:00",
+          "end": "12:10",
+          "startMins": 1800,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Mushpot heeft een houten frisbee gemaakt voor Lilit, op voorwaarde dat zij hem helpt met schoonmaken. Maar Mush-Mush en Chep willen daar niet op wachten, zij willen de frisbee meteen uitproberen. Helaas gaat dat niet helemaal goed."
+        },
+        {
+          "title": "Karrewiet met VGT",
+          "start": "12:10",
+          "end": "12:15",
+          "startMins": 1810,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Infomagazine voor de jeugd. Getolkt in Vlaamse Gebarentaal (VGT)."
+        },
+        {
+          "title": "Wannabe's",
+          "start": "12:15",
+          "end": "12:30",
+          "startMins": 1815,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Olly heeft Saids laptop stukgemaakt en Mike kan geen nieuwe betalen. Niet erg, sust Mike. Hij vindt dat Said, maar eens een video moet maken over een spelletje dat gespeeld kan worden zonder computer."
+        },
+        {
+          "title": "Hallo Kroket",
+          "start": "12:30",
+          "end": "12:45",
+          "startMins": 1830,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Dagelijkse liveshow waarin de KETNET-wrappers je meetrekken in de wereld van KETNET en die van de Ketnetters. Verwacht je aan bekende gasten, zotte primeurs, leuke optredens, spannende spelletjes en nog zo veel meer. HALLO KROKET!"
+        },
+        {
+          "title": "Mega Mindy",
+          "start": "12:45",
+          "end": "13:10",
+          "startMins": 1845,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "De commissaris en de burgemeester denken allebei dat ze de 'held van het jaar'-prijs zullen winnen. Terwijl zij allebei hun speeches schrijven, worden er in het bos illegaal bomen gekapt en verkocht."
+        },
+        {
+          "title": "Mega Maffe Monsterfreaks",
+          "start": "13:10",
+          "end": "13:20",
+          "startMins": 1870,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Ishaani laat Ernest zien wat er aan de andere kant van de spiegel is en bevrijdt zijn andere helft."
+        },
+        {
+          "title": "100% Wolf: The Book Of Hath",
+          "start": "13:20",
+          "end": "13:45",
+          "startMins": 1880,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Tora heeft moeite om het respect van de dorpelingen te winnen. Ruel wil haar de troon afnemen en daagt haar uit: wie erin slaagt de Staf van Argmoln van zijn rots te verwijderen, zal over Svenberg heersen. Tora roept Freddy te hulp."
+        },
+        {
+          "title": "Coop Troep",
+          "start": "13:45",
+          "end": "13:55",
+          "startMins": 1905,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "De troep haast zich naar Bertha om een paar scherpe stekels weg te halen die vastzitten aan haar achterste. De troep splitst zich op, één team gaat op zoek naar de aanvaller en de andere probeert de stekels te verwijderen zonder gebeten te worden."
+        },
+        {
+          "title": "Kleine dingen",
+          "start": "13:55",
+          "end": "14:00",
+          "startMins": 1915,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Groen ontdekt een nieuw spel met gaten van verschillende grootte waar wortels in passen."
+        },
+        {
+          "title": "Tik Tak",
+          "start": "14:00",
+          "end": "14:05",
+          "startMins": 1920,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Op ontdekkingstocht in een micromacrowereld van Tokio en een saxofoon op een muziekmolen. Boekenjongen speelt met blokken door te toveren."
+        },
+        {
+          "title": "Bumba",
+          "start": "14:05",
+          "end": "14:10",
+          "startMins": 1925,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Vlaamse animatiereeks over de avonturen van circusclown Bumba en zijn vriendjes Bumbina, Bumbalu, Kiwi de vogel, Nanadu de berin en Tumbi de olifant. Samen verkennen ze op een grappige en educatieve manier de wereld waarin ze leven."
+        },
+        {
+          "title": "Timbalo",
+          "start": "14:10",
+          "end": "14:15",
+          "startMins": 1930,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Verken verschillende vormen, dieren en kleuren. Kijk hoe Toto met zijn auto in de garage van Mimi moet zijn."
+        },
+        {
+          "title": "Pong Pong Dino",
+          "start": "14:15",
+          "end": "14:20",
+          "startMins": 1935,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De vriendjes van Pang Pang Dino zijn op bezoek in de chocoladespeeltuin. Terwijl ze zich vermaken met glijden en klimmen, stelt Momo een kleurenzoekspel voor."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "14:20",
+          "end": "14:25",
+          "startMins": 1940,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Meneer Papier",
+          "start": "14:25",
+          "end": "14:30",
+          "startMins": 1945,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Meneer Papier kijkt naar de lege horizon. Hij knipt een kasteel en wandelt ermee naar de horizon. Maar hij is niet tevreden en knipt een hele skyline. Turend door een verrekijker merkt hij dat er gewerkt wordt in de stad."
+        },
+        {
+          "title": "Kaatjes Kameraadjes",
+          "start": "14:30",
+          "end": "14:35",
+          "startMins": 1950,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Het is winter! Kamiel wil gaan schaatsen, maar het water van de vijver is nog niet bevroren. Daar kan een kameraadje vast bij helpen!"
+        },
+        {
+          "title": "Charlie",
+          "start": "14:35",
+          "end": "14:40",
+          "startMins": 1955,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Charlie droomt van een perfect pyjamafeestje met Monica, maar door alle voorbereidingen, twijfels op het laatste moment en het gehaaste heen-en-weergeloop van het ene huis naar het andere, raakt hij steeds vermoeider. Net wanneer alles eindelijk klaar lijkt, worden opwinding en uitputting hem te veel, en valt Charli..."
+        },
+        {
+          "title": "Pol de Piratenmuis",
+          "start": "14:40",
+          "end": "14:45",
+          "startMins": 1960,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Pasha heeft een pechdag. Woo bedenkt een plan om Pasha en haar vrienden op avontuur te sturen met als doel iets te vinden wat nog nooit iemand heeft gevonden: een klavertjevier."
+        },
+        {
+          "title": "Yetili vertelt",
+          "start": "14:45",
+          "end": "14:54",
+          "startMins": 1965,
+          "durationMins": 9,
+          "genre": "Jeugd",
+          "desc": "Nina wil het verhaal van Roodkapje, maar Leon vraagt om eentje over brandweerlieden. Dus vertelt Yeti het verhaal over kleine Pierre die bij de brandweer werkt. Op een avond staat een hele wijk in brand en moet Pierre zijn oma en haar goudvis redden."
+        },
+        {
+          "title": "Rintje",
+          "start": "14:54",
+          "end": "15:00",
+          "startMins": 1974,
+          "durationMins": 6,
+          "genre": "Jeugd",
+          "desc": "Juf Wijskop is bijna jarig. Alle hondjes mogen een optreden verzinnen. Rintje en Tobias willen gaan rappen, maar daar vindt Henriette niets aan. Zij wil een toneelstuk doen."
+        },
+        {
+          "title": "Lena's Boerderij",
+          "start": "15:00",
+          "end": "15:05",
+          "startMins": 1980,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De koude winter is niet makkelijk voor Lena en de dieren. Brandhout is duur en Lena heeft enkel nog rapen om te verkopen. Maar soms komt hulp uit onverwachte hoek."
+        },
+        {
+          "title": "Sam & Julia",
+          "start": "15:05",
+          "end": "15:15",
+          "startMins": 1985,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Julia heeft heimwee en voelt zich niet meer thuis in het Muizenhuis. Ze heeft besloten dat ze terug naar haar eiland wil, maar haar vrienden proberen dit te voorkomen."
+        },
+        {
+          "title": "Sarah zingt",
+          "start": "15:15",
+          "end": "15:20",
+          "startMins": 1995,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Sarah zingt samen met haar vriendjes de leukste kinderliedjes, en iedereen doet mee."
+        },
+        {
+          "title": "Kabam!",
+          "start": "15:20",
+          "end": "15:30",
+          "startMins": 2000,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Als Jules hoog in een boom klimt, durft hij opeens niet meer naar beneden. Tot hij ziet hoe alle insecten om hem heen dat probleem te lijf gaan."
+        },
+        {
+          "title": "Lu en de dolle boel minis",
+          "start": "15:30",
+          "end": "15:35",
+          "startMins": 2010,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Gus raakt van streek wanneer hij zijn raket niet kan afmaken zoals hij had gepland."
+        },
+        {
+          "title": "Aap, Poot, Pies",
+          "start": "15:35",
+          "end": "15:45",
+          "startMins": 2015,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Appie kijkt in het broedhuisje naar een kuikentje dat uit een ei komt. Het liefst zou hij hier de hele dag willen blijven maar Luc heeft meer te doen. Appie besluit zelf een nestje te bouwen en een eitje uit te broeden."
+        },
+        {
+          "title": "Saïd & Anna",
+          "start": "15:45",
+          "end": "15:55",
+          "startMins": 2025,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Saïd is ziek en slaapt. Sameer repareert een apparaat, waarmee een student medicijndrankjes maakt. Dat brengt Anna op het idee om voor Saïd een drankje te maken om hem beter te maken."
+        },
+        {
+          "title": "Samson en Marie",
+          "start": "15:55",
+          "end": "16:00",
+          "startMins": 2035,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Samson stinkt en Marie vindt het hoog tijd dat hij weer eens in bad gaat. Dan kan ze hem eens goed schoon schrobben. Maar wat Marie ook probeert, Samson wil niet in bad. Hij stinkt nog liever."
+        },
+        {
+          "title": "De avonturen van kleine pinguïn",
+          "start": "16:00",
+          "end": "16:05",
+          "startMins": 2040,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Oscar en Leah wandelen op het strand wanneer ze de door technologie geobsedeerde kluizenaar Charles Bucowspenguin ontmoeten, die hen uitnodigt binnen te komen."
+        },
+        {
+          "title": "Interstellar Ella",
+          "start": "16:05",
+          "end": "16:15",
+          "startMins": 2045,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Als Ella een golfbal de ruimte in schiet, lijkt dat haar geen probleem. Totdat ze hoort dat de kleine golfbal een kettingreactie kan veroorzaken die haar vader in gevaar brengt. Samen met Slippy en Madhu onderneemt ze een reddingsactie."
+        },
+        {
+          "title": "Het betoverde dorp van Pinokkio",
+          "start": "16:15",
+          "end": "16:25",
+          "startMins": 2055,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Pinokkio en Bettina worden gered uit de klauwen van de Grote Boze Wolf door een mysterieuze jager."
+        },
+        {
+          "title": "De Marsupilami's",
+          "start": "16:25",
+          "end": "16:35",
+          "startMins": 2065,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "De kok van de schoolkantine neemt ontslag nadat Jade een protestlied over de trage bediening leidt! Marcel vervangt haar door zijn afschuwelijke eten, dus bedenken de tweeling en de Marsupilami's een smerig plan om de kokkin terug te halen."
+        },
+        {
+          "title": "De Chimera Wachters",
+          "start": "16:35",
+          "end": "16:45",
+          "startMins": 2075,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Wendy en Thelma zijn naar de bergen, maar ze zijn hun wollen trui vergeten. Ze komen terecht in een sneeuwstorm veroorzaakt door Hazegla."
+        },
+        {
+          "title": "Shaun het schaap",
+          "start": "16:45",
+          "end": "16:50",
+          "startMins": 2085,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De boer heeft zijn tractor vastgereden in de modder. Shaun, Bitzer en de schapen proberen het gestrande voertuig los te trekken, maar het zakt steeds dieper weg en verdwijnt al snel ver buiten hun bereik."
+        },
+        {
+          "title": "Where's Chicky?",
+          "start": "16:50",
+          "end": "16:55",
+          "startMins": 2090,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Chicky bevindt zich onder in een gat, met een witte stok die in het midden vastzit."
+        },
+        {
+          "title": "Videoclips #likeme",
+          "start": "16:55",
+          "end": "17:00",
+          "startMins": 2095,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Videoclips uit de Vlaamse fictiereeks '#LikeMe'."
+        },
+        {
+          "title": "Draken: beschermers van Berk",
+          "start": "17:00",
+          "end": "17:20",
+          "startMins": 2100,
+          "durationMins": 20,
+          "genre": "Jeugd",
+          "desc": "Terwijl ze naar valstrikken zoeken, lopen Braak en Burp in de val terwijl er een bosbrand nadert."
+        },
+        {
+          "title": "Videoclips #likeme",
+          "start": "17:20",
+          "end": "17:25",
+          "startMins": 2120,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "De videoclip van 'Als dat gebeurt' uit aflevering 9."
+        },
+        {
+          "title": "Beroepen",
+          "start": "17:25",
+          "end": "17:30",
+          "startMins": 2125,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Om beter te begrijpen waaruit bepaalde beroepen bestaan, leggen schoolkinderen met hun woorden de beroepen van hun ouders uit."
+        },
+        {
+          "title": "Nachtwacht",
+          "start": "17:30",
+          "end": "17:55",
+          "startMins": 2130,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Een dryade is een vriendelijk wezen, maar komt naar Schemermeer om een wel heel speciale reden. Het wezen is geschokt als ze ziet hoe de mensen met de natuur omgaan."
+        },
+        {
+          "title": "Karrewiet",
+          "start": "17:55",
+          "end": "18:00",
+          "startMins": 2155,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Infomagazine voor de jeugd."
+        },
+        {
+          "title": "Videoclips #likeme",
+          "start": "18:00",
+          "end": "18:05",
+          "startMins": 2160,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Clip #LikeMe van Reeks 05 Aflevering 13: #Wontyoustay - Vonken en vuur."
+        },
+        {
+          "title": "GameKeepers",
+          "start": "18:05",
+          "end": "18:30",
+          "startMins": 2165,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "De GameKeepers arriveren bij een hoge blokkentoren. Sari moet die beklimmen om de bel bovenaan de toren te luiden. Maar de toren is te laag. Mats moet op een identieke kleine toren de blokjes wegtrekken en stapelen zodat Sari hogerop kan."
+        },
+        {
+          "title": "Hallo Kroket",
+          "start": "18:30",
+          "end": "18:45",
+          "startMins": 2190,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Dagelijkse liveshow waarin de KETNET-wrappers je meetrekken in de wereld van KETNET en die van de Ketnetters. Verwacht je aan bekende gasten, zotte primeurs, leuke optredens, spannende spelletjes en nog zo veel meer. HALLO KROKET!"
+        },
+        {
+          "title": "#LikeMe",
+          "start": "18:45",
+          "end": "19:15",
+          "startMins": 2205,
+          "durationMins": 30,
+          "genre": "Jeugd",
+          "desc": "Mevrouw Vleming organiseert een filmnamiddag omdat de leerkrachten staken. Louise spoort Mia aan om met Manu te gaan praten over Jennifer. Jennifer vindt dat Mia te vaak haar zin krijgt."
+        },
+        {
+          "title": "De regels van Floor",
+          "start": "19:15",
+          "end": "19:25",
+          "startMins": 2235,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Irma heeft zonder overleg kleren en de skeelers van Floor weggegeven aan de vluchtelingen in de straat. Floor is woest dat Irma háár spullen heeft weggedaan."
+        },
+        {
+          "title": "De Hoppers",
+          "start": "19:25",
+          "end": "19:40",
+          "startMins": 2245,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Jackie en Geert kijken hun favoriete Science Fiction-reeks uit de jaren tachtig. Ze gaan er te hard in op, en verkleden zich als de hoofdpersonages. Het loopt helemaal uit de hand wanneer Jackie als hoofdrolspeelster Ragira Moonshine lesgeeft."
+        },
+        {
+          "title": "Shaun het schaap",
+          "start": "19:40",
+          "end": "19:50",
+          "startMins": 2260,
+          "durationMins": 10,
+          "genre": "Jeugd",
+          "desc": "Bitzer en de boer kibbelen over het in elkaar zetten van twee bouwpakketten. Shaun laat zien dat schapen wel instructies kunnen opvolgen en lost het probleem op in het voordeel van de kudde."
+        },
+        {
+          "title": "Karrewiet",
+          "start": "19:50",
+          "end": "19:55",
+          "startMins": 2270,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Infomagazine voor de jeugd."
+        },
+        {
+          "title": "Noodle and Bun",
+          "start": "19:55",
+          "end": "20:00",
+          "startMins": 2275,
+          "durationMins": 5,
+          "genre": "Jeugd",
+          "desc": "Bun kijkt vol enthousiasme uit naar zijn kerstgeschenk, maar heeft de Kerstman wel eentje gebracht voor hem?"
+        },
+        {
+          "title": "Geen uitzending",
+          "start": "20:00",
+          "end": "20:15",
+          "startMins": 2280,
+          "durationMins": 15,
+          "genre": "Jeugd",
+          "desc": "Geen uitzending."
+        },
+        {
+          "title": "VRT NWS journaal met VGT",
+          "start": "20:15",
+          "end": "20:55",
+          "startMins": 2295,
+          "durationMins": 40,
+          "genre": "Jeugd",
+          "desc": "Nieuws en sport, getolkt in Vlaamse Gebarentaal (VGT)."
+        },
+        {
+          "title": "Altijd welkom",
+          "start": "20:55",
+          "end": "21:20",
+          "startMins": 2335,
+          "durationMins": 25,
+          "genre": "Jeugd",
+          "desc": "Om haar overleden zoon beter te leren kennen, nodigt Lieve zijn vier beste vrienden uit voor kip met appelmoes, en het blijft niet bij die ene keer, want nee zeggen tegen een rouwende mama, dat doe je toch niet?"
+        },
+        {
+          "title": "Geen uitzending",
+          "start": "21:20",
+          "end": "05:20",
+          "startMins": 2360,
+          "durationMins": 160,
+          "genre": "Jeugd",
+          "desc": "Geen uitzending."
+        }
+      ]
+    },
+    {
+      "id": "tipik",
+      "name": "Tipik",
+      "category": "waals",
+      "app": "RTBF Auvio",
+      "androidPackage": "be.rtbf.auvio",
+      "deepLink": "https://auvio.rtbf.be/direct",
+      "shortName": "TIPIK",
+      "accentColor": "#EC4899",
+      "programs": [
+        {
+          "title": "Le réveil de Tipik",
+          "start": "06:00",
+          "end": "09:10",
+          "startMins": 0,
+          "durationMins": 190,
+          "genre": "Programma",
+          "desc": "La team du matin relève le défi de vous réveiller dans la bonne humeur et en musique, avec des sujets qui vous concernent, de l'actualité insolite, de la pop culture, beaucoup de rires et des tas de cadeaux !"
+        },
+        {
+          "title": "Ici tout commence",
+          "start": "09:10",
+          "end": "09:40",
+          "startMins": 190,
+          "durationMins": 30,
+          "genre": "Jeugd",
+          "desc": "Avec Billie, Ferdinand craint d'être asynchrone. Avec le BDE, Maya fait le recyclage de cadeaux pourris. De retour à Calvières, Inès remet Teyssier au goût du jour."
+        },
+        {
+          "title": "L'amour sans préavis",
+          "start": "09:40",
+          "end": "11:20",
+          "startMins": 220,
+          "durationMins": 100,
+          "genre": "Programma",
+          "desc": "Un millionnaire gâté et égocentrique est confronté à ses sentiments envers son avocate lorsque cette dernière donne sa démission."
+        },
+        {
+          "title": "Les Anonymes",
+          "start": "11:20",
+          "end": "11:25",
+          "startMins": 320,
+          "durationMins": 5,
+          "genre": "Programma",
+          "desc": "Votre vie est dirigée par les étoiles, vous choisissez vos amis par leur signe, vous savez lire les cartes et vous avez le numéro d'une voyante en numérotation rapide ? Bienvenue aux Anonymes."
+        },
+        {
+          "title": "Best of Affaire conclue",
+          "start": "11:25",
+          "end": "12:20",
+          "startMins": 325,
+          "durationMins": 55,
+          "genre": "Programma",
+          "desc": "Geen beschrijving beschikbaar."
+        },
+        {
+          "title": "Affaire conclue, tout le monde a quelque chose à vendre",
+          "start": "12:20",
+          "end": "13:10",
+          "startMins": 380,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Les meilleurs moments des émissions diffusées tout au long de la saison écoulée."
+        },
+        {
+          "title": "Matière grise express",
+          "start": "13:10",
+          "end": "13:25",
+          "startMins": 430,
+          "durationMins": 15,
+          "genre": "Programma",
+          "desc": "Dans le petit monde de la conquête spatiale, une femme astronaute belge est une célébrité internationale. Elle s'appelle Tania, et en réalité, il s'agit d'une héroïne de bande dessinée."
+        },
+        {
+          "title": "En vrai de vrai",
+          "start": "13:25",
+          "end": "14:00",
+          "startMins": 445,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Le meilleur de ton feed de ces derniers mois, c'est VDV en mode best-of."
+        },
+        {
+          "title": "Plus belle la vie",
+          "start": "14:00",
+          "end": "14:25",
+          "startMins": 480,
+          "durationMins": 25,
+          "genre": "Programma",
+          "desc": "Cette série met en scène le quotidien des habitants du Mistral, un quartier imaginaire de Marseille. Au fil des épisodes, on découvre la vie personnelle des personnages et les intrigues policières dans lesquelles ils sont impliqués."
+        },
+        {
+          "title": "Plus belle la vie",
+          "start": "14:25",
+          "end": "14:55",
+          "startMins": 505,
+          "durationMins": 30,
+          "genre": "Programma",
+          "desc": "Tandis qu'une course contre la montre est désormais inéluctable pour les survivants de la catastrophe, Vincent remue ciel et terre pour éviter le pire. Clément, quant à lui, prend conscience de l'ampleur de la trahison de Coralie."
+        },
+        {
+          "title": "Noël, romance et coïncidences",
+          "start": "14:55",
+          "end": "16:30",
+          "startMins": 535,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "À l'approche de Noël, Paula part chez sa tante Jane, après la récente demande en mariage de son petit ami, Daniel. Durant son séjour, elle se rend sur l'île de Martha's Vineyard et rencontre Gery, propriétaire d'une auberge sur l'île."
+        },
+        {
+          "title": "Le Grand Cactus",
+          "start": "16:30",
+          "end": "18:15",
+          "startMins": 630,
+          "durationMins": 105,
+          "genre": "Documentaire",
+          "desc": "Le Prince Laurent est actuellement sur le devant de la scène à l'occasion de ses 60 ans et d'un documentaire sur sa vie intitulé \"Laurent, le prince à l'écart\"."
+        },
+        {
+          "title": "Un Noël à Londres",
+          "start": "18:15",
+          "end": "19:05",
+          "startMins": 735,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Geen beschrijving beschikbaar."
+        },
+        {
+          "title": "Safari au Kenya, comme dans un rêve",
+          "start": "19:05",
+          "end": "19:55",
+          "startMins": 785,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "C'est au Kenya que le mot \"safari\", qui signifie \"voyage\" en swahili, a vu le jour. Ce pays d'Afrique de l'Est offre une mosaïque de paysages spectaculaires et une faune parmi les plus riches au monde."
+        },
+        {
+          "title": "C'est de l'art ça ?",
+          "start": "19:55",
+          "end": "20:05",
+          "startMins": 835,
+          "durationMins": 10,
+          "genre": "Programma",
+          "desc": "Un Snickers géant transformé en punching-ball, des animaux morts dans du formol... des œuvres à plusieurs millions de dollars ? C'est de l'art, ça ? La réponse est Oui ! Et ce programme vous explique pourquoi, en donnant la parole aux artistes de la Fédération Wallonie-Bruxelles."
+        },
+        {
+          "title": "En vrai de vrai",
+          "start": "20:05",
+          "end": "20:40",
+          "startMins": 845,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team."
+        },
+        {
+          "title": "La Tribune",
+          "start": "20:40",
+          "end": "22:45",
+          "startMins": 880,
+          "durationMins": 125,
+          "genre": "Programma",
+          "desc": "Benjamin Deceuninck, entouré de ses fidèles chroniqueurs, revient sur l'actualité footballistique du week-end."
+        },
+        {
+          "title": "Story Sports 26",
+          "start": "22:45",
+          "end": "23:15",
+          "startMins": 1005,
+          "durationMins": 30,
+          "genre": "Programma",
+          "desc": "L'actu sportive mondiale a encore été vaste et riche cette année. De la déception des Red Lions à leur Coupe du Monde aux succès d'Evenepoel et Van Aert."
+        },
+        {
+          "title": "58 minutes pour vivre",
+          "start": "23:15",
+          "end": "01:15",
+          "startMins": 1035,
+          "durationMins": 120,
+          "genre": "Programma",
+          "desc": "L'inspecteur de police McClane attend que l'avion de son épouse atterrisse dans un aéroport international proche de Washington. D'étranges allers et venues attirent son attention. Il suit des hommes qui communiquent discrètement entre eux jusqu'au sous-sol de l'aéroport. Là, des inconnus tirent sur lui et des mercen..."
+        },
+        {
+          "title": "En vrai de vrai",
+          "start": "01:15",
+          "end": "01:46",
+          "startMins": 1155,
+          "durationMins": 31,
+          "genre": "Programma",
+          "desc": "En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team."
+        },
+        {
+          "title": "Fin des programmes",
+          "start": "01:46",
+          "end": "06:00",
+          "startMins": 1186,
+          "durationMins": 254,
+          "genre": "Programma",
+          "desc": "Fin des programmes."
+        },
+        {
+          "title": "Le réveil de Tipik",
+          "start": "06:00",
+          "end": "08:45",
+          "startMins": 1440,
+          "durationMins": 165,
+          "genre": "Programma",
+          "desc": "La team du matin relève le défi de vous réveiller dans la bonne humeur et en musique, avec des sujets qui vous concernent, de l'actualité insolite, de la pop culture, beaucoup de rires et des tas de cadeaux !"
+        },
+        {
+          "title": "Ici tout commence",
+          "start": "08:45",
+          "end": "09:20",
+          "startMins": 1605,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Garance s'immisce dans les failles du couple de Ferdinand. Carla découvre une vérité dérangeante sur les désirs de sa chérie. Teyssier a une conseillère matrimoniale : Inès."
+        },
+        {
+          "title": "James Herriot chroniques d'un jeune vétérinaire",
+          "start": "09:20",
+          "end": "10:10",
+          "startMins": 1640,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Helen accueille de nouvelles vaches frisonnes à Heston Grange pour augmenter la production laitière, mais doit convaincre Richard du bien-fondé de son projet. Pendant ce temps, Siegfried tente de moderniser le cabinet vétérinaire."
+        },
+        {
+          "title": "James Herriot chroniques d'un jeune vétérinaire",
+          "start": "10:10",
+          "end": "11:00",
+          "startMins": 1690,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Siegfried espère devenir le vétérinaire traitant du champ de courses local. Une rencontre avec un cheval menace de mettre fin à la carrière de James. Tristan se résout à une méthode inhabituelle pour couvrir le manque à gagner de l'opération."
+        },
+        {
+          "title": "Best of Affaire conclue",
+          "start": "11:00",
+          "end": "11:40",
+          "startMins": 1740,
+          "durationMins": 40,
+          "genre": "Programma",
+          "desc": "Geen beschrijving beschikbaar."
+        },
+        {
+          "title": "Affaire conclue, tout le monde a quelque chose à vendre",
+          "start": "11:40",
+          "end": "12:50",
+          "startMins": 1780,
+          "durationMins": 70,
+          "genre": "Programma",
+          "desc": "Parfois, des babioles insolites qui ont pris la poussière chez soi peuvent valoir des millions. Des propriétaires font expertiser leurs objets par des experts pour une éventuelle vente aux enchères qui peut se révéler surprenante."
+        },
+        {
+          "title": "Un Noël à Londres",
+          "start": "12:50",
+          "end": "13:40",
+          "startMins": 1850,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Geen beschrijving beschikbaar."
+        },
+        {
+          "title": "En vrai de vrai",
+          "start": "13:40",
+          "end": "14:15",
+          "startMins": 1900,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team."
+        },
+        {
+          "title": "Plus belle la vie",
+          "start": "14:15",
+          "end": "14:50",
+          "startMins": 1935,
+          "durationMins": 35,
+          "genre": "Programma",
+          "desc": "Jean-Paul se rend compte qu'une partie du mur qui les emprisonne sonne creux. Cependant, il est trop faible pour tenter de le casser. Il perd connaissance dans les bras de Léa."
+        },
+        {
+          "title": "Un grand froid sur Noël",
+          "start": "14:50",
+          "end": "16:25",
+          "startMins": 1970,
+          "durationMins": 95,
+          "genre": "Programma",
+          "desc": "Noël approche et les Montgomery partent pour leur tout nouveau chalet de montagne pour y passer les fêtes. L'ambiance n'est pas vraiment au rendez-vous. Les parents ne font que se disputer et les enfants, se chamailler. Il n'y a plus aucune communication au sein de cette famille. Pour ne rien arranger, une énorme te..."
+        },
+        {
+          "title": "Le Grand Cactus",
+          "start": "16:25",
+          "end": "18:15",
+          "startMins": 2065,
+          "durationMins": 110,
+          "genre": "Programma",
+          "desc": "Pour la dernière de la saison, Jérôme de Warzée, Adrien Devyver et leur bande ont concocté un sacré programme : Bernard Pivot, l'Eurovision avec Mustii et l'acteur et danseur espagnol Agustin Galiana."
+        },
+        {
+          "title": "Déco de Noël : les maisons les plus folles",
+          "start": "18:15",
+          "end": "19:05",
+          "startMins": 2175,
+          "durationMins": 50,
+          "genre": "Programma",
+          "desc": "Chaque année, à l'approche des fêtes, certaines personnes transforment leur maison en véritables palais illuminés. Guirlandes scintillantes, décors animés, musique synchronisée."
+        },
+        {
+          "title": "La tentation d'une île",
+          "start": "19:05",
+          "end": "20:05",
+          "startMins": 2225,
+          "durationMins": 60,
+          "genre": "Programma",
+          "desc": "Geen beschrijving beschikbaar."
+        },
+        {
+          "title": "En vrai de vrai",
+          "start": "20:05",
+          "end": "20:45",
+          "startMins": 2285,
+          "durationMins": 40,
+          "genre": "Programma",
+          "desc": "En vrai de vrai, y avait quoi dans votre feed aujourd'hui ? L'actu décryptée, sans se la raconter, par Mariam Alard et sa team."
+        },
+        {
+          "title": "Paddington au Pérou",
+          "start": "20:45",
+          "end": "22:35",
+          "startMins": 2325,
+          "durationMins": 110,
+          "genre": "Programma",
+          "desc": "Alors que Paddington rend visite à sa tante Lucy bien-aimée, qui réside désormais à la Maison des ours retraités au Pérou, la famille Brown et notre ours préféré plongent dans un voyage inattendu et plein de mystères, à travers la forêt amazonienne et jusqu'aux sommets des montagnes du Machu Picchu."
+        },
+        {
+          "title": "Nanny McPhee",
+          "start": "22:35",
+          "end": "00:15",
+          "startMins": 2435,
+          "durationMins": 85,
+          "genre": "Programma",
+          "desc": "Depuis la disparition de son épouse, le brave M. Brown a bien du mal avec ses sept enfants. Il faut dire que de l'aîné à la petite dernière, tous font de la maisonnée un véritable enfer. En un rien de temps, ils sont parvenus à décourager 17 candidates au poste à hauts risques de gouvernante. Mais il ne va pas en al..."
         }
       ]
     }
