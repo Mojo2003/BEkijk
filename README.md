@@ -23,7 +23,11 @@ Zien wat er nu op tv is, en met één klik op de afstandsbediening kijken. BEkij
 | 🚀 **Doorstarten** | Andere zenders openen via de app van de omroep (VRT MAX, VTM GO, RTBF Auvio, …) |
 | 🔙 **Terug naar nu** | Ver vooruit gebladerd? De terugknop brengt je naar het huidige tijdstip |
 
-<!-- Screenshots: zet ze in docs/ en voeg ze hier toe. -->
+## 🖼️ Zo ziet het eruit
+
+![De tv-gids met de gele Nu-lijn](docs/tv-gids.png)
+
+![De radiosectie met live zenders](docs/radio.png)
 
 ## 📲 Installeren op Android TV / Google TV
 
