@@ -29,6 +29,8 @@ data class ChannelDto(
     // Badge in de app: korte naam en accentkleur (#RRGGBB). Leeg bij oudere guide.json.
     val shortName: String = "",
     val accentColor: String = "",
+    // Rechtstreekse stream die BEkijk zelf afspeelt. Leeg = openen via de app van de omroep.
+    val streamUrl: String = "",
     val programs: List<ProgramDto>
 )
 
@@ -47,6 +49,39 @@ enum class ProgramStatus {
     LIVE,
     UPCOMING,
     PAST
+}
+
+/** Proef: zenders met een eigen stream en zonder gidsgegevens. Later te verplaatsen naar channels.json. */
+object LiveStreams {
+    private val channels = listOf(
+        ChannelDto(
+            id = "trendsz-fr",
+            name = "Trends Z (FR)",
+            category = "waals",
+            app = "Live",
+            deepLink = "",
+            shortName = "TRENDS Z",
+            accentColor = "#22C55E",
+            streamUrl = "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8",
+            programs = emptyList()
+        )
+    )
+
+    /** Voegt de streamzenders toe met een doorlopende tegel "Live" over de hele tijdlijn. */
+    fun appendTo(guideChannels: List<ChannelDto>, totalMins: Int): List<ChannelDto> {
+        val live = ProgramDto(
+            title = "Live",
+            start = "Rechtstreeks",
+            end = "",
+            startMins = 0,
+            durationMins = totalMins,
+            genre = "Live",
+            desc = "Rechtstreekse uitzending, zonder programmagegevens."
+        )
+        return guideChannels + channels
+            .filter { extra -> guideChannels.none { it.id == extra.id } }
+            .map { it.copy(programs = listOf(live)) }
+    }
 }
 
 object EpgTimeHelper {

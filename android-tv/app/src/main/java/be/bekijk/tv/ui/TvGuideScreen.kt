@@ -37,6 +37,7 @@ import androidx.tv.material3.*
 import be.bekijk.tv.data.ChannelDto
 import be.bekijk.tv.data.EpgTimeHelper
 import be.bekijk.tv.data.GuidePayload
+import be.bekijk.tv.data.LiveStreams
 import be.bekijk.tv.data.ProgramDto
 import be.bekijk.tv.data.ProgramStatus
 import be.bekijk.tv.launcher.TvAppLauncher
@@ -129,9 +130,15 @@ fun TvGuideScreen(
         }
     }
 
-    val filteredChannels = remember(guide, activeSection) {
+    val totalMins = remember(guide) {
+        max(
+            600,
+            guide.channels.maxOfOrNull { ch -> ch.programs.maxOfOrNull { it.startMins + it.durationMins } ?: 0 } ?: 0
+        )
+    }
+    val filteredChannels = remember(guide, activeSection, totalMins) {
         val base = when (activeSection) {
-            GuideSection.TV -> guide.channels
+            GuideSection.TV -> LiveStreams.appendTo(guide.channels, totalMins)
         }
         base.sortedBy { ch ->
             val i = ChannelOrder.indexOf(ch.id)
@@ -151,12 +158,6 @@ fun TvGuideScreen(
     var jumpSignal by remember { mutableIntStateOf(0) }
     val guard = remember { ScrollGuard() }
 
-    val totalMins = remember(guide) {
-        max(
-            600,
-            guide.channels.maxOfOrNull { ch -> ch.programs.maxOfOrNull { it.startMins + it.durationMins } ?: 0 } ?: 0
-        )
-    }
     val maxScroll = max(0f, totalMins * DpPerMin * density - viewportPx)
     val nowTarget = ((nowMins * DpPerMin - NowAnchor.value) * density).coerceIn(0f, maxScroll)
     val nowTargetState = rememberUpdatedState(nowTarget)
@@ -624,7 +625,8 @@ private fun ProgramHeroBanner(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                     Text(
-                        text = "$statusLabel · ${channel.name} · ${program.start} – ${program.end} · ${program.genre}",
+                        text = if (channel.streamUrl.isNotBlank()) "NU LIVE · ${channel.name}"
+                            else "$statusLabel · ${channel.name} · ${program.start} – ${program.end} · ${program.genre}",
                         color = if (status == ProgramStatus.LIVE) ColorAccent else ColorMuted,
                         fontSize = 12.sp,
                         fontWeight = FontWeight.SemiBold,
@@ -656,7 +658,8 @@ private fun ProgramHeroBanner(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    when (status) {
+                    // Een stream zonder gids heeft geen begin of einde.
+                    if (channel.streamUrl.isBlank()) when (status) {
                         ProgramStatus.LIVE -> {
                             val progress = EpgTimeHelper.getProgress(program, nowMins)
                             val remaining = EpgTimeHelper.getRemainingMinutes(program, nowMins)
@@ -698,7 +701,10 @@ private fun ProgramHeroBanner(
                     contentColor = Color(0xFF0B0E14)
                 )
             ) {
-                Text(text = "Kijk via ${channel.app}", fontWeight = FontWeight.SemiBold)
+                Text(
+                    text = if (channel.streamUrl.isNotBlank()) "Kijk live" else "Kijk via ${channel.app}",
+                    fontWeight = FontWeight.SemiBold
+                )
             }
         }
     }
