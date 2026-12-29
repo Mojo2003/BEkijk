@@ -2,7 +2,8 @@ package be.bekijk.tv.ui
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -46,10 +47,9 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-enum class TvFilter(val label: String) {
-    ALL("Alle"),
-    VLAAMS("Vlaams"),
-    WAALS("Waals")
+/** Hoofdsecties van de app. "Radio" en "Nieuws" komen er later bij. */
+enum class GuideSection(val label: String) {
+    TV("TV")
 }
 
 /** Vaste volgorde van de zenders. Onbekende zenders komen achteraan. */
@@ -72,7 +72,7 @@ private val LabelGap = 16.dp
 private val NowAnchor = 150.dp
 // Alleen tegels dicht bij het scherm worden getekend (anders zijn het er duizenden).
 private const val CullChunkDp = 400f
-private const val CullMarginDp = 700f
+private const val CullMarginDp = 300f
 
 private val ColorAccent = Color(0xFFFFD21F)
 private val ColorMuted = Color(0xFF94A3B8)
@@ -97,12 +97,13 @@ private fun parseAccent(hex: String): Color {
  * Houdt de titel van een breed programma zichtbaar aan de linkerrand terwijl je verder scrolt,
  * zodat je niet naar een lege tegel kijkt.
  */
-private fun Modifier.stickyStart(tileLeftPx: Float, minTextPx: Float, scrollPx: () -> Float): Modifier =
+private fun Modifier.stickyStart(shiftPx: () -> Float, widthStepPx: Int): Modifier =
     layout { measurable, constraints ->
-        val maxShift = (constraints.maxWidth - minTextPx).coerceAtLeast(0f)
-        val shift = (scrollPx() - tileLeftPx).coerceIn(0f, maxShift).roundToInt()
+        val shift = shiftPx().roundToInt()
+        // De tekstbreedte verandert in stappen, zodat niet elk beeldje opnieuw gemeten wordt.
+        val measuredShift = shift / widthStepPx * widthStepPx
         val placeable = measurable.measure(
-            Constraints(0, (constraints.maxWidth - shift).coerceAtLeast(0), 0, constraints.maxHeight)
+            Constraints(0, (constraints.maxWidth - measuredShift).coerceAtLeast(0), 0, constraints.maxHeight)
         )
         layout(constraints.maxWidth, constraints.maxHeight) { placeable.place(shift, 0) }
     }
@@ -116,7 +117,7 @@ fun TvGuideScreen(
     val context = LocalContext.current
     val density = LocalDensity.current.density
     val scope = rememberCoroutineScope()
-    var activeFilter by remember { mutableStateOf(TvFilter.ALL) }
+    var activeSection by remember { mutableStateOf(GuideSection.TV) }
     var nowMins by remember(guide) {
         mutableStateOf(EpgTimeHelper.currentMinutesSinceWindow(guide.windowStartHour, guide.windowStartTs))
     }
@@ -128,11 +129,9 @@ fun TvGuideScreen(
         }
     }
 
-    val filteredChannels = remember(guide, activeFilter) {
-        val base = when (activeFilter) {
-            TvFilter.ALL -> guide.channels
-            TvFilter.VLAAMS -> guide.channels.filter { it.category == "vlaams" }
-            TvFilter.WAALS -> guide.channels.filter { it.category == "waals" }
+    val filteredChannels = remember(guide, activeSection) {
+        val base = when (activeSection) {
+            GuideSection.TV -> guide.channels
         }
         base.sortedBy { ch ->
             val i = ChannelOrder.indexOf(ch.id)
@@ -191,6 +190,15 @@ fun TvGuideScreen(
         jumpToNow()
     }
 
+    // Zolang je niet weggebladerd bent, schuift het raster mee met de klok
+    // en blijft de gele lijn op dezelfde plaats staan.
+    var followedTarget by remember(guide) { mutableFloatStateOf(nowTarget) }
+    LaunchedEffect(nowTarget) {
+        val wasFollowing = abs(scrollX.value - followedTarget) <= 40f * density
+        followedTarget = nowTarget
+        if (initialised && wasFollowing && !scrollX.isRunning) scrollX.snapTo(nowTarget)
+    }
+
     /** Scroll zo weinig mogelijk, net genoeg om de gefocuste tegel leesbaar in beeld te houden. */
     fun ensureVisible(program: ProgramDto) {
         if (guard.on || viewportPx <= 0) return
@@ -204,7 +212,13 @@ fun TvGuideScreen(
             left + need > cur + viewportPx -> left + need - viewportPx + pad
             else -> return
         }
-        scope.launch { scrollX.animateTo(target.coerceIn(0f, maxScroll), tween(180)) }
+        // Een veer behoudt de snelheid als je tijdens de animatie verder drukt.
+        scope.launch {
+            scrollX.animateTo(
+                target.coerceIn(0f, maxScroll),
+                spring(stiffness = Spring.StiffnessMediumLow, visibilityThreshold = 1f)
+            )
+        }
     }
 
     Column(
@@ -232,11 +246,11 @@ fun TvGuideScreen(
                 )
 
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    TvFilter.entries.forEach { filter ->
+                    GuideSection.entries.forEach { section ->
                         FilterChipButton(
-                            label = filter.label,
-                            selected = activeFilter == filter,
-                            onClick = { activeFilter = filter }
+                            label = section.label,
+                            selected = activeSection == section,
+                            onClick = { activeSection = section }
                         )
                     }
                 }
@@ -504,6 +518,14 @@ private fun ProgramTile(
     val endMins = program.startMins + program.durationMins
     val widthDp = ((endMins - startMins) * DpPerMin - 3f).coerceAtLeast(6f)
 
+    // Verandert alleen voor de tegel die links uit beeld schuift; de andere tegels
+    // hoeven tijdens het scrollen niet opnieuw opgemaakt te worden.
+    val tileLeftPx = startMins * DpPerMin * density
+    val maxShiftPx = ((widthDp - 90f) * density).coerceAtLeast(0f)
+    val shift = remember(tileLeftPx, maxShiftPx) {
+        derivedStateOf { (scrollPx() - tileLeftPx).coerceIn(0f, maxShiftPx) }
+    }
+
     Surface(
         onClick = onClick,
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(10.dp)),
@@ -532,7 +554,7 @@ private fun ProgramTile(
     ) {
         Column(
             modifier = Modifier
-                .stickyStart(startMins * DpPerMin * density, 90f * density, scrollPx)
+                .stickyStart({ shift.value }, (24f * density).roundToInt().coerceAtLeast(1))
                 .fillMaxSize()
                 .padding(horizontal = 10.dp, vertical = 6.dp),
             verticalArrangement = Arrangement.SpaceBetween
