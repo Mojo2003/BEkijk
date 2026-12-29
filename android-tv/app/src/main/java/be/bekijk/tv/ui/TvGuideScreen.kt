@@ -55,8 +55,8 @@ enum class TvFilter(val label: String) {
 /** Vaste volgorde van de zenders. Onbekende zenders komen achteraan. */
 private val ChannelOrder = listOf(
     "vrt1", "canvas", "vtm", "vtm2", "vtm3", "vtm4", "vtmgold",
-    "play4", "play5", "play6", "playreality", "playcrime",
-    "laune", "rtltvi", "arte"
+    "play4", "play5", "play6", "playreality", "playcrime", "ketnet",
+    "laune", "tipik", "rtltvi", "arte"
 )
 
 // Vaste afmetingen: een vaste hero-hoogte voorkomt dat het hele scherm verspringt.
